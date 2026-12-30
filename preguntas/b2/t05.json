@@ -2,7 +2,7 @@
   "bloque": 2,
   "tema": 5,
   "titulo": "Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b2-t05-001",
@@ -467,6 +467,198 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b2-t05-030",
+      "pregunta": "¿Qué propiedad ACID garantiza que una transacción se hace entera o no se hace?",
+      "respuestas": [
+        "Consistencia",
+        "Durabilidad",
+        "Atomicidad",
+        "Aislamiento"
+      ],
+      "correcta": 3,
+      "explicacion": "La durabilidad garantiza que lo confirmado no se pierde aunque haya un fallo.",
+      "fuente": "Documentación de PostgreSQL, Transactions",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-031",
+      "pregunta": "R tiene 6 tuplas y S tiene 4. ¿Cuántas tuplas tiene su producto cartesiano?",
+      "respuestas": [
+        "10",
+        "2",
+        "6",
+        "24"
+      ],
+      "correcta": 4,
+      "explicacion": "Se combina cada tupla de una con todas las de la otra. El grado es la suma de los dos.",
+      "fuente": "Ejecutado en SQLite: SELECT count(*) FROM r CROSS JOIN s",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-032",
+      "pregunta": "¿Qué operación del álgebra relacional elige columnas y elimina duplicados?",
+      "respuestas": [
+        "Proyección",
+        "Selección",
+        "División",
+        "Renombrado"
+      ],
+      "correcta": 1,
+      "explicacion": "La selección elige filas. En SQL, proyectar sin duplicados exige DISTINCT.",
+      "fuente": "Álgebra relacional",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-033",
+      "pregunta": "Leer datos que otra transacción aún no ha confirmado es:",
+      "respuestas": [
+        "Una actualización perdida",
+        "Una lectura no repetible",
+        "Una lectura sucia",
+        "Una lectura fantasma"
+      ],
+      "correcta": 3,
+      "explicacion": "Solo la permite el nivel READ UNCOMMITTED.",
+      "fuente": "Documentación de PostgreSQL, Transaction Isolation",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-034",
+      "pregunta": "T1 lee una fila, T2 la modifica y confirma, y T1 la vuelve a leer con otro valor. ¿Qué nivel mínimo lo evita?",
+      "respuestas": [
+        "REPEATABLE READ",
+        "READ COMMITTED",
+        "SERIALIZABLE",
+        "READ UNCOMMITTED"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una lectura no repetible. SERIALIZABLE también la evita, pero no es el mínimo.",
+      "fuente": "Documentación de PostgreSQL, Transaction Isolation",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-035",
+      "pregunta": "¿Cuántos nodos debe leer una consulta con N = 5 réplicas y W = 3 para garantizar que ve la última escritura?",
+      "respuestas": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "correcta": 1,
+      "explicacion": "Se exige R + W > N: R + 3 > 5, así que R debe ser al menos 3.",
+      "fuente": "Cálculo: condición de quórum",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-036",
+      "pregunta": "¿A qué tipo de base NoSQL pertenece Redis?",
+      "respuestas": [
+        "Documental",
+        "Clave-valor",
+        "Relacional",
+        "De grafos"
+      ],
+      "correcta": 2,
+      "explicacion": "MongoDB es documental y Neo4j es de grafos.",
+      "fuente": "Documentación de Redis, FAQ",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-037",
+      "pregunta": "En la arquitectura ANSI/SPARC, ¿qué nivel describe lo que ve cada grupo de usuarios?",
+      "respuestas": [
+        "Físico",
+        "Interno",
+        "Externo",
+        "Conceptual"
+      ],
+      "correcta": 3,
+      "explicacion": "El conceptual describe toda la base y el interno, cómo se almacena.",
+      "fuente": "Arquitectura ANSI/SPARC",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las claves:",
+      "respuestas": [
+        "Una clave ajena puede apuntar a su propia tabla",
+        "La clave primaria se elige entre las candidatas",
+        "Una tabla puede tener varias claves candidatas",
+        "Una clave ajena no puede contener nulos"
+      ],
+      "correcta": 4,
+      "explicacion": "Una clave ajena admite nulos salvo que la columna sea NOT NULL. La primaria no los admite.",
+      "fuente": "Ejecutado en SQLite con PRAGMA foreign_keys = ON",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-039",
+      "pregunta": "¿Qué puerto usa MySQL por defecto?",
+      "respuestas": [
+        "5432",
+        "1521",
+        "1433",
+        "3306"
+      ],
+      "correcta": 4,
+      "explicacion": "5432 es de PostgreSQL, 1521 de Oracle y 1433 de SQL Server.",
+      "fuente": "Documentación de MySQL",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-040",
+      "pregunta": "T1 bloquea A y pide B. T2 bloquea B y pide A. ¿Qué hace normalmente el SGBD?",
+      "respuestas": [
+        "Confirma las dos transacciones",
+        "Detecta el interbloqueo y cancela una",
+        "Espera a que una de las dos termine",
+        "Convierte los bloqueos en compartidos"
+      ],
+      "correcta": 2,
+      "explicacion": "Elige una víctima, la deshace y deja seguir a la otra. La aplicación debe reintentar.",
+      "fuente": "Documentación de PostgreSQL, Explicit Locking (deadlocks)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t05-041",
+      "pregunta": "¿Qué borra `ON DELETE CASCADE` al eliminar un pedido?",
+      "respuestas": [
+        "Toda la tabla de líneas",
+        "Las líneas que referencian ese pedido",
+        "Los productos del pedido",
+        "El cliente que hizo el pedido"
+      ],
+      "correcta": 2,
+      "explicacion": "Se propaga de la tabla referenciada a las filas que la referencian, nunca al revés.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

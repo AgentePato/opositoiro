@@ -24,12 +24,12 @@ Rama: `bloque-1`
 
 Rama: `bloque-2`
 
-- [ ] Tema 1. Informática básica y arquitectura
-- [ ] Tema 2. Periféricos
-- [ ] Tema 3. Estructuras de datos y ficheros
-- [ ] Tema 4. Sistemas operativos
-- [ ] Tema 5. Gestores de bases de datos
-- [ ] Tema 6. IA e inteligencia de negocio
+- [x] Tema 1. Informática básica y arquitectura
+- [x] Tema 2. Periféricos
+- [x] Tema 3. Estructuras de datos y ficheros
+- [x] Tema 4. Sistemas operativos
+- [x] Tema 5. Gestores de bases de datos
+- [x] Tema 6. IA e inteligencia de negocio
 
 ## Bloque 3. Desarrollo de sistemas
 

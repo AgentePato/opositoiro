@@ -2,7 +2,7 @@
   "bloque": 2,
   "tema": 1,
   "titulo": "Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b2-t01-001",
@@ -435,6 +435,246 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b2-t01-028",
+      "pregunta": "El número binario 1011 0110 en hexadecimal es:",
+      "respuestas": [
+        "A6",
+        "B5",
+        "B6",
+        "6B"
+      ],
+      "correcta": 3,
+      "explicacion": "Se agrupa de cuatro en cuatro: 1011 = B y 0110 = 6.",
+      "fuente": "Cálculo: conversión de binario a hexadecimal",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-029",
+      "pregunta": "¿Cómo se representa −45 en complemento a 2 con 8 bits?",
+      "respuestas": [
+        "0010 1101",
+        "1010 1101",
+        "1101 0010",
+        "1101 0011"
+      ],
+      "correcta": 4,
+      "explicacion": "45 es 0010 1101. Se invierten los bits, 1101 0010, y se suma 1. La tercera opción es el complemento a 1.",
+      "fuente": "Cálculo: complemento a 2",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-030",
+      "pregunta": "El valor decimal del número octal 157 es:",
+      "respuestas": [
+        "101",
+        "111",
+        "121",
+        "157"
+      ],
+      "correcta": 2,
+      "explicacion": "1·64 + 5·8 + 7 = 111.",
+      "fuente": "Cálculo: sistemas de numeración",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-031",
+      "pregunta": "¿Qué resultado da sumar 0111 1111 + 0000 0001 en complemento a 2 de 8 bits?",
+      "respuestas": [
+        "−127, con desbordamiento",
+        "−128, con desbordamiento",
+        "0, con acarreo final",
+        "128, sin desbordamiento"
+      ],
+      "correcta": 2,
+      "explicacion": "127 + 1 no cabe en 8 bits con signo. El patrón 1000 0000 vale −128.",
+      "fuente": "Cálculo: aritmética en complemento a 2",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-032",
+      "pregunta": "¿Cuántos bytes ocupa el carácter «ñ» en UTF-8?",
+      "respuestas": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correcta": 3,
+      "explicacion": "Su punto de código es U+00F1. Entre U+0080 y U+07FF, UTF-8 usa dos bytes.",
+      "fuente": "Ejecutado: len(\"ñ\".encode(\"utf-8\")) en Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-033",
+      "pregunta": "¿Cuántas direcciones se pueden formar con un bus de direcciones de 20 líneas?",
+      "respuestas": [
+        "2.097.152",
+        "20.480",
+        "1.048.576",
+        "65.536"
+      ],
+      "correcta": 3,
+      "explicacion": "2^20 = 1.048.576, es decir, 1 Mi direcciones.",
+      "fuente": "Cálculo: 2 elevado a 20",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-034",
+      "pregunta": "Una caché acierta el 95 % de las veces en 2 ns. Si falla, se añaden 80 ns. ¿Cuál es el tiempo medio de acceso?",
+      "respuestas": [
+        "4 ns",
+        "82 ns",
+        "5,9 ns",
+        "6 ns"
+      ],
+      "correcta": 4,
+      "explicacion": "Tiempo medio = 2 + 0,05 · 80 = 6 ns.",
+      "fuente": "Cálculo: tiempo de acierto más tasa de fallo por penalización",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-035",
+      "pregunta": "El 80 % de un programa se puede paralelizar. ¿Qué aceleración máxima da la ley de Amdahl con 4 procesadores?",
+      "respuestas": [
+        "2,5",
+        "4",
+        "5",
+        "3,2"
+      ],
+      "correcta": 1,
+      "explicacion": "1 / (0,2 + 0,8/4) = 1 / 0,4 = 2,5. El 5 es el límite con infinitos procesadores.",
+      "fuente": "Cálculo: ley de Amdahl",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-036",
+      "pregunta": "¿Cuánto vale A XOR B cuando A = 1100 y B = 1010?",
+      "respuestas": [
+        "0110",
+        "1110",
+        "1001",
+        "1000"
+      ],
+      "correcta": 1,
+      "explicacion": "XOR da 1 donde los bits son distintos. 1110 es el OR y 1000 el AND.",
+      "fuente": "Ejecutado: 0b1100 ^ 0b1010 en Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-037",
+      "pregunta": "Simplifique la expresión A·B + A·B', donde B' es NOT B:",
+      "respuestas": [
+        "A·B",
+        "A",
+        "A + B",
+        "B"
+      ],
+      "correcta": 2,
+      "explicacion": "Se saca factor común: A·(B + B') = A·1 = A.",
+      "fuente": "Cálculo: tabla de verdad comprobada",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-038",
+      "pregunta": "Un código con un bit de paridad par transmite 1011001 y añade el bit:",
+      "respuestas": [
+        "1",
+        "0",
+        "2",
+        "10"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay cuatro unos, que ya son un número par, así que se añade un 0.",
+      "fuente": "Cálculo: paridad",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-039",
+      "pregunta": "¿Qué unidad del procesador interpreta las instrucciones y genera las señales de control?",
+      "respuestas": [
+        "La unidad de control",
+        "El contador de programa",
+        "El registro de estado",
+        "La unidad aritmético-lógica"
+      ],
+      "correcta": 1,
+      "explicacion": "La ALU opera con los datos, y el contador de programa guarda la dirección de la siguiente instrucción.",
+      "fuente": "Arquitectura de von Neumann",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-040",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las memorias:",
+      "respuestas": [
+        "La DRAM es más densa que la SRAM",
+        "La ROM conserva los datos sin corriente",
+        "La SRAM necesita refresco periódico",
+        "La memoria caché se construye con SRAM"
+      ],
+      "correcta": 3,
+      "explicacion": "Quien necesita refresco es la DRAM, porque guarda cada bit en un condensador.",
+      "fuente": "Tecnología de memorias semiconductoras",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-041",
+      "pregunta": "¿Qué función tiene el firmware UEFI al encender un equipo?",
+      "respuestas": [
+        "Iniciar el hardware y cargar el arranque del sistema",
+        "Actualizar los controladores del sistema operativo",
+        "Asignar una dirección IP al equipo",
+        "Comprimir la memoria principal"
+      ],
+      "correcta": 1,
+      "explicacion": "Sustituye al BIOS clásico, admite discos GPT y ofrece arranque seguro.",
+      "fuente": "Especificación UEFI",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t01-042",
+      "pregunta": "En IEEE 754 de simple precisión, ¿qué patrón hexadecimal corresponde al número 1,0?",
+      "respuestas": [
+        "00000001",
+        "3F000000",
+        "40000000",
+        "3F800000"
+      ],
+      "correcta": 4,
+      "explicacion": "Signo 0, exponente 127 (01111111) y mantisa 0. 40000000 es 2,0 y 3F000000 es 0,5.",
+      "fuente": "Ejecutado: struct.pack(\">f\", 1.0).hex() en Python",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

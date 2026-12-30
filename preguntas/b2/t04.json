@@ -2,7 +2,7 @@
   "bloque": 2,
   "tema": 4,
   "titulo": "Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b2-t04-001",
@@ -47,9 +47,9 @@
       ],
       "correcta": 1,
       "explicacion": "SIGTERM (15) pide terminar; SIGKILL (9) fuerza y hay que indicarla.",
-      "fuente": "Apuntes TAI 2026, bloque II, tema 4, test, pregunta 3",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 4, test, pregunta 3. Comprobada en: página de manual kill(1)",
       "dificultad": "fácil",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -451,6 +451,214 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b2-t04-029",
+      "pregunta": "¿Qué hace la orden `chmod 755 script.sh`?",
+      "respuestas": [
+        "Da rwx al dueño y r-x al grupo y a otros",
+        "Da rwx a todos los usuarios",
+        "Da rw- al dueño y r-- al resto",
+        "Da r-x al dueño y rwx al resto"
+      ],
+      "correcta": 1,
+      "explicacion": "7 = rwx y 5 = r-x. El orden es dueño, grupo y otros.",
+      "fuente": "Ejecutado: chmod y ls -l",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-030",
+      "pregunta": "Con `umask 027`, ¿qué permisos tiene un fichero recién creado?",
+      "respuestas": [
+        "rwxr-x---",
+        "rw-r-----",
+        "rw-rw----",
+        "rw-r--r--"
+      ],
+      "correcta": 2,
+      "explicacion": "Los ficheros parten de 666. Al quitar 027 quedan 640. Un directorio quedaría en 750.",
+      "fuente": "Ejecutado: umask 027 y touch",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-031",
+      "pregunta": "¿Qué imprime `echo \"uno dos tres\" | cut -d' ' -f2`?",
+      "respuestas": [
+        "uno",
+        "tres",
+        "dos",
+        "uno dos"
+      ],
+      "correcta": 3,
+      "explicacion": "-d fija el separador y -f2 elige el segundo campo.",
+      "fuente": "Ejecutado en Bash",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-032",
+      "pregunta": "¿Qué hace `grep -c '^$' datos.txt`?",
+      "respuestas": [
+        "Muestra las líneas vacías",
+        "Borra las líneas vacías",
+        "Cuenta las líneas vacías",
+        "Cuenta las líneas con un dólar"
+      ],
+      "correcta": 3,
+      "explicacion": "^$ es una línea que empieza y termina sin contenido, y -c cuenta en lugar de mostrar.",
+      "fuente": "Ejecutado en Bash",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-033",
+      "pregunta": "Un sistema usa páginas de 4 KiB. ¿Cuántos bits de la dirección forman el desplazamiento?",
+      "respuestas": [
+        "12",
+        "10",
+        "16",
+        "4"
+      ],
+      "correcta": 1,
+      "explicacion": "4 KiB = 4096 = 2^12 bytes.",
+      "fuente": "Cálculo: logaritmo en base 2 de 4096",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-034",
+      "pregunta": "Con páginas de 4 KiB, la dirección virtual 8200 está en:",
+      "respuestas": [
+        "La página 2, desplazamiento 8",
+        "La página 1, desplazamiento 4104",
+        "La página 2, desplazamiento 200",
+        "La página 8, desplazamiento 200"
+      ],
+      "correcta": 1,
+      "explicacion": "8200 / 4096 = 2, con resto 8.",
+      "fuente": "Cálculo: división entera y resto",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-035",
+      "pregunta": "Llegan a la vez P1 (6 ms), P2 (2 ms) y P3 (4 ms). Con SJF, ¿cuál es la espera media?",
+      "respuestas": [
+        "4,67 ms",
+        "6 ms",
+        "4 ms",
+        "2,67 ms"
+      ],
+      "correcta": 4,
+      "explicacion": "El orden es P2, P3 y P1. Las esperas son 0, 2 y 6: 8/3 = 2,67. En el orden de llegada saldrían 4,67.",
+      "fuente": "Cálculo: planificación SJF",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-036",
+      "pregunta": "Con 3 marcos y FIFO, ¿cuántos fallos de página da la secuencia 1, 2, 3, 1, 4, 1?",
+      "respuestas": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "correcta": 3,
+      "explicacion": "Fallan 1, 2 y 3; el segundo 1 acierta; el 4 expulsa al 1, que es el más antiguo, y por eso vuelve a fallar.",
+      "fuente": "Ejecutado: simulación en Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-037",
+      "pregunta": "¿Qué diferencia principal hay entre un hilo y un proceso?",
+      "respuestas": [
+        "Los hilos no se pueden planificar",
+        "Los hilos tienen su propio espacio de direcciones",
+        "Los procesos siempre comparten memoria",
+        "Los hilos de un proceso comparten su memoria"
+      ],
+      "correcta": 4,
+      "explicacion": "Cada hilo tiene su pila y sus registros, pero comparte código, datos y ficheros abiertos.",
+      "fuente": "Conceptos de sistemas operativos",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-038",
+      "pregunta": "¿Qué estado tiene un proceso que espera a que termine una lectura de disco?",
+      "respuestas": [
+        "Preparado",
+        "Bloqueado",
+        "Terminado",
+        "En ejecución"
+      ],
+      "correcta": 2,
+      "explicacion": "Cuando acaba la lectura pasa a preparado, no directamente a ejecución.",
+      "fuente": "Estados de un proceso",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-039",
+      "pregunta": "¿Qué cmdlet de PowerShell muestra los procesos en ejecución?",
+      "respuestas": [
+        "Get-Process",
+        "List-Process",
+        "Show-Tasks",
+        "Get-Running"
+      ],
+      "correcta": 1,
+      "explicacion": "Los cmdlets siguen el patrón verbo-nombre. Su alias es `ps` en Windows.",
+      "fuente": "Documentación de Microsoft, Get-Process",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-040",
+      "pregunta": "Señale la afirmación INCORRECTA sobre los enlaces en Linux:",
+      "respuestas": [
+        "Borrar el original rompe el enlace simbólico",
+        "Un enlace duro puede apuntar a otro sistema de ficheros",
+        "Un enlace simbólico puede apuntar a un directorio",
+        "Los enlaces duros comparten inodo"
+      ],
+      "correcta": 2,
+      "explicacion": "El inodo solo tiene sentido dentro de su sistema de ficheros, por eso el enlace duro no puede salir de él.",
+      "fuente": "Página de manual ln(1)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t04-041",
+      "pregunta": "¿Qué muestra `ls -l` en el primer carácter de un enlace simbólico?",
+      "respuestas": [
+        "-",
+        "s",
+        "d",
+        "l"
+      ],
+      "correcta": 4,
+      "explicacion": "d es un directorio, el guion es un fichero normal y s es un socket.",
+      "fuente": "Ejecutado: ln -s y ls -l",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
