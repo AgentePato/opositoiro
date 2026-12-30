@@ -18,7 +18,9 @@ Cada fallo resta un tercio de un acierto y las preguntas en blanco no restan, co
 
 Cada pregunta está en una caja, del 0 al 5. Si la aciertas, sube y tarda más en volver: 1, 3, 7, 16 y 35 días. Si la fallas, vuelve a la caja 0 y toca repasarla ese mismo día. Además, en cualquier mezcla las falladas salen más a menudo.
 
-El progreso se guarda solo en tu navegador. En *Progreso → Copia* puedes guardarlo en un fichero y cargarlo en otro equipo.
+El progreso se guarda solo en tu navegador. Con una cuenta de Google, en *Progreso → Cuenta*, se guarda también en Internet y pasa de un dispositivo a otro. Además puedes guardarlo en un fichero.
+
+Las cuentas usan Firebase. La configuración está en `js/config-nube.js` y las reglas que impiden ver el progreso de otra persona, en `firestore.rules`. Si copias este proyecto, pon ahí los datos del tuyo, o `null` para no tener cuentas.
 
 ## De dónde salen las preguntas
 

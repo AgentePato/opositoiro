@@ -8,6 +8,8 @@ import { escena } from "./mascota.js";
 export const datos = { temario: null, preguntas: [], supuestos: [], oficial: null, porId: new Map() };
 export const e = {}; // partida, historial, sesion, examen, resultado
 let avisoGuardado = false;
+let alGuardar = () => {};
+export const escuchar = (f) => (alGuardar = f); // avisa a la nube de que hay algo que subir
 
 function leerEstado() {
   e.partida = J.normalizarPartida(leer("partida", null));
@@ -33,6 +35,19 @@ export function salvar(...claves) {
       avisoGuardado = true;
       avisar("No se puede guardar", "El navegador no deja guardar tu progreso. ¿Estás en modo privado?");
     }
+  if (claves.includes("partida") || claves.includes("historial")) alGuardar();
+}
+// Cambia el progreso entero por el de la cuenta.
+export function ponerProgreso(partida, historial) {
+  e.partida = J.normalizarPartida(partida);
+  e.historial = historial;
+  guardar("partida", e.partida);
+  guardar("historial", historial);
+}
+// Lo que hay ahora sustituye a lo de la cuenta en vez de unirse a ello.
+export function empezarVida() {
+  guardar("vida", Date.now());
+  alGuardar();
 }
 export function quitar(clave) {
   e[clave] = null;
