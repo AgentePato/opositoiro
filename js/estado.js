@@ -2,7 +2,7 @@
 import { borrar, cargar, guardar, leer } from "./datos.js";
 import { anotar, claveTema, estadisticas, estrellas, estadoFicha, corregir } from "./motor.js";
 import * as J from "./juego.js";
-import { avisar, dialogo, el, icono } from "./ui.js";
+import { avisar } from "./ui.js";
 import { escena } from "./mascota.js";
 
 export const datos = { temario: null, preguntas: [], supuestos: [], oficial: null, porId: new Map() };
@@ -17,6 +17,24 @@ function leerEstado() {
   e.sesion = leer("sesion", null);
   e.examen = leer("examen", null);
   e.resultado = leer("resultado", null);
+  e.novedades = leer("novedades", null) ?? [];
+  marcarNovedades();
+}
+
+// Premios y logros no interrumpen el estudio: se apuntan aquí y se leen en «Mascota».
+function marcarNovedades() {
+  const punto = document.getElementById("novedades");
+  if (punto) punto.hidden = !e.novedades.length;
+}
+function apuntar(titulo, texto) {
+  e.novedades = [...e.novedades, { titulo, texto }].slice(-12);
+  guardar("novedades", e.novedades);
+  marcarNovedades();
+}
+export function leidas() {
+  e.novedades = [];
+  borrar("novedades");
+  marcarNovedades();
 }
 export async function iniciar() {
   Object.assign(datos, await cargar());
@@ -65,8 +83,8 @@ export const infoTema = (clave) => {
 export function abrirDia() {
   const antes = e.partida.hoy?.dia;
   const a = J.abrirDia(e.partida, hoy());
-  if (a.protegida) avisar("Racha a salvo", `Has gastado ${a.protegida === 1 ? "un protector" : `${a.protegida} protectores`}.`, icono("escudo"));
-  if (a.perdida) avisar("La racha vuelve a empezar", `Habías llegado a ${a.perdida} ${a.perdida === 1 ? "día" : "días"}. Tu récord se queda.`, icono("llama"));
+  if (a.protegida) apuntar("Racha a salvo", `Has gastado ${a.protegida === 1 ? "un protector" : `${a.protegida} protectores`}.`);
+  if (a.perdida) apuntar("La racha vuelve a empezar", `Habías llegado a ${a.perdida} ${a.perdida === 1 ? "día" : "días"}. Tu récord se queda.`);
   if (antes !== e.partida.hoy.dia || a.protegida || a.perdida) salvar("partida");
 }
 
@@ -91,20 +109,14 @@ export const escenaActual = (extra = {}) => {
 };
 
 function celebrar({ racha, nivel: n }) {
-  if (racha) avisar(`¡${racha.dias} ${racha.dias === 1 ? "día" : "días"} de racha!`, `+${racha.premio} monedas${racha.protector ? " y un protector" : ""}`, icono("llama"));
+  if (racha) apuntar(`${racha.dias} ${racha.dias === 1 ? "día" : "días"} de racha`, `+${racha.premio} monedas${racha.protector ? " y un protector" : ""}`);
   if (n) {
     const etapa = J.ETAPAS.find((x) => x.desde === n);
-    if (etapa)
-      dialogo({
-        titulo: etapa.id === "patito" ? "¡Se ha abierto el huevo!" : `¡Ahora es un ${etapa.nombre.toLowerCase()}!`,
-        cuerpo: [el("div", { class: "escena-dialogo", svg: escenaActual({ humor: "feliz" }) }), el("p", {}, `Has llegado al nivel ${n}.`)],
-        acciones: [["Seguir", true, "principal"]],
-      });
-    else avisar(`Nivel ${n}`, "Mira si hay ropa nueva en la tienda.", icono("estrella"));
+    apuntar(`Nivel ${n}`, !etapa ? "Puede haber ropa nueva en la tienda." : etapa.id === "patito" ? "Se ha abierto el huevo." : `Ahora es un ${etapa.nombre.toLowerCase()}.`);
   }
   J.anotarHora(e.partida, new Date().getHours());
   for (const l of J.revisarLogros(e.partida, resumenLogros(), hoy()))
-    avisar(`Logro: ${l.nombre}`, `+15 monedas${l.regalo ? ` y ${l.regalo.nombre.toLowerCase()}` : ""}`, icono("estrella"));
+    apuntar(`Logro: ${l.nombre}`, `+15 monedas${l.regalo ? ` y ${l.regalo.nombre.toLowerCase()}` : ""}`);
 }
 
 // Punto único por el que pasa toda respuesta de test: memoria, premios y logros.

@@ -58,9 +58,10 @@ export function barra(parte, etiqueta, clase = "") {
   relleno.style.width = `${pc}%`;
   return el("div", { class: `barra ${clase}`, role: "progressbar", "aria-label": etiqueta, "aria-valuemin": 0, "aria-valuemax": 100, "aria-valuenow": pc }, relleno);
 }
-export function estrellasNodo(n) {
-  return el("span", { class: "estrellas", role: "img", "aria-label": `${n} de 5 estrellas` },
-    [1, 2, 3, 4, 5].map((i) => el("span", { class: i <= n ? "llena" : "" }, icono("estrella"))));
+// Lo dominado de un tema, en tanto por ciento.
+export function dominio(t) {
+  const pc = t?.total ? Math.floor((100 * t.avance) / t.total + 1e-9) : 0;
+  return el("span", { class: "dominio" }, barra(pc / 100, "Dominio del tema"), el("span", {}, `${pc} %`));
 }
 
 /* ---------- avisos ---------- */

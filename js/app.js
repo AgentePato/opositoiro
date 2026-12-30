@@ -1,7 +1,7 @@
 // Arranque y navegación por la parte # de la dirección.
 import { abrirDia, e, iniciar } from "./estado.js";
 import { boton, el, pintar, vista } from "./ui.js";
-import { verInicio, verMascota } from "./vistas/inicio.js";
+import { verMascota } from "./vistas/mascota.js";
 import { lanzar, teclaTest, verMedida, verSesion, verTema, verTest } from "./vistas/test.js";
 import { pararReloj, verExamen, verResultado, verSimulacro, verSupuestos } from "./vistas/examen.js";
 import { pararReto, verReto, verRetos } from "./vistas/retos.js";
@@ -10,9 +10,7 @@ import { iniciarNube } from "./nube.js";
 
 // ruta: [función, sección del menú, título]
 const RUTAS = {
-  inicio: [verInicio, "inicio", "Inicio"],
-  mascota: [verMascota, "inicio", "Mascota"],
-  test: [verTest, "test", "Tipo test"],
+  test: [verTest, "test", "Test por temas"],
   tema: [verTema, "test", "Tema"],
   medida: [verMedida, "test", "Test a medida"],
   empezar: [lanzar, "test", "Test"],
@@ -24,11 +22,12 @@ const RUTAS = {
   retos: [verRetos, "retos", "Retos de código"],
   reto: [verReto, "retos", "Reto"],
   progreso: [verProgreso, "progreso", "Progreso"],
+  mascota: [verMascota, "mascota", "Mascota"],
 };
 
 function navegar() {
   const [ruta, ...args] = decodeURIComponent(location.hash.slice(1)).split("/");
-  const nombre = RUTAS[ruta] ? ruta : "inicio";
+  const nombre = RUTAS[ruta] ? ruta : "test";
   const [ver, seccion, titulo] = RUTAS[nombre];
   pararReloj();
   pararReto();
@@ -54,13 +53,13 @@ try {
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) {
       abrirDia();
-      if (document.body.dataset.vista === "inicio") verInicio();
+      if (document.body.dataset.vista === "mascota") navegar();
     }
   });
   navegar();
   iniciarNube((hayProgresoNuevo) => {
     // No se repinta a mitad de una pregunta, un examen o un reto.
-    if (hayProgresoNuevo && ["inicio", "mascota", "test", "retos", "progreso"].includes(document.body.dataset.vista)) navegar();
+    if (hayProgresoNuevo && ["mascota", "test", "retos", "progreso"].includes(document.body.dataset.vista)) navegar();
     else pintarCuenta();
   });
 } catch (error) {

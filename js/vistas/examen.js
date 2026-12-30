@@ -1,7 +1,7 @@
 // Simulacros, examen oficial y supuestos prácticos.
 import { MINUTOS, PARTE_1, PARTE_2, crearFicha, crearSimulacro, estadoFicha, supuestosPara } from "../motor.js";
-import { datos, e, entregarExamen, escenaActual, quitar, salvar } from "../estado.js";
-import { avisar, barra, boton, confirmar, el, enlace, icono, numero, pintar, plural, textoRico, volver } from "../ui.js";
+import { datos, e, entregarExamen, quitar, salvar } from "../estado.js";
+import { avisar, barra, boton, confirmar, el, enlace, numero, pintar, plural, textoRico, volver } from "../ui.js";
 import { empezar, enunciadoSupuesto, explicacion, listaRespuestas } from "./test.js";
 
 const al = (l) => l[Math.floor(Math.random() * l.length)];
@@ -110,7 +110,7 @@ export function verExamen() {
   const dosPartes = x.fichas.some((q) => q.parte === 1) && x.fichas.some((q) => q.parte === 2);
   const casilla = (q, i) => el("button", { type: "button", class: q.marcada !== null ? "contestada" : "", "aria-current": i === x.actual ? "true" : null, "aria-label": `Pregunta ${i + 1}${q.marcada !== null ? ", contestada" : ", en blanco"}`, onclick: () => ir(i) }, String(i + 1));
   pintar(
-    el("div", { class: "barra-test" }, el("a", { class: "cerrar", href: "#inicio", "aria-label": "Salir sin entregar" }, "✕"),
+    el("div", { class: "barra-test" }, el("a", { class: "cerrar", href: "#test", "aria-label": "Salir sin entregar" }, "✕"),
       barra(hechas / x.fichas.length, "Preguntas contestadas"), el("span", { class: "cuenta" }, `${x.actual + 1}/${x.fichas.length}`), marcador),
     f.parte === 2 && enunciadoSupuesto(sup, x.actual === x.fichas.findIndex((q) => q.parte === 2)),
     dosPartes && el("p", { class: "suave donde" }, f.parte === 1 ? "Primera parte" : "Segunda parte: supuesto práctico"),
@@ -131,7 +131,7 @@ export function verExamen() {
         if (await confirmar("¿Descartar el examen?", "Se borra sin corregir y no podrás recuperarlo.", "Descartar", "Volver")) {
           pararReloj();
           quitar("examen");
-          location.hash = "#inicio";
+          location.hash = x.tipo === "supuesto" ? "#supuestos" : "#test";
         }
       }, "peligro"))));
 }
@@ -145,17 +145,16 @@ export function verResultado() {
     filtro.replaceChildren(...[[true, "Falladas y en blanco"], [false, "Todas"]].map(([v, t]) => boton(t, () => mostrar(v), "", { "aria-pressed": String(v === soloMal) })));
     const l = r.fichas.map((f, i) => [f, i, datos.porId.get(f.id)]).filter(([f, , p]) => !soloMal || estadoFicha(f, p) !== "acierto");
     caja.replaceChildren(...(l.length ? l.map(([f, i, p]) => el("article", { class: "repaso" }, el("p", { class: "suave" }, `Pregunta ${i + 1}${f.marcada === null ? ", en blanco" : ""}`),
-      p.contexto && el("p", { class: "contexto" }, p.contexto), el("div", { class: "enunciado" }, textoRico(p.pregunta)), listaRespuestas(f, p, "repaso", () => {}), explicacion(p))) : [el("p", {}, "Ninguna. ¡Todo bien!")]));
+      p.contexto && el("p", { class: "contexto" }, p.contexto), el("div", { class: "enunciado" }, textoRico(p.pregunta)), listaRespuestas(f, p, "repaso", () => {}), explicacion(p))) : [el("p", {}, "Ninguna.")]));
   };
   mostrar(true);
   pintar(
-    el("section", { class: "estanque bajo" }, el("div", { class: "marco-escena", svg: escenaActual(r.aprobado ? { humor: "feliz" } : {}) })),
-    el("h1", { class: "arriba" }, r.titulo),
+    el("h1", {}, r.titulo),
     el("div", { class: "notas" }, r.partes.map((p) => el("div", {}, el("p", { class: "suave" }, r.partes.length > 1 ? (p.parte === 1 ? "Primera parte" : "Supuesto") : "Supuesto"),
       el("p", { class: "nota" }, numero.format(p.puntos), el("small", {}, ` de ${p.total}`)), barra(Math.max(0, p.puntos) / p.total, "Puntuación", p.puntos >= p.total / 2 ? "" : "floja"),
       el("p", { class: "suave" }, `${plural(p.acierto, "acierto", "aciertos")}, ${plural(p.fallo, "fallo", "fallos")}, ${p.blanco} en blanco`)))),
-    el("p", {}, r.aprobado ? "Has llegado a la mitad de los puntos en todo. " : "Aquí la meta es llegar a la mitad de los puntos en cada parte. ", el("span", { class: "ganado" }, `+${r.premio.xp} XP `, icono("moneda"), ` +${r.premio.monedas}`)),
+    el("p", {}, r.aprobado ? "Has llegado a la mitad de los puntos en todo." : "Aquí la meta es llegar a la mitad de los puntos en cada parte."),
     r.partes.length > 1 && el("p", { class: "suave" }, "En la oposición, cada parte se puntúa de 0 a 50 y hacen falta 25. La Comisión decide qué puntuación directa equivale a ese 25, que nunca baja del 30 % del máximo (24 y 6 puntos)."),
-    el("div", { class: "acciones" }, enlace("Inicio", "#inicio", "boton principal"), enlace(r.tipo === "supuesto" ? "Otro supuesto" : "Otro simulacro", r.tipo === "supuesto" ? "#supuestos" : "#simulacro")),
+    el("div", { class: "acciones" }, enlace(r.tipo === "supuesto" ? "Otro supuesto" : "Otro simulacro", r.tipo === "supuesto" ? "#supuestos" : "#simulacro", "boton principal"), enlace("Volver a los temas", "#test")),
     el("h2", {}, "Corrección"), r.partes.some((p) => p.parte === 2) && enunciadoSupuesto(datos.supuestos.find((s) => s.id === r.supuesto), false), filtro, caja);
 }

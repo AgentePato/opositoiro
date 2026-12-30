@@ -2,7 +2,7 @@
 import { barajar } from "../motor.js";
 import { generar } from "../generadores.js";
 import { e, revisar, salvar, superarReto } from "../estado.js";
-import { barra, bloqueCodigo, boton, el, enLinea, enlace, icono, pintar, plural, volver } from "../ui.js";
+import { barra, bloqueCodigo, boton, el, enLinea, enlace, pintar, plural, volver } from "../ui.js";
 import { EJERCICIOS, TABLAS } from "../retos/sql-datos.js";
 import { comprobar } from "../retos/sql-motor.js";
 import { CONSOLAS, ORDENES } from "../retos/terminal-datos.js";
@@ -13,7 +13,6 @@ import { FALLOS } from "../retos/caza-datos.js";
 import { GRUPOS } from "../retos/parejas-datos.js";
 
 const hechos = (k) => e.partida.retos[k] ?? [];
-const premio = (r) => el("span", { class: "premio" }, `+${r.xp} XP`, r.monedas > 0 && [" ", icono("moneda"), `+${r.monedas}`]);
 const cabecera = (titulo) => [volver("#retos", "Retos"), el("h1", {}, titulo)];
 // Primero lo que falta por superar; cuando no queda nada, todo otra vez.
 const cola = (k, lista) => {
@@ -22,19 +21,20 @@ const cola = (k, lista) => {
 };
 
 const JUEGOS = [
-  ["sql", "Taller de SQL", "Escribe consultas que se ejecutan de verdad", () => EJERCICIOS.length],
+  ["sql", "Consultas SQL", "Escribes la consulta y se ejecuta en una base de datos", () => EJERCICIOS.length],
   ["terminal", "Terminal", "PowerShell, Linux, Git, Docker, Cisco y red", () => ORDENES.length],
-  ["ordena", "Ordena el código", "Coloca las líneas en su sitio", () => FRAGMENTOS.length],
-  ["imprime", "¿Qué imprime?", "Adivina la salida del programa", () => PROGRAMAS.length],
-  ["caza", "Caza el fallo", "Encuentra la línea que está mal", () => FALLOS.length],
-  ["parejas", "Parejas", "Puertos, capas OSI, leyes, patrones…", () => GRUPOS.length],
+  ["ordena", "Ordenar código", "Colocas las líneas en su orden", () => FRAGMENTOS.length],
+  ["imprime", "Salida de un programa", "Lees el código y eliges qué imprime", () => PROGRAMAS.length],
+  ["caza", "Encontrar el error", "Señalas la línea que está mal", () => FALLOS.length],
+  ["parejas", "Relacionar conceptos", "Puertos, capas OSI, leyes, patrones…", () => GRUPOS.length],
 ];
 
 export function verRetos() {
-  pintar(el("h1", {}, "Retos de código"), el("p", {}, "Cortos y de escribir o tocar. También suman para la racha."),
-    el("div", { class: "modos juegos" },
-      JUEGOS.map(([id, t, d, n]) => el("a", { class: "modo", href: `#reto/${id}` }, el("strong", {}, t), el("span", {}, d), barra(hechos(id).length / n(), t), el("small", {}, `${hechos(id).length} de ${n()}`))),
-      el("a", { class: "modo", href: "#reto/relampago" }, el("strong", {}, "Relámpago"), el("span", {}, "Binario, subredes, permisos y RAID contrarreloj. No se acaban nunca"), el("small", {}, `Récord: ${e.partida.cuenta.relampago}`))));
+  const fila = (id, t, d, n) => el("li", {}, el("a", { href: `#reto/${id}` }, el("span", { class: "nombre" }, t, el("small", {}, d)), el("span", { class: "cuenta suave" }, n)));
+  pintar(el("h1", {}, "Retos de código"),
+    el("ul", { class: "temas" },
+      JUEGOS.map(([id, t, d, n]) => fila(id, t, d, `${hechos(id).length} de ${n()}`)),
+      fila("relampago", "Cálculo", "Binario, subredes, permisos y RAID, con o sin reloj", `Récord: ${e.partida.cuenta.relampago}`)));
 }
 let limpiar = null;
 export function pararReto() {
@@ -67,8 +67,8 @@ function sql(id) {
   const x = EJERCICIOS.find((q) => q.id === id);
   if (!x) {
     const h = hechos("sql");
-    return pintar(cabecera("Taller de SQL"), el("p", {}, "Escribes la consulta, se ejecuta en una base de datos de prueba y se compara el resultado. Vale cualquier forma correcta."),
-      [1, 2, 3].map((n) => [el("h2", {}, ["", "Para empezar", "Uniones y grupos", "Para nota"][n]), el("ul", { class: "ejercicios" }, EJERCICIOS.filter((q) => q.nivel === n).map((q) =>
+    return pintar(cabecera("Consultas SQL"), el("p", {}, "Escribes la consulta, se ejecuta en una base de datos de prueba y se compara el resultado. Vale cualquier forma correcta."),
+      [1, 2, 3].map((n) => [el("h2", {}, ["", "Básicas", "Uniones y grupos", "Avanzadas"][n]), el("ul", { class: "ejercicios" }, EJERCICIOS.filter((q) => q.nivel === n).map((q) =>
         el("li", {}, el("a", { href: `#reto/sql/${q.id}`, class: h.includes(q.id) ? "hecho" : "" }, el("strong", {}, q.tema), el("span", {}, enLinea(q.texto)), h.includes(q.id) && el("span", { class: "sello" }, "Hecho")))))]));
   }
   const caja = el("textarea", { id: "consulta", rows: 5, spellcheck: "false", autocapitalize: "off", autocomplete: "off", autocorrect: "off", placeholder: "SELECT …", onkeydown: (ev) => { if (ev.key === "Enter" && (ev.metaKey || ev.ctrlKey)) ejecutar(); } });
@@ -84,9 +84,9 @@ function sql(id) {
       return salida.replaceChildren(el("p", { class: "aviso" }, err.message));
     }
     const r = comprobar(SQL, x, caja.value);
-    const p = r.bien ? superarReto("sql", x.id, true, x.nivel) : null;
+    if (r.bien) superarReto("sql", x.id, true, x.nivel);
     salida.replaceChildren(el("div", { class: `veredicto ${r.bien ? "bien" : "mal"}` },
-      el("p", { class: "titular" }, r.bien ? "¡Correcta!" : r.error ? "La base de datos no la entiende" : "Todavía no", p && premio(p)),
+      el("p", { class: "titular" }, r.bien ? "Correcta" : r.error ? "La base de datos no la entiende" : "Todavía no"),
       r.error ? el("pre", {}, r.error) : r.motivo && el("p", {}, r.motivo),
       r.tabla?.columns.length > 0 && tablaDatos(r.tabla),
       r.bien && el("div", { class: "acciones" }, siguiente ? enlace("Siguiente", `#reto/sql/${siguiente.id}`, "boton principal") : enlace("Ver todos", "#reto/sql", "boton principal"))));
@@ -119,10 +119,10 @@ function terminal(consola) {
     let acabada = false;
     const acabar = (bien) => {
       acabada = true;
-      const p = superarReto("terminal", o.id, bien);
+      superarReto("terminal", o.id, bien);
       if (!bien) q.push(o);
       entrada.readOnly = true;
-      historia.append(el("p", { class: bien ? "ok" : "ko" }, bien ? "Correcto " : "Era: ", bien ? premio(p) : el("code", {}, o.r[0])), el("p", {}, o.nota));
+      historia.append(el("p", { class: bien ? "ok" : "ko" }, bien ? "Correcto " : "Era: ", !bien && el("code", {}, o.r[0])), el("p", {}, o.nota));
       pie.replaceChildren(boton("Siguiente", siguiente, "principal grande"));
       pie.firstChild.focus({ preventScroll: true });
     };
@@ -170,15 +170,15 @@ function ordena() {
         return pie.replaceChildren(el("p", { class: "aviso" }, `Casi. Fíjate en la línea ${n + 1}: toca las que sobren para quitarlas.`), boton("Comprobar", mirar, "principal"));
       }
       acabado = true;
-      const p = superarReto("ordena", f.id, bien, 2);
+      superarReto("ordena", f.id, bien, 2);
       if (!bien) {
         q.push(f);
         puestas.splice(0, puestas.length, ...f.lineas.map((texto, i) => ({ texto, i })));
       }
       dibujar();
-      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "¡En orden!" : "Este es el orden", bien && premio(p)), el("p", {}, f.nota), boton("Siguiente", siguiente, "principal grande")));
+      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "Correcto" : "Este es el orden"), el("p", {}, f.nota), boton("Siguiente", siguiente, "principal grande")));
     };
-    pintar(cabecera("Ordena el código"), el("p", { class: "enunciado" }, `${f.titulo} `, el("span", { class: "sello" }, f.lenguaje)), zona, monton, pie);
+    pintar(cabecera("Ordenar código"), el("p", { class: "enunciado" }, `${f.titulo} `, el("span", { class: "sello" }, f.lenguaje)), zona, monton, pie);
     dibujar();
   };
   siguiente();
@@ -193,18 +193,18 @@ function imprime() {
     const pie = el("div", { role: "status" });
     const ops = barajar([x.salida, ...x.malas]).map((t) => boton(el("code", { class: "bloque" }, t), () => {
       const bien = t === x.salida;
-      const p = superarReto("imprime", x.id, bien);
+      superarReto("imprime", x.id, bien);
       if (!bien) q.push(x);
       for (const b of ops) {
         b.disabled = true;
         if (b.textContent === x.salida) b.classList.add("bien");
         else if (b.textContent === t) b.classList.add("mal");
       }
-      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "¡Eso imprime!" : "No imprime eso", bien && premio(p)), el("p", {}, x.nota), boton("Siguiente", siguiente, "principal grande", { id: "seguir" })));
+      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "Correcto" : "Incorrecto"), el("p", {}, x.nota), boton("Siguiente", siguiente, "principal grande", { id: "seguir" })));
       document.getElementById("seguir").focus({ preventScroll: true });
       pie.scrollIntoView({ block: "nearest", behavior: "smooth" });
     }, "respuesta salida-op"));
-    pintar(cabecera("¿Qué imprime?"), el("p", {}, el("span", { class: "sello" }, x.lenguaje)), bloqueCodigo(x.codigo), el("div", { class: "opciones" }, ops), pie);
+    pintar(cabecera("Salida de un programa"), el("p", {}, el("span", { class: "sello" }, x.lenguaje)), bloqueCodigo(x.codigo), el("div", { class: "opciones" }, ops), pie);
   };
   siguiente();
 }
@@ -224,15 +224,15 @@ function caza() {
         return pie.replaceChildren(el("p", { class: "aviso" }, "Esa está bien. Te queda un intento."));
       }
       const bien = i === x.mala;
-      const p = superarReto("caza", x.id, bien);
+      superarReto("caza", x.id, bien);
       if (!bien) q.push(x);
       lineas.forEach((b) => (b.disabled = true));
       lineas[x.mala].classList.add("pillada");
-      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "¡Cazado!" : `Estaba en la línea ${x.mala + 1}`, bien && premio(p)), el("p", {}, "Arreglo:"), bloqueCodigo(x.arreglo), el("p", {}, x.nota), boton("Siguiente", siguiente, "principal grande", { id: "seguir" })));
+      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "Correcto" : `Estaba en la línea ${x.mala + 1}`), el("p", {}, "Arreglo:"), bloqueCodigo(x.arreglo), el("p", {}, x.nota), boton("Siguiente", siguiente, "principal grande", { id: "seguir" })));
       document.getElementById("seguir").focus({ preventScroll: true });
       pie.scrollIntoView({ block: "nearest", behavior: "smooth" });
     }, "linea-codigo"));
-    pintar(cabecera("Caza el fallo"), el("p", { class: "enunciado" }, `${x.texto} `, el("span", { class: "sello" }, x.lenguaje)), el("p", { class: "suave" }, "Una línea está mal. Tócala."), el("ol", { class: "puestas" }, lineas.map((l) => el("li", {}, l))), pie);
+    pintar(cabecera("Encontrar el error"), el("p", { class: "enunciado" }, `${x.texto} `, el("span", { class: "sello" }, x.lenguaje)), el("p", { class: "suave" }, "Una línea está mal. Tócala."), el("ol", { class: "puestas" }, lineas.map((l) => el("li", {}, l))), pie);
   };
   siguiente();
 }
@@ -240,7 +240,7 @@ function caza() {
 /* ---------- Parejas ---------- */
 function parejas(id) {
   const g = GRUPOS.find((x) => x.id === id);
-  if (!g) return pintar(cabecera("Parejas"), el("p", {}, "Une cada cosa con la suya. Salen seis al azar en cada partida."), el("div", { class: "modos" }, GRUPOS.map((x) => el("a", { class: "modo", href: `#reto/parejas/${x.id}` }, el("strong", {}, x.nombre), el("small", {}, hechos("parejas").includes(x.id) ? "Superada" : `${x.pares.length} parejas`)))));
+  if (!g) return pintar(cabecera("Relacionar conceptos"), el("p", {}, "Une cada cosa con la suya. Salen seis al azar en cada partida."), el("div", { class: "modos" }, GRUPOS.map((x) => el("a", { class: "modo", href: `#reto/parejas/${x.id}` }, el("strong", {}, x.nombre), el("small", {}, hechos("parejas").includes(x.id) ? "Superada" : `${x.pares.length} parejas`)))));
   const jugar = () => {
     const pares = barajar(g.pares).slice(0, 6);
     let elegida = null;
@@ -275,8 +275,8 @@ function parejas(id) {
       elegida = null;
       if (quedan) return;
       const bien = fallos <= 2;
-      const p = superarReto("parejas", g.id, bien);
-      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, fallos ? `Con ${plural(fallos, "error", "errores")}` : "¡Sin un error!", bien && premio(p)), !bien && el("p", {}, "Para superarla, como mucho dos errores."), el("div", { class: "acciones" }, boton("Otra partida", jugar, "principal"), enlace("Otro grupo", "#reto/parejas"))));
+      superarReto("parejas", g.id, bien);
+      pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, fallos ? `Con ${plural(fallos, "error", "errores")}` : "Sin errores"), !bien && el("p", {}, "Para superarla, como mucho dos errores."), el("div", { class: "acciones" }, boton("Otra partida", jugar, "principal"), enlace("Otro grupo", "#reto/parejas"))));
     };
     const columna = (lado) => el("div", {}, barajar(pares.map((x, i) => i)).map((i) => {
       const b = boton(pares[i][lado], () => pulsar(b, lado, i), "pareja", { "aria-pressed": "false" });
@@ -289,7 +289,7 @@ function parejas(id) {
 
 /* ---------- Relámpago ---------- */
 function relampago() {
-  const portada = (texto) => pintar(cabecera("Relámpago"), el("p", {}, texto ?? "Un minuto. Cada acierto suma un punto y cada fallo quita tres segundos."), el("p", {}, `Tu récord: ${e.partida.cuenta.relampago}`), el("div", { class: "acciones" }, boton("Empezar", jugar, "principal grande")), el("h2", {}, "Sin prisa"), el("p", {}, "Las mismas cuentas, sin reloj y con la explicación."), boton("Practicar", practicar));
+  const portada = (texto) => pintar(cabecera("Cálculo"), el("p", {}, texto ?? "Un minuto. Cada acierto suma un punto y cada fallo quita tres segundos."), el("p", {}, `Tu récord: ${e.partida.cuenta.relampago}`), el("div", { class: "acciones" }, boton("Empezar", jugar, "principal grande")), el("h2", {}, "Sin prisa"), el("p", {}, "Las mismas cuentas, sin reloj y con la explicación."), boton("Practicar", practicar));
   function jugar() {
     let fin = Date.now() + 60000;
     let puntos = 0;
@@ -304,7 +304,7 @@ function relampago() {
       if (puntos > 0) superarReto("relampago", `r${Math.min(20, Math.floor(puntos / 5))}`, puntos >= 5, Math.max(1, Math.min(5, Math.floor(puntos / 5))));
       else revisar();
       salvar("partida");
-      portada(`${plural(puntos, "punto", "puntos")}. ${record ? "¡Récord nuevo!" : "Otra vez será."}`);
+      portada(`${plural(puntos, "punto", "puntos")}. ${record ? "Récord nuevo." : ""}`);
     };
     const nueva = () => {
       const x = generar(Math.random, ultimo);
@@ -339,13 +339,13 @@ function relampago() {
       const pie = el("div", { role: "status" });
       const ops = x.respuestas.map((r, i) => boton(enLinea(r), () => {
         const bien = i === x.correcta;
-        const p = superarReto("calculo", x.generador, bien);
+        superarReto("calculo", x.generador, bien);
         ops.forEach((b, j) => {
           b.disabled = true;
           if (j === x.correcta) b.classList.add("bien");
           else if (j === i) b.classList.add("mal");
         });
-        pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "¡Bien!" : "No era esa", bien && premio(p)), el("p", {}, enLinea(x.explicacion)), boton("Siguiente", nueva, "principal grande", { id: "seguir" })));
+        pie.replaceChildren(el("div", { class: `veredicto ${bien ? "bien" : "mal"}` }, el("p", { class: "titular" }, bien ? "Correcta" : "Incorrecta"), el("p", {}, enLinea(x.explicacion)), boton("Siguiente", nueva, "principal grande", { id: "seguir" })));
         document.getElementById("seguir").focus({ preventScroll: true });
       }, "respuesta"));
       pintar(volver("#retos", "Retos"), el("p", { class: "suave" }, x.tipo), el("div", { class: "enunciado" }, el("p", {}, enLinea(x.pregunta))), el("div", { class: "opciones" }, ops), pie);
