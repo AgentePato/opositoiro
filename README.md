@@ -2,7 +2,7 @@
 
 Preguntas tipo test, supuestos prácticos y retos de código para preparar la oposición de **Técnicos Auxiliares de Informática (C1), convocatoria 2026**. Se juega en el navegador y hay un pato al que cuidar.
 
-**Entrar: <https://agentepato.github.io/tai-test/>**
+**Entrar: <https://agentepato.github.io/opositoiro/>**
 
 ## Qué hay
 
@@ -65,7 +65,7 @@ node validar.js
 node --test pruebas/*.test.js
 ```
 
-Hace falta Node 22 o posterior; no hay nada que instalar.
+GitHub pasa las dos comprobaciones en cada pull request. Hace falta Node 22 o posterior; no hay nada que instalar.
 
 ## Cómo está hecha
 
