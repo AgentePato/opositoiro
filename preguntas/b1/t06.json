@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 6,
   "titulo": "La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t06-001",
@@ -47,9 +47,9 @@
       ],
       "correcta": 4,
       "explicacion": "Garantiza origen e integridad.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 3",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 3. Comprobada en: art. 3 Reglamento (UE) 910/2014",
       "dificultad": "fácil",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -467,6 +467,230 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t06-030",
+      "pregunta": "¿Qué tres niveles de seguridad define eIDAS para los medios de identificación electrónica?",
+      "respuestas": [
+        "Bajo, medio y cualificado",
+        "Básico, medio y alto",
+        "Bajo, sustancial y alto",
+        "Simple, avanzado y cualificado"
+      ],
+      "correcta": 3,
+      "explicacion": "Básica, media y alta son las categorías del ENS. Simple, avanzada y cualificada son tipos de firma.",
+      "fuente": "Art. 8 Reglamento (UE) 910/2014",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-031",
+      "pregunta": "Un juez recibe un documento con una firma electrónica no cualificada. ¿Qué dice eIDAS?",
+      "respuestas": [
+        "Debe rechazarla, porque carece de efectos",
+        "Vale igual que una firma manuscrita",
+        "Solo vale si la otra parte la acepta",
+        "No puede rechazarla solo por no ser cualificada"
+      ],
+      "correcta": 4,
+      "explicacion": "Se admite como prueba, aunque la equivalencia con la manuscrita queda reservada a la cualificada.",
+      "fuente": "Art. 25.1 Reglamento (UE) 910/2014",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-032",
+      "pregunta": "¿Cuál NO es un requisito de la firma electrónica avanzada?",
+      "respuestas": [
+        "Detectar cambios posteriores en los datos firmados",
+        "Estar vinculada al firmante de manera única",
+        "Permitir la identificación del firmante",
+        "Basarse en un certificado cualificado"
+      ],
+      "correcta": 4,
+      "explicacion": "El certificado cualificado y el dispositivo cualificado son lo que convierte la firma avanzada en cualificada.",
+      "fuente": "Arts. 3.12 y 26 Reglamento (UE) 910/2014",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-033",
+      "pregunta": "¿De qué presunción goza un sello electrónico cualificado?",
+      "respuestas": [
+        "De equivalencia con la firma manuscrita del creador",
+        "De la veracidad del contenido del documento",
+        "De la integridad y el origen correcto de los datos",
+        "De la exactitud de la fecha y hora"
+      ],
+      "correcta": 3,
+      "explicacion": "La exactitud de la fecha y la hora es la presunción del sello cualificado de tiempo.",
+      "fuente": "Art. 35.2 Reglamento (UE) 910/2014",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-034",
+      "pregunta": "Un sello cualificado de tiempo electrónico permite presumir:",
+      "respuestas": [
+        "La capacidad legal de la persona firmante",
+        "La exactitud de la fecha y hora que indica",
+        "La confidencialidad de los datos sellados",
+        "La identidad de quien envió el documento"
+      ],
+      "correcta": 2,
+      "explicacion": "También se presume la integridad de los datos a los que se vinculan esa fecha y hora.",
+      "fuente": "Art. 41.2 Reglamento (UE) 910/2014",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-035",
+      "pregunta": "Una firma cualificada basada en un certificado emitido en Portugal, en España:",
+      "respuestas": [
+        "Se reconoce como firma cualificada",
+        "Necesita una homologación previa",
+        "Vale solo como firma simple",
+        "Debe validarse ante notario"
+      ],
+      "correcta": 1,
+      "explicacion": "El reconocimiento alcanza a todos los Estados miembros.",
+      "fuente": "Art. 25.3 Reglamento (UE) 910/2014",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-036",
+      "pregunta": "¿Qué trámite puede evitar que alguien acuda en persona a pedir un certificado cualificado?",
+      "respuestas": [
+        "Que su firma en la solicitud esté legitimada ante notario",
+        "Que lo pida por teléfono desde un número registrado",
+        "Que aporte un volante de empadronamiento",
+        "Que envíe una fotocopia del DNI por correo ordinario"
+      ],
+      "correcta": 1,
+      "explicacion": "La regla general es la personación. También hay sistemas de identificación a distancia regulados por orden ministerial.",
+      "fuente": "Art. 7 Ley 6/2020",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-037",
+      "pregunta": "¿Qué debe hacer un prestador si se compromete la clave privada de un firmante?",
+      "respuestas": [
+        "Renovarlo con la misma clave",
+        "Esperar a que caduque",
+        "Convertirlo en un certificado de sello",
+        "Revocar el certificado"
+      ],
+      "correcta": 4,
+      "explicacion": "El riesgo para el secreto de los datos de creación de firma es causa de revocación.",
+      "fuente": "Art. 5.1.b) Ley 6/2020",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre los certificados según la Ley 6/2020:",
+      "respuestas": [
+        "Los prestadores guardan siempre copia de la clave privada",
+        "El fallecimiento del firmante causa la revocación",
+        "Se extinguen por caducidad o por revocación",
+        "Pueden expedirse con un pseudónimo"
+      ],
+      "correcta": 1,
+      "explicacion": "Los prestadores no pueden almacenar ni copiar los datos de creación de firma, salvo cuando los gestionan en nombre del titular.",
+      "fuente": "Arts. 4, 5, 6 y 9 Ley 6/2020",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-039",
+      "pregunta": "Una tienda manda publicidad por correo a un cliente sobre productos similares a los que compró. ¿Puede?",
+      "respuestas": [
+        "Sí, si obtuvo los datos lícitamente y permite oponerse",
+        "Sí, y no hace falta ofrecer la baja",
+        "No, siempre necesita un consentimiento nuevo",
+        "Solo si lo autoriza la AEPD"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la excepción de la relación contractual previa. Los productos deben ser de la propia empresa y similares a los contratados.",
+      "fuente": "Art. 21.2 Ley 34/2002",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-040",
+      "pregunta": "¿Qué multa máxima fija la LSSI para una infracción muy grave?",
+      "respuestas": [
+        "300.000 euros",
+        "150.000 euros",
+        "600.000 euros",
+        "1.000.000 de euros"
+      ],
+      "correcta": 3,
+      "explicacion": "Las graves van de 30.001 a 150.000 euros, y las leves llegan hasta 30.000.",
+      "fuente": "Art. 39.1 Ley 34/2002",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-041",
+      "pregunta": "¿Cómo tiene que ser el acceso a los datos identificativos de una tienda en línea?",
+      "respuestas": [
+        "Bajo petición por escrito",
+        "Permanente, fácil, directo y gratuito",
+        "Previo registro del visitante",
+        "Solo para clientes con compra hecha"
+      ],
+      "correcta": 2,
+      "explicacion": "Entre los datos están el nombre o denominación social, el domicilio y el correo electrónico.",
+      "fuente": "Art. 10.1 Ley 34/2002",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-042",
+      "pregunta": "¿Qué garantiza un servicio cualificado de entrega electrónica certificada?",
+      "respuestas": [
+        "La conservación de los datos durante diez años",
+        "El envío y la recepción de los datos, con fecha y hora",
+        "La traducción oficial del contenido enviado",
+        "La firma manuscrita equivalente del destinatario"
+      ],
+      "correcta": 2,
+      "explicacion": "Se presume la integridad de los datos, su envío por el remitente identificado, su recepción por el destinatario y la fecha y hora de ambos.",
+      "fuente": "Art. 43.2 Reglamento (UE) 910/2014",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t06-043",
+      "pregunta": "¿Qué autoridad puede obtener la identidad real tras un certificado con pseudónimo?",
+      "respuestas": [
+        "Ninguna, porque el pseudónimo es irreversible",
+        "Los órganos judiciales, en ejercicio de sus funciones",
+        "Cualquiera que reciba un documento firmado",
+        "Los clientes del prestador"
+      ],
+      "correcta": 2,
+      "explicacion": "El prestador debe comprobar la identidad real, conservar la documentación y revelarla cuando la pidan jueces u otras autoridades en sus funciones legales.",
+      "fuente": "Art. 8 Ley 6/2020",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
