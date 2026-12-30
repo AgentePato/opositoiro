@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 2,
   "titulo": "Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t02-001",
@@ -419,6 +419,230 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t02-027",
+      "pregunta": "¿Qué copia guarda solo lo que ha cambiado desde la última copia de cualquier tipo?",
+      "respuestas": [
+        "Completa",
+        "Incremental",
+        "Espejo",
+        "Diferencial"
+      ],
+      "correcta": 2,
+      "explicacion": "Es la más rápida de hacer y la que necesita más piezas para restaurar.",
+      "fuente": "Tipos de copia de seguridad",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-028",
+      "pregunta": "Copia completa el domingo y diferencial los demás días. ¿Cuántas copias hacen falta para restaurar el jueves?",
+      "respuestas": [
+        "4",
+        "1",
+        "5",
+        "2"
+      ],
+      "correcta": 4,
+      "explicacion": "Bastan la completa y la última diferencial, que ya contiene todos los cambios desde el domingo.",
+      "fuente": "Cálculo: completa más última diferencial",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-029",
+      "pregunta": "Una base ocupa 500 GB y cambia un 4 % al día. ¿Cuánto ocupan una completa y seis incrementales?",
+      "respuestas": [
+        "620 GB",
+        "520 GB",
+        "3.500 GB",
+        "740 GB"
+      ],
+      "correcta": 1,
+      "explicacion": "500 + 6 · 20 = 620 GB, sin contar compresión.",
+      "fuente": "Cálculo: completa más incrementales",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-030",
+      "pregunta": "Con los mismos datos, 500 GB y un 4 % de cambio diario en ficheros siempre distintos, ¿cuánto ocupan una completa y seis diferenciales?",
+      "respuestas": [
+        "740 GB",
+        "920 GB",
+        "1.000 GB",
+        "620 GB"
+      ],
+      "correcta": 2,
+      "explicacion": "Las diferenciales crecen: 20 + 40 + 60 + 80 + 100 + 120 = 420 GB.",
+      "fuente": "Cálculo: suma de diferenciales crecientes",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-031",
+      "pregunta": "¿Qué mide el RTO?",
+      "respuestas": [
+        "El tiempo máximo para recuperar el servicio",
+        "El tiempo entre dos averías",
+        "Los datos máximos que se pueden perder",
+        "El tiempo que se guardan las copias"
+      ],
+      "correcta": 1,
+      "explicacion": "Los datos que se pueden perder los mide el RPO.",
+      "fuente": "NIST SP 800-34, glosario",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-032",
+      "pregunta": "Una copia tarda 5 horas a 200 MB/s. ¿Cuánto se ha copiado, aproximadamente?",
+      "respuestas": [
+        "3,6 TB",
+        "360 GB",
+        "1 TB",
+        "36 TB"
+      ],
+      "correcta": 1,
+      "explicacion": "200 MB/s · 18.000 s = 3.600.000 MB = 3,6 TB.",
+      "fuente": "Cálculo: velocidad por tiempo",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-033",
+      "pregunta": "¿Qué orden de PostgreSQL hace una copia lógica de una base?",
+      "respuestas": [
+        "psql -l",
+        "pg_basebackup",
+        "pg_dump",
+        "pg_ctl"
+      ],
+      "correcta": 3,
+      "explicacion": "pg_basebackup hace una copia física de todo el clúster y pg_ctl arranca o detiene el servidor.",
+      "fuente": "Documentación de PostgreSQL, pg_dump",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-034",
+      "pregunta": "¿Qué hace `VACUUM` en PostgreSQL?",
+      "respuestas": [
+        "Hace una copia comprimida de la base",
+        "Recupera el espacio de filas muertas",
+        "Borra todas las filas de una tabla",
+        "Cierra las conexiones inactivas"
+      ],
+      "correcta": 2,
+      "explicacion": "Las actualizaciones y borrados dejan versiones antiguas que hay que limpiar. Autovacuum lo hace solo.",
+      "fuente": "Documentación de PostgreSQL, VACUUM",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-035",
+      "pregunta": "¿Qué hipervisor se instala directamente sobre el hardware?",
+      "respuestas": [
+        "El de tipo 2",
+        "El alojado",
+        "El de tipo 3",
+        "El de tipo 1"
+      ],
+      "correcta": 4,
+      "explicacion": "ESXi y Hyper-V son de tipo 1. El de tipo 2 funciona sobre un sistema operativo.",
+      "fuente": "Tipos de hipervisor",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-036",
+      "pregunta": "¿Qué consigue la deduplicación en un sistema de copias?",
+      "respuestas": [
+        "Ordenar los bloques por fecha",
+        "Hacer dos copias de cada bloque",
+        "Guardar una sola vez los bloques repetidos",
+        "Cifrar los bloques antes de enviarlos"
+      ],
+      "correcta": 3,
+      "explicacion": "Ahorra mucho cuando hay muchas máquinas parecidas. No sustituye a tener otra copia fuera.",
+      "fuente": "Tecnologías de copia de seguridad",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-037",
+      "pregunta": "¿Qué protocolo usan de forma nativa los clientes Windows para carpetas compartidas?",
+      "respuestas": [
+        "NFS",
+        "FTP",
+        "SMB",
+        "iSCSI"
+      ],
+      "correcta": 3,
+      "explicacion": "NFS es el habitual en Linux y Unix. iSCSI ofrece bloques, no ficheros.",
+      "fuente": "Documentación de Microsoft, SMB",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre un RAID:",
+      "respuestas": [
+        "RAID 1 duplica los datos en espejo",
+        "Sustituye a las copias de seguridad",
+        "RAID 0 no ofrece redundancia",
+        "Mantiene el servicio si falla un disco"
+      ],
+      "correcta": 2,
+      "explicacion": "Un borrado por error o un cifrado malicioso se replica al instante en todo el RAID.",
+      "fuente": "Administración de almacenamiento",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-039",
+      "pregunta": "Un volumen RAID 6 de 10 discos sufre el fallo de dos a la vez. ¿Qué ocurre?",
+      "respuestas": [
+        "Pasa a ser un RAID 5 con reserva",
+        "Pierde los datos de los dos discos",
+        "Pierde todos los datos",
+        "Sigue funcionando, ya sin tolerancia"
+      ],
+      "correcta": 4,
+      "explicacion": "RAID 6 guarda dos paridades. Un tercer fallo antes de reconstruir sí perdería los datos.",
+      "fuente": "Cálculo: dos discos de paridad",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t02-040",
+      "pregunta": "¿Qué herramienta de línea de órdenes programa copias entre equipos Linux y envía solo las diferencias?",
+      "respuestas": [
+        "rsync",
+        "tar",
+        "dd",
+        "gzip"
+      ],
+      "correcta": 1,
+      "explicacion": "tar empaqueta, gzip comprime y dd copia bloque a bloque.",
+      "fuente": "Página de manual rsync(1)",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
