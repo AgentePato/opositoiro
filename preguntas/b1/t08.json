@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 8,
   "titulo": "Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos. Esquema Nacional de Seguridad y de Interoperabilidad. Guías CCN-STIC 800. Normas técnicas de Interoperabilidad",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t08-001",
@@ -303,9 +303,9 @@
       ],
       "correcta": 1,
       "explicacion": "Desde la Ley 39/2015.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 8, test, pregunta 19",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 8, test, pregunta 19. Comprobada en: art. 30.2 Ley 39/2015",
       "dificultad": "difícil",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -383,9 +383,9 @@
       ],
       "correcta": 4,
       "explicacion": "Mediante modelos de datos comunes.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 8, test, pregunta 24",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 8, test, pregunta 24. Comprobada en: art. 6 RD 4/2010",
       "dificultad": "media",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -531,6 +531,230 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t08-034",
+      "pregunta": "Un plazo de días se cuenta, según la Ley 39/2015, a partir de:",
+      "respuestas": [
+        "El día en que se firma el acto",
+        "El día siguiente a la notificación",
+        "El mismo día de la notificación",
+        "El lunes siguiente a la notificación"
+      ],
+      "correcta": 2,
+      "explicacion": "Si el último día es inhábil, el plazo se prorroga al primer día hábil siguiente.",
+      "fuente": "Art. 30.3 Ley 39/2015",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-035",
+      "pregunta": "Notifican un acto el lunes 31 de enero de 2028 con un plazo de un mes. ¿Cuándo vence, si no hay festivos?",
+      "respuestas": [
+        "El 28 de febrero de 2028",
+        "El 29 de febrero de 2028",
+        "El 1 de marzo de 2028",
+        "El 2 de marzo de 2028"
+      ],
+      "correcta": 2,
+      "explicacion": "Si en el mes de vencimiento no existe ese día, el plazo expira el último día del mes. 2028 es bisiesto y el 29 de febrero cae en martes.",
+      "fuente": "Art. 30.4 y 30.5 Ley 39/2015",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-036",
+      "pregunta": "El lunes es fiesta en el municipio de la persona interesada, pero no en la sede del órgano. Ese día es:",
+      "respuestas": [
+        "Hábil solo para el órgano",
+        "Hábil en todo caso",
+        "Inhábil en todo caso",
+        "Inhábil solo si lo solicita"
+      ],
+      "correcta": 3,
+      "explicacion": "Basta con que sea inhábil en uno de los dos sitios.",
+      "fuente": "Art. 30.6 Ley 39/2015",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-037",
+      "pregunta": "Un plazo fijado en horas no puede durar más de:",
+      "respuestas": [
+        "24 horas",
+        "72 horas",
+        "48 horas",
+        "12 horas"
+      ],
+      "correcta": 1,
+      "explicacion": "Si dura más, debe expresarse en días. Las horas se entienden hábiles salvo que se diga otra cosa.",
+      "fuente": "Art. 30.1 Ley 39/2015",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-038",
+      "pregunta": "¿Cuál de estas notificaciones NO puede hacerse por medios electrónicos?",
+      "respuestas": [
+        "La que contiene un cheque a favor del interesado",
+        "La que concede un plazo de alegaciones",
+        "La dirigida a una persona jurídica",
+        "La que deniega una subvención"
+      ],
+      "correcta": 1,
+      "explicacion": "También se excluyen las que llevan elementos que no se pueden convertir a formato electrónico.",
+      "fuente": "Art. 41.2 Ley 39/2015",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-039",
+      "pregunta": "¿En qué momento se entiende practicada una notificación electrónica?",
+      "respuestas": [
+        "Cuando la firma el órgano",
+        "A los diez días hábiles del envío",
+        "Cuando se envía el aviso por correo",
+        "Cuando se accede a su contenido"
+      ],
+      "correcta": 4,
+      "explicacion": "Si es obligatoria o elegida y no se abre en diez días naturales, se entiende rechazada.",
+      "fuente": "Art. 43.2 Ley 39/2015",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-040",
+      "pregunta": "¿Qué medidas agrupa el marco operacional del anexo II del ENS?",
+      "respuestas": [
+        "Las que organizan globalmente la seguridad",
+        "Las que protegen la operación del sistema",
+        "Las que sancionan los incumplimientos",
+        "Las que protegen activos concretos"
+      ],
+      "correcta": 2,
+      "explicacion": "Los tres grupos son marco organizativo [org], marco operacional [op] y medidas de protección [mp].",
+      "fuente": "Anexo II RD 311/2022",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-041",
+      "pregunta": "Un sistema tiene confidencialidad en BAJO y disponibilidad en MEDIO. Las demás dimensiones no están afectadas. Su categoría es:",
+      "respuestas": [
+        "MEDIA, y la confidencialidad sigue en nivel BAJO",
+        "ALTA, porque hay dos dimensiones afectadas",
+        "MEDIA, y la confidencialidad sube a nivel MEDIO",
+        "BÁSICA, porque solo una dimensión llega a MEDIO"
+      ],
+      "correcta": 1,
+      "explicacion": "Manda la dimensión con el nivel más alto. La categoría no cambia el nivel de las demás dimensiones.",
+      "fuente": "Anexo I.4 RD 311/2022",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-042",
+      "pregunta": "Si un incidente causaría un perjuicio grave a la organización, el nivel de esa dimensión es:",
+      "respuestas": [
+        "BAJO",
+        "ALTO",
+        "CRÍTICO",
+        "MEDIO"
+      ],
+      "correcta": 4,
+      "explicacion": "Perjuicio limitado es BAJO, grave es MEDIO y muy grave es ALTO. No existe el nivel crítico.",
+      "fuente": "Anexo I.3 RD 311/2022",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-043",
+      "pregunta": "En el ENS, ¿quién determina los requisitos de seguridad de los servicios prestados?",
+      "respuestas": [
+        "El responsable del servicio",
+        "El responsable del sistema",
+        "El CCN-CERT",
+        "El administrador de la red"
+      ],
+      "correcta": 1,
+      "explicacion": "El responsable de la información fija los de la información, el de seguridad decide cómo satisfacerlos y el del sistema los implanta.",
+      "fuente": "Art. 13.2 RD 311/2022",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-044",
+      "pregunta": "En una auditoría de un sistema de categoría ALTA aparecen deficiencias graves. ¿Quién puede suspender temporalmente su operación?",
+      "respuestas": [
+        "El responsable de la información",
+        "El auditor externo",
+        "El responsable del sistema",
+        "El delegado de protección de datos"
+      ],
+      "correcta": 3,
+      "explicacion": "Puede suspender el tratamiento, el servicio o toda la operación hasta que se subsanen las deficiencias.",
+      "fuente": "Art. 31.6 RD 311/2022",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-045",
+      "pregunta": "¿Qué dispara una auditoría extraordinaria del ENS?",
+      "respuestas": [
+        "El cambio de ministro del departamento",
+        "El fin de cada ejercicio presupuestario",
+        "Una modificación sustancial del sistema",
+        "La compra de equipos de escritorio"
+      ],
+      "correcta": 3,
+      "explicacion": "Además, su fecha reinicia el cómputo de los dos años de la auditoría ordinaria.",
+      "fuente": "Art. 31.1 RD 311/2022",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-046",
+      "pregunta": "¿Qué tipo de estándares deben usar las Administraciones según el ENI?",
+      "respuestas": [
+        "Propietarios del fabricante con mejor oferta",
+        "Solo los desarrollados en España",
+        "Solo los aprobados por el Congreso",
+        "Abiertos y, de forma complementaria, de uso generalizado"
+      ],
+      "correcta": 4,
+      "explicacion": "El objetivo es que ciudadanos y Administraciones puedan elegir tecnología con independencia.",
+      "fuente": "Art. 11.1 RD 4/2010",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t08-047",
+      "pregunta": "¿Dónde se guardan los documentos electrónicos de procedimientos ya finalizados?",
+      "respuestas": [
+        "En el tablón de anuncios",
+        "En el archivo electrónico único",
+        "En el registro electrónico general",
+        "En la sede electrónica asociada"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada Administración debe mantener el suyo, con formatos que permitan consultarlos con el paso del tiempo.",
+      "fuente": "Art. 17.1 Ley 39/2015",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

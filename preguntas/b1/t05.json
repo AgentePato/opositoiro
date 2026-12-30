@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 5,
   "titulo": "Políticas de igualdad y contra la violencia de género. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t05-001",
@@ -63,9 +63,9 @@
       ],
       "correcta": 1,
       "explicacion": "Aun sin convivencia.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 5, test, pregunta 4",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 5, test, pregunta 4. Comprobada en: art. 1.1 LO 1/2004",
       "dificultad": "media",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -467,6 +467,246 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t05-030",
+      "pregunta": "Tratar peor a una mujer por presentar una denuncia de discriminación por sexo es:",
+      "respuestas": [
+        "Discriminación por razón de sexo",
+        "Una falta de respeto sin relevancia legal",
+        "Un ajuste razonable",
+        "Una acción positiva"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la indemnidad frente a represalias: el trato adverso por quejarse también es discriminación.",
+      "fuente": "Art. 9 LO 3/2007",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-031",
+      "pregunta": "¿Qué diferencia al acoso sexual del acoso por razón de sexo?",
+      "respuestas": [
+        "El primero es de naturaleza sexual",
+        "El segundo solo existe si hay contacto físico",
+        "El segundo no se considera discriminatorio",
+        "El primero exige una relación laboral"
+      ],
+      "correcta": 1,
+      "explicacion": "El acoso por razón de sexo se hace en función del sexo de la persona, aunque el comportamiento no sea sexual. Ambos son discriminatorios.",
+      "fuente": "Art. 7 LO 3/2007",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-032",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las acciones positivas de la LO 3/2007:",
+      "respuestas": [
+        "También pueden adoptarlas entidades privadas",
+        "Se mantienen aunque la desigualdad haya desaparecido",
+        "Las adoptan los poderes públicos",
+        "Deben ser razonables y proporcionadas"
+      ],
+      "correcta": 2,
+      "explicacion": "Solo son aplicables mientras subsista la situación de desigualdad.",
+      "fuente": "Art. 11 LO 3/2007",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-033",
+      "pregunta": "Que la igualdad se tenga en cuenta en todas las políticas y normas se conoce como:",
+      "respuestas": [
+        "Paridad",
+        "Transversalidad",
+        "Acción positiva",
+        "Corresponsabilidad"
+      ],
+      "correcta": 2,
+      "explicacion": "El principio informa con carácter transversal la actuación de todos los poderes públicos.",
+      "fuente": "Art. 15 LO 3/2007",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-034",
+      "pregunta": "¿Qué se hace antes de fijar las medidas de un plan de igualdad?",
+      "respuestas": [
+        "Una auditoría externa de cuentas",
+        "Un diagnóstico de situación",
+        "Una consulta al Instituto de las Mujeres",
+        "Una votación de toda la plantilla"
+      ],
+      "correcta": 2,
+      "explicacion": "El plan es un conjunto ordenado de medidas que se adoptan después del diagnóstico.",
+      "fuente": "Art. 46.1 LO 3/2007",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-035",
+      "pregunta": "¿Puede aplicarse la LO 1/2004 si la pareja no convivía?",
+      "respuestas": [
+        "Solo si estaban casados",
+        "No, exige al menos un año de convivencia",
+        "Solo si tienen hijos en común",
+        "Sí, la ley dice «aun sin convivencia»"
+      ],
+      "correcta": 4,
+      "explicacion": "Alcanza a cónyuges, parejas y quienes lo hayan sido.",
+      "fuente": "Art. 1.1 LO 1/2004",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-036",
+      "pregunta": "Las víctimas de violencia de género tienen derecho a asesoramiento jurídico gratuito:",
+      "respuestas": [
+        "Desde justo antes de poner la denuncia",
+        "Desde que se dicta la orden de protección",
+        "Solo tras la sentencia condenatoria",
+        "Solo si carecen de recursos económicos"
+      ],
+      "correcta": 1,
+      "explicacion": "También tienen defensa y representación gratuitas en los procesos que tengan causa en la violencia padecida.",
+      "fuente": "Art. 20.1 LO 1/2004",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-037",
+      "pregunta": "Negar un ajuste razonable a una persona con discapacidad es, según la Ley 15/2022:",
+      "respuestas": [
+        "Discriminación por asociación",
+        "Discriminación múltiple",
+        "Discriminación indirecta",
+        "Discriminación directa"
+      ],
+      "correcta": 4,
+      "explicacion": "La ley lo dice expresamente al definir la discriminación directa.",
+      "fuente": "Art. 6.1.a) Ley 15/2022",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-038",
+      "pregunta": "Se rechaza a una persona porque su hijo tiene una discapacidad. ¿Qué discriminación es?",
+      "respuestas": [
+        "Por asociación",
+        "Interseccional",
+        "Indirecta",
+        "Por error"
+      ],
+      "correcta": 1,
+      "explicacion": "La persona sufre el trato por su relación con otra en la que concurre la causa. En la discriminación por error hay una apreciación equivocada de sus características.",
+      "fuente": "Art. 6 Ley 15/2022",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-039",
+      "pregunta": "La Ley 15/2022 protege frente a la discriminación a:",
+      "respuestas": [
+        "Las personas mayores de edad residentes",
+        "Solo las personas con nacionalidad española",
+        "Toda persona, tenga o no residencia legal",
+        "Las personas nacionales de la Unión Europea"
+      ],
+      "correcta": 3,
+      "explicacion": "La nacionalidad, la edad y la residencia legal no condicionan el derecho.",
+      "fuente": "Art. 2.1 Ley 15/2022",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-040",
+      "pregunta": "¿Cómo deben denominar las Administraciones a este colectivo, según el RDL 1/2013?",
+      "respuestas": [
+        "Minusválidos",
+        "Personas dependientes",
+        "Personas con discapacidad",
+        "Personas discapacitadas"
+      ],
+      "correcta": 3,
+      "explicacion": "La ley obliga a usar ese término en normas, resoluciones y comunicaciones.",
+      "fuente": "Art. 4.1 RDL 1/2013",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-041",
+      "pregunta": "Alguien necesita ayuda para varias actividades de la vida diaria dos o tres veces al día, sin apoyo permanente. Tiene:",
+      "respuestas": [
+        "Dependencia moderada, grado I",
+        "Dependencia severa, grado II",
+        "Gran dependencia, grado III",
+        "Dependencia leve, sin grado"
+      ],
+      "correcta": 2,
+      "explicacion": "Una vez al día sería grado I. Varias veces al día con pérdida total de autonomía sería grado III.",
+      "fuente": "Art. 26 Ley 39/2006",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-042",
+      "pregunta": "¿Cuál es el plazo máximo para resolver el reconocimiento de la dependencia?",
+      "respuestas": [
+        "12 meses",
+        "1 mes",
+        "3 meses",
+        "6 meses"
+      ],
+      "correcta": 3,
+      "explicacion": "El procedimiento empieza a instancia de la persona o de quien la represente.",
+      "fuente": "Art. 28.1 Ley 39/2006",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-043",
+      "pregunta": "¿Cuál de estos servicios está en el catálogo de la Ley 39/2006?",
+      "respuestas": [
+        "Seguro médico privado",
+        "Bono de transporte aéreo",
+        "Teleasistencia",
+        "Préstamo hipotecario bonificado"
+      ],
+      "correcta": 3,
+      "explicacion": "El catálogo incluye también ayuda a domicilio, centro de día y de noche, asistencia personal y atención residencial.",
+      "fuente": "Art. 15.1 Ley 39/2006",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t05-044",
+      "pregunta": "Una empresa tiene 60 empleados repartidos en tres centros de 20. ¿Debe reservar puestos para personas con discapacidad?",
+      "respuestas": [
+        "Sí, pero solo en uno de los tres centros",
+        "No, porque la reserva empieza en 100",
+        "No, porque ningún centro llega a 50",
+        "Sí, porque se cuenta la plantilla total"
+      ],
+      "correcta": 4,
+      "explicacion": "La obligación nace con 50 trabajadores y se calcula sobre toda la empresa, sin importar los centros ni el tipo de contrato.",
+      "fuente": "Art. 42.1 RDL 1/2013",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

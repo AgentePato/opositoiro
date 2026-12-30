@@ -10,15 +10,15 @@ Al cerrar un bloque se revisa al azar el 10 % de sus preguntas contra la fuente 
 
 Rama: `bloque-1`
 
-- [ ] Tema 1. Constitución y Corona
-- [ ] Tema 2. Cortes, TC y Defensor del Pueblo
-- [ ] Tema 3. El Gobierno
-- [ ] Tema 4. EBEP, transparencia y Agenda 2030
-- [ ] Tema 5. Igualdad, LGTBI, discapacidad y dependencia
-- [ ] Tema 6. Identidad y firma electrónica
-- [ ] Tema 7. Protección de datos e IA
-- [ ] Tema 8. Administración electrónica, ENS y ENI
-- [ ] Tema 9. Sedes, identificación y servicios comunes
+- [x] Tema 1. Constitución y Corona
+- [x] Tema 2. Cortes, TC y Defensor del Pueblo
+- [x] Tema 3. El Gobierno
+- [x] Tema 4. EBEP, transparencia y Agenda 2030
+- [x] Tema 5. Igualdad, LGTBI, discapacidad y dependencia
+- [x] Tema 6. Identidad y firma electrónica
+- [x] Tema 7. Protección de datos e IA
+- [x] Tema 8. Administración electrónica, ENS y ENI
+- [x] Tema 9. Sedes, identificación y servicios comunes
 
 ## Bloque 2. Tecnología básica
 

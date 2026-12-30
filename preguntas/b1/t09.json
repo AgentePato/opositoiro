@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 9,
   "titulo": "Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas, canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t09-001",
@@ -435,6 +435,246 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t09-028",
+      "pregunta": "¿A quién puede pertenecer la titularidad de una sede electrónica?",
+      "respuestas": [
+        "A cualquier empresa concesionaria de servicios",
+        "A la persona física que la programe",
+        "A un colegio profesional o sindicato",
+        "A una Administración u organismo público"
+      ],
+      "correcta": 4,
+      "explicacion": "También puede compartirse entre varios organismos públicos o entidades de Derecho Público.",
+      "fuente": "Art. 38.1 Ley 40/2015",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-029",
+      "pregunta": "¿En qué se diferencia un portal de internet de una sede electrónica?",
+      "respuestas": [
+        "El portal da información; en la sede se hacen los trámites identificados",
+        "El portal exige certificado; la sede es siempre de acceso libre y anónimo",
+        "No hay diferencia, son términos equivalentes",
+        "El portal solo existe en las entidades locales"
+      ],
+      "correcta": 1,
+      "explicacion": "El portal da acceso a la información publicada y, en su caso, a la sede correspondiente.",
+      "fuente": "Art. 39 Ley 40/2015 y art. 9 RD 203/2021",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-030",
+      "pregunta": "Una sede electrónica asociada:",
+      "respuestas": [
+        "No necesita acto de creación",
+        "Solo puede publicar información, sin ofrecer trámites",
+        "Se considera sede electrónica a todos los efectos",
+        "Depende siempre de otra Administración"
+      ],
+      "correcta": 3,
+      "explicacion": "Se crea por razones técnicas y organizativas, y su creación se publica en el boletín oficial.",
+      "fuente": "Art. 10 RD 203/2021",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-031",
+      "pregunta": "Un ayuntamiento crea su sede electrónica. ¿En qué boletín debe publicarlo?",
+      "respuestas": [
+        "En ninguno, basta con su web",
+        "En el BOE",
+        "En el de la provincia",
+        "En el de la Comunidad Autónoma"
+      ],
+      "correcta": 3,
+      "explicacion": "También se incluye en el directorio del Punto de Acceso General que corresponda.",
+      "fuente": "Art. 10.2 RD 203/2021",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-032",
+      "pregunta": "Un acto dictado por un sistema sin que intervenga directamente un empleado público es:",
+      "respuestas": [
+        "Una actuación administrativa automatizada",
+        "Un acto presunto por silencio",
+        "Una actuación material de hecho",
+        "Un acto nulo de pleno derecho"
+      ],
+      "correcta": 1,
+      "explicacion": "Antes de usarla hay que fijar qué órgano define, supervisa y audita el sistema, y cuál responde a efectos de impugnación.",
+      "fuente": "Art. 41 Ley 40/2015",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-033",
+      "pregunta": "En el ámbito estatal, ¿dónde se publica la resolución que autoriza una actuación automatizada?",
+      "respuestas": [
+        "En la sede electrónica",
+        "En el tablón del ministerio",
+        "En el Registro Mercantil",
+        "En el Portal de Transparencia de la UE"
+      ],
+      "correcta": 1,
+      "explicacion": "La resolución indica también los recursos que caben contra la actuación.",
+      "fuente": "Art. 13.2 RD 203/2021",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-034",
+      "pregunta": "¿Qué sistemas de firma admite la Ley 40/2015 para la actuación automatizada?",
+      "respuestas": [
+        "DNI electrónico y firma manuscrita digitalizada",
+        "Sello electrónico y código seguro de verificación",
+        "Firma biométrica y huella dactilar",
+        "Usuario y contraseña del jefe de servicio"
+      ],
+      "correcta": 2,
+      "explicacion": "El CSV permite comprobar la integridad del documento accediendo a la sede electrónica.",
+      "fuente": "Art. 42 Ley 40/2015",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-035",
+      "pregunta": "El certificado de un empleado público puede llevar, por seguridad pública:",
+      "respuestas": [
+        "Los datos de su superior",
+        "Solo su número de identificación profesional",
+        "Solo el nombre de pila",
+        "Un nombre inventado, sin ningún control oficial"
+      ],
+      "correcta": 2,
+      "explicacion": "Es una excepción pensada para casos en los que conviene no revelar la identidad.",
+      "fuente": "Art. 43.2 Ley 40/2015",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-036",
+      "pregunta": "Una persona sin medios electrónicos y no obligada a usarlos quiere hacer un trámite en línea. ¿Quién puede firmar por ella?",
+      "respuestas": [
+        "Nadie, debe comprar un certificado",
+        "Un funcionario habilitado, con su consentimiento",
+        "Un familiar, usando su propia contraseña",
+        "Cualquier empleado de la oficina, sin más requisitos"
+      ],
+      "correcta": 2,
+      "explicacion": "El funcionario usa su propio sistema de firma. La persona debe identificarse y dar su consentimiento expreso.",
+      "fuente": "Art. 12.2 Ley 39/2015",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-037",
+      "pregunta": "¿Qué refleja el asiento de un registro electrónico, entre otros datos?",
+      "respuestas": [
+        "La previsión de fecha de resolución",
+        "La dirección IP del servidor",
+        "El sueldo del funcionario que lo recibe",
+        "La fecha y hora de presentación"
+      ],
+      "correcta": 4,
+      "explicacion": "También un número, un epígrafe sobre su naturaleza, la identificación del interesado y los órganos de origen y destino.",
+      "fuente": "Art. 16.3 Ley 39/2015",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-038",
+      "pregunta": "¿Dónde está alojada la Dirección Electrónica Habilitada única?",
+      "respuestas": [
+        "En la sede electrónica de cada ayuntamiento adherido",
+        "En la sede de la Agencia Tributaria",
+        "En la sede del Punto de Acceso General de la AGE",
+        "En los servidores de Correos"
+      ],
+      "correcta": 3,
+      "explicacion": "Permite consultar en un mismo lugar las notificaciones de las Administraciones adheridas.",
+      "fuente": "Art. 44.2 RD 203/2021",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-039",
+      "pregunta": "Se pone la misma notificación en la DEHú y en la sede, y el interesado abre primero la de la sede. ¿Qué fecha vale?",
+      "respuestas": [
+        "La más favorable a la Administración",
+        "La del primer acceso",
+        "La del aviso por correo",
+        "La del segundo acceso"
+      ],
+      "correcta": 2,
+      "explicacion": "Cuando se usan los dos sistemas, los plazos cuentan desde el primer acceso a la notificación.",
+      "fuente": "Art. 42.1 RD 203/2021",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-040",
+      "pregunta": "¿Qué diferencia hay entre marca de tiempo y sello cualificado de tiempo?",
+      "respuestas": [
+        "La marca incluye siempre los segundos",
+        "El sello solo se usa en documentos en papel",
+        "En el sello interviene un prestador cualificado",
+        "En la marca interviene un notario"
+      ],
+      "correcta": 3,
+      "explicacion": "Los sellos de tiempo no cualificados se asimilan a las marcas de tiempo.",
+      "fuente": "Art. 50.1 RD 203/2021",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-041",
+      "pregunta": "Una Administración desarrolla una aplicación de la que tiene los derechos y otra se la pide. ¿Qué dice la Ley 40/2015?",
+      "respuestas": [
+        "Debe publicarla siempre como código abierto",
+        "Puede negarse sin tener que dar motivos",
+        "Debe venderla a precio de mercado, previa tasación",
+        "Debe ponerla a su disposición, salvo protección especial"
+      ],
+      "correcta": 4,
+      "explicacion": "Puede acordarse repercutir el coste. Declararla de fuentes abiertas es una posibilidad, no una obligación.",
+      "fuente": "Art. 157 Ley 40/2015",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t09-042",
+      "pregunta": "¿Qué órgano gestiona, en colaboración con otro ministerio, la Dirección Electrónica Habilitada única según el RD 203/2021?",
+      "respuestas": [
+        "El ministerio competente en Transformación Digital",
+        "El ministerio competente en materia de Defensa",
+        "La Agencia Española de Protección de Datos",
+        "El Consejo de Estado"
+      ],
+      "correcta": 1,
+      "explicacion": "El nombre de los ministerios cambia con cada Gobierno, pero la competencia sigue ligada a la transformación digital.",
+      "fuente": "Art. 44.1 RD 203/2021",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

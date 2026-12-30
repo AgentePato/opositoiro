@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 4,
   "titulo": "El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación: derechos y deberes, formas de provisión de puestos, promoción interna y carrera profesional; situaciones administrativas, incompatibilidades y régimen sancionador. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t04-001",
@@ -515,6 +515,230 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t04-033",
+      "pregunta": "¿Qué grupo de personal NO aparece en la clasificación de empleados públicos del EBEP?",
+      "respuestas": [
+        "Personal becario",
+        "Funcionarios interinos",
+        "Personal eventual",
+        "Personal laboral"
+      ],
+      "correcta": 1,
+      "explicacion": "Las cuatro clases son funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual.",
+      "fuente": "Art. 8.2 EBEP",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-034",
+      "pregunta": "¿Cuánto puede durar como máximo, según el EBEP, un interino nombrado por vacante?",
+      "respuestas": [
+        "3 años",
+        "5 años",
+        "2 años",
+        "18 meses"
+      ],
+      "correcta": 1,
+      "explicacion": "Es el máximo de la letra a) del artículo 10.1. El de acumulación de tareas es de nueve meses dentro de un período de dieciocho.",
+      "fuente": "Art. 10.1.a) EBEP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-035",
+      "pregunta": "Progresar de grado o categoría sin cambiar de puesto de trabajo se llama:",
+      "respuestas": [
+        "Carrera horizontal",
+        "Promoción interna vertical",
+        "Promoción interna horizontal",
+        "Carrera vertical"
+      ],
+      "correcta": 1,
+      "explicacion": "En la carrera vertical sí se asciende en la estructura de puestos. En la promoción interna se cambia de cuerpo o escala.",
+      "fuente": "Art. 16.3 EBEP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-036",
+      "pregunta": "¿Qué edad mínima hace falta para presentarse a un proceso selectivo?",
+      "respuestas": [
+        "14 años",
+        "16 años",
+        "21 años",
+        "18 años"
+      ],
+      "correcta": 2,
+      "explicacion": "Tampoco se puede superar la edad máxima de jubilación forzosa.",
+      "fuente": "Art. 56.1.c) EBEP",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-037",
+      "pregunta": "Ordene los pasos para adquirir la condición de funcionario de carrera:",
+      "respuestas": [
+        "Nombramiento, superar el proceso, toma de posesión, acatamiento de la Constitución",
+        "Superar el proceso, nombramiento, acatamiento de la Constitución, toma de posesión",
+        "Superar el proceso, acatamiento de la Constitución, toma de posesión, nombramiento",
+        "Superar el proceso, toma de posesión, nombramiento, acatamiento de la Constitución"
+      ],
+      "correcta": 2,
+      "explicacion": "Los requisitos son sucesivos. El nombramiento se publica en el diario oficial.",
+      "fuente": "Art. 62.1 EBEP",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-038",
+      "pregunta": "¿Cuál de estas causas hace perder la condición de funcionario de carrera?",
+      "respuestas": [
+        "La suspensión firme de funciones por dos años",
+        "La excedencia voluntaria por interés particular",
+        "El traslado forzoso con cambio de residencia",
+        "La sanción firme de separación del servicio"
+      ],
+      "correcta": 4,
+      "explicacion": "También se pierde por renuncia, pérdida de la nacionalidad, jubilación total o inhabilitación firme.",
+      "fuente": "Art. 63 EBEP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-039",
+      "pregunta": "Los trienios retribuyen:",
+      "respuestas": [
+        "La antigüedad, cada tres años de servicio",
+        "La especial dificultad del puesto",
+        "El rendimiento obtenido en el año",
+        "Los servicios fuera de la jornada"
+      ],
+      "correcta": 1,
+      "explicacion": "Son una retribución básica, con una cantidad igual para cada subgrupo o grupo.",
+      "fuente": "Art. 23.b) EBEP",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-040",
+      "pregunta": "¿Cuándo se pierde el puesto de trabajo por suspensión de funciones?",
+      "respuestas": [
+        "Siempre, desde el primer día",
+        "Nunca, porque se reserva",
+        "Cuando la suspensión pasa de 6 meses",
+        "Cuando la suspensión pasa de 3 meses"
+      ],
+      "correcta": 3,
+      "explicacion": "Con seis meses o menos se conserva el puesto. La suspensión firme por sanción no puede exceder de seis años.",
+      "fuente": "Art. 90 EBEP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-041",
+      "pregunta": "¿A los cuántos meses prescribe una falta leve?",
+      "respuestas": [
+        "A los 12 meses",
+        "A los 6 meses",
+        "A los 24 meses",
+        "A los 3 meses"
+      ],
+      "correcta": 2,
+      "explicacion": "Cuidado: la falta leve prescribe a los seis meses, pero su sanción lo hace al año.",
+      "fuente": "Art. 97.1 EBEP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-042",
+      "pregunta": "A una funcionaria le imponen una sanción por falta leve. ¿Cuándo prescribe esa sanción?",
+      "respuestas": [
+        "A los 6 meses",
+        "A los 2 años",
+        "Al año",
+        "A los 3 años"
+      ],
+      "correcta": 3,
+      "explicacion": "Las faltas leves prescriben a los seis meses y sus sanciones al año. En las graves y muy graves los dos plazos coinciden (2 y 3 años).",
+      "fuente": "Art. 97.1 EBEP",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-043",
+      "pregunta": "Si en un expediente disciplinario aparecen indicios fundados de delito:",
+      "respuestas": [
+        "Se resuelve primero la sanción administrativa",
+        "Se archiva sin más trámite",
+        "Se suspende y se avisa al Ministerio Fiscal",
+        "Se remite al Defensor del Pueblo"
+      ],
+      "correcta": 3,
+      "explicacion": "Además, los hechos probados en sentencia firme vinculan a la Administración.",
+      "fuente": "Art. 94.3 EBEP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-044",
+      "pregunta": "¿Quién puede pedir acceso a la información pública según la Ley 19/2013?",
+      "respuestas": [
+        "Solo los ciudadanos españoles",
+        "Todas las personas",
+        "Solo quien tenga interés legítimo",
+        "Solo los mayores de edad residentes"
+      ],
+      "correcta": 2,
+      "explicacion": "No hay que acreditar interés, y tampoco es obligatorio motivar la solicitud.",
+      "fuente": "Arts. 12 y 17.3 Ley 19/2013",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-045",
+      "pregunta": "¿Cuál NO es un límite al derecho de acceso recogido en el artículo 14 de la Ley 19/2013?",
+      "respuestas": [
+        "Los intereses económicos y comerciales",
+        "La seguridad pública",
+        "La protección del medio ambiente",
+        "La carga de trabajo del órgano"
+      ],
+      "correcta": 4,
+      "explicacion": "Los límites se aplican de forma justificada y proporcionada. El volumen de trabajo no figura entre ellos.",
+      "fuente": "Art. 14.1 Ley 19/2013",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t04-046",
+      "pregunta": "Se pide una información que afecta a terceros identificados. ¿Qué plazo tienen para alegar?",
+      "respuestas": [
+        "10 días",
+        "5 días",
+        "1 mes",
+        "15 días"
+      ],
+      "correcta": 4,
+      "explicacion": "Mientras tanto se suspende el plazo para resolver. Los diez días son para que el solicitante concrete una petición poco clara.",
+      "fuente": "Art. 19.3 Ley 19/2013",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

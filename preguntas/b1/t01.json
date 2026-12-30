@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 1,
   "titulo": "La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t01-001",
@@ -31,9 +31,9 @@
       ],
       "correcta": 4,
       "explicacion": "Es un principio del artículo 9.3.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 2",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 2. Comprobada en: art. 1.1 CE",
       "dificultad": "difícil",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -95,9 +95,9 @@
       ],
       "correcta": 1,
       "explicacion": "1992, 2011, 2024 y 2026.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 6",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 6. Comprobada en: Constitución consolidada en el BOE",
       "dificultad": "media",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -451,6 +451,262 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t01-029",
+      "pregunta": "Según el artículo 1.2 de la Constitución, la soberanía nacional reside en:",
+      "respuestas": [
+        "Las Comunidades Autónomas",
+        "El pueblo español",
+        "El Rey",
+        "Las Cortes Generales"
+      ],
+      "correcta": 2,
+      "explicacion": "De él emanan los poderes del Estado. Las Cortes lo representan, pero no son titulares de la soberanía.",
+      "fuente": "Art. 1.2 CE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-030",
+      "pregunta": "El artículo 3 dice que el castellano es la lengua oficial y que todos los españoles tienen:",
+      "respuestas": [
+        "El derecho de conocerlo y el deber de usarlo",
+        "El derecho a conocerlo y a usarlo",
+        "El deber de conocerlo y de usarlo",
+        "El deber de conocerlo y el derecho a usarlo"
+      ],
+      "correcta": 4,
+      "explicacion": "Deber para conocerlo, derecho para usarlo. Es un cruce habitual en los distractores.",
+      "fuente": "Art. 3.1 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-031",
+      "pregunta": "¿Qué exige el artículo 6 de la Constitución a los partidos políticos en su organización?",
+      "respuestas": [
+        "Que presenten candidatura en todas las provincias",
+        "Que su estructura interna y funcionamiento sean democráticos",
+        "Que aprueben sus estatutos en las Cortes Generales",
+        "Que su creación la autorice el Ministerio del Interior"
+      ],
+      "correcta": 2,
+      "explicacion": "Su creación y actividad son libres dentro del respeto a la Constitución y a la ley.",
+      "fuente": "Art. 6 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-032",
+      "pregunta": "Según el artículo 8, las Fuerzas Armadas están constituidas por:",
+      "respuestas": [
+        "El Ejército de Tierra, la Armada y la Guardia Civil",
+        "El Ejército de Tierra, la Armada y el Ejército del Aire",
+        "El Ejército de Tierra, la Armada, el Ejército del Aire y la Policía Nacional",
+        "El Ejército de Tierra, el Ejército del Aire y la Guardia Real"
+      ],
+      "correcta": 2,
+      "explicacion": "La Guardia Civil y la Policía Nacional son Fuerzas y Cuerpos de Seguridad, que regula el artículo 104.",
+      "fuente": "Art. 8.1 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-033",
+      "pregunta": "¿Con arreglo a qué texto se interpretan las normas sobre derechos fundamentales, según el artículo 10.2?",
+      "respuestas": [
+        "La Carta de los Derechos Fundamentales de la Unión Europea, en exclusiva",
+        "Los Estatutos de Autonomía y las leyes orgánicas",
+        "La Declaración Universal de Derechos Humanos y los tratados ratificados por España",
+        "El Convenio de Roma y la jurisprudencia del Tribunal Supremo"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 10.2 solo nombra la Declaración Universal y se remite a los tratados y acuerdos sobre las mismas materias ratificados por España.",
+      "fuente": "Art. 10.2 CE",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-034",
+      "pregunta": "¿Quién NO puede ser privado de su nacionalidad en ningún caso?",
+      "respuestas": [
+        "Un español con doble nacionalidad iberoamericana",
+        "Un extranjero nacionalizado hace más de diez años",
+        "Un español de origen",
+        "Un español que la adquirió por residencia"
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 11.2 protege solo a los españoles de origen.",
+      "fuente": "Art. 11.2 CE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-035",
+      "pregunta": "La Constitución excluye de la extradición los delitos políticos. ¿Qué actos no se consideran delito político?",
+      "respuestas": [
+        "Los de terrorismo",
+        "Los de desobediencia",
+        "Los de sedición",
+        "Los de prensa"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 13.3 lo dice expresamente, así que por terrorismo sí cabe la extradición.",
+      "fuente": "Art. 13.3 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-036",
+      "pregunta": "Señale la afirmación INCORRECTA sobre la inviolabilidad del domicilio:",
+      "respuestas": [
+        "Se puede entrar con una resolución judicial",
+        "Se puede entrar en caso de flagrante delito",
+        "Se puede entrar con el consentimiento del titular",
+        "Se puede entrar siempre que lo autorice el Delegado del Gobierno"
+      ],
+      "correcta": 4,
+      "explicacion": "Solo hay tres supuestos: consentimiento, resolución judicial y flagrante delito. Una autorización administrativa no basta.",
+      "fuente": "Art. 18.2 CE",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-037",
+      "pregunta": "¿Qué derecho reconoce el artículo 24 de la Constitución?",
+      "respuestas": [
+        "La libertad sindical",
+        "El derecho de petición",
+        "El acceso a la función pública",
+        "La tutela judicial efectiva"
+      ],
+      "correcta": 4,
+      "explicacion": "El 23 trata del acceso a cargos públicos, el 28 de la libertad sindical y el 29 del derecho de petición.",
+      "fuente": "Art. 24.1 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-038",
+      "pregunta": "¿Cuál de estos derechos NO se puede recurrir en amparo ante el Tribunal Constitucional?",
+      "respuestas": [
+        "El derecho a la propiedad privada",
+        "El derecho a la educación",
+        "La objeción de conciencia al servicio militar",
+        "La libertad de cátedra"
+      ],
+      "correcta": 1,
+      "explicacion": "El amparo cubre los artículos 14 a 29 y la objeción de conciencia del 30. La propiedad está en el 33, fuera de la sección primera.",
+      "fuente": "Art. 53.2 CE",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-039",
+      "pregunta": "¿Cuál es el papel de los principios rectores de la política social y económica ante los tribunales?",
+      "respuestas": [
+        "Se reclaman directamente invocando la Constitución",
+        "No tienen ningún efecto jurídico",
+        "Solo se pueden alegar conforme a las leyes que los desarrollen",
+        "Se protegen con el recurso de amparo"
+      ],
+      "correcta": 3,
+      "explicacion": "Informan la legislación, la práctica judicial y la actuación de los poderes públicos, pero necesitan una ley que los desarrolle.",
+      "fuente": "Art. 53.3 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-040",
+      "pregunta": "¿Quién ejerce la Regencia si el Rey es menor de edad y vive su padre o su madre?",
+      "respuestas": [
+        "El padre o la madre del Rey",
+        "La persona que nombren las Cortes",
+        "El Presidente del Congreso",
+        "El Presidente del Gobierno"
+      ],
+      "correcta": 1,
+      "explicacion": "Solo si faltan los padres pasa al pariente mayor de edad más próximo a suceder. Las Cortes la nombran si no hay nadie a quien corresponda.",
+      "fuente": "Art. 59.1 CE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-041",
+      "pregunta": "¿Quién puede ser a la vez Regente y tutor del Rey menor?",
+      "respuestas": [
+        "Cualquier persona nombrada en el testamento del Rey difunto",
+        "El pariente mayor de edad más próximo en la sucesión",
+        "El padre, la madre o los ascendientes directos del Rey",
+        "Quien designen las Cortes Generales por mayoría absoluta"
+      ],
+      "correcta": 3,
+      "explicacion": "Como regla, los dos cargos no se acumulan. Esa es la única excepción.",
+      "fuente": "Art. 60.1 CE",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-042",
+      "pregunta": "¿Qué necesita el Rey para declarar la guerra y hacer la paz?",
+      "respuestas": [
+        "Un referéndum consultivo",
+        "Autorización previa de las Cortes Generales",
+        "Autorización previa del Consejo de Ministros",
+        "El dictamen favorable del Consejo de Estado"
+      ],
+      "correcta": 2,
+      "explicacion": "El artículo 63.3 exige la autorización de las Cortes, y además el acto debe ir refrendado.",
+      "fuente": "Art. 63.3 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-043",
+      "pregunta": "¿Quién responde de los actos del Rey?",
+      "respuestas": [
+        "Quienes los refrendan",
+        "El propio Rey",
+        "El Jefe de su Casa",
+        "El Presidente del Senado"
+      ],
+      "correcta": 1,
+      "explicacion": "La persona del Rey es inviolable, así que la responsabilidad pasa a quien refrenda.",
+      "fuente": "Arts. 56.3 y 64.2 CE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t01-044",
+      "pregunta": "¿Cuál de estos actos del Rey NO necesita refrendo?",
+      "respuestas": [
+        "Conceder honores y distinciones",
+        "Expedir los decretos del Consejo de Ministros",
+        "Convocar elecciones generales",
+        "Nombrar a los miembros civiles de su Casa"
+      ],
+      "correcta": 4,
+      "explicacion": "Es la excepción que hace el artículo 56.3 al remitir al 65.2.",
+      "fuente": "Arts. 56.3 y 65.2 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
