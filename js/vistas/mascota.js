@@ -1,9 +1,7 @@
-import { hayCuentas, nube } from "../nube.js";
-import { leer } from "../datos.js";
 import * as J from "../juego.js";
-import { tocaRepasar } from "../motor.js";
-import { datos, e, escenaActual, hoy, revisar, salvar } from "../estado.js";
-import { avisar, barra, boton, el, enlace, icono, numero, pintar } from "../ui.js";
+import { estrellas } from "../motor.js";
+import { e, escenaActual, hoy, leidas, revisar, salvar, temas } from "../estado.js";
+import { avisar, barra, boton, el, icono, numero, pintar } from "../ui.js";
 import { dibujoComida, muestra } from "../mascota.js";
 
 function frase() {
@@ -25,44 +23,37 @@ export function marcadores() {
     el("a", { class: "marcador monedas", href: "#mascota/tienda", title: "Monedas" }, icono("moneda"), el("strong", {}, numero.format(p.monedas)), el("span", { class: "oculto" }, " monedas")));
 }
 
-export function verInicio() {
+function misiones() {
   const p = e.partida;
-  const pr = J.progresoNivel(p.xp);
-  const etapa = J.etapaDe(pr.nivel);
-  const repasar = datos.preguntas.filter((x) => tocaRepasar(e.historial[x.id], hoy())).length;
-  const faltan = Math.max(0, J.META_DIARIA - p.hoy.hechas);
-  pintar(
-    el("section", { class: "estanque", "aria-label": "Tu mascota" },
-      el("div", { class: "marco-escena", svg: escenaActual() }),
-      marcadores(),
-      el("p", { class: "bocadillo" }, frase())),
-    el("section", { class: "ficha-mascota" },
-      el("div", { class: "linea" }, el("h1", {}, p.nombre), el("span", { class: "suave" }, `${etapa.nombre}, nivel ${pr.nivel}`), enlace("Cuidar", "#mascota", "boton pequeno")),
-      el("div", { class: "medidores" },
-        el("div", {}, el("span", { class: "rotulo" }, "Experiencia", el("b", {}, `${pr.hecho}/${pr.total}`)), barra(pr.parte, "Experiencia hasta el siguiente nivel")),
-        el("div", {}, el("span", { class: "rotulo" }, "Buche", el("b", {}, `${Math.round(J.saciedad(p))} %`)), barra(J.saciedad(p) / 100, "Lo lleno que está el buche", "comida")))),
-    e.examen && el("p", { class: "aviso" }, `Tienes a medias: ${e.examen.titulo}. `, el("a", { href: "#examen" }, "Continuar")),
-    e.sesion && el("p", { class: "aviso" }, `Tienes un test a medias (${e.sesion.fichas.filter((f) => f.marcada !== null).length} de ${e.sesion.fichas.length}). `, el("a", { href: "#sesion" }, "Continuar")),
-    el("div", { class: "acciones anchas" },
-      enlace(faltan ? "Estudiar 10 preguntas" : "Otras 10 preguntas", "#empezar/mezcla/10", "boton principal grande"),
-      repasar > 0 && enlace(`Repasar ${numero.format(repasar)}`, "#empezar/repaso/10", "boton grande")),
-    el("h2", {}, "Misiones de hoy"),
+  return [el("p", {}, `Hoy llevas ${p.hoy.hechas} de ${J.META_DIARIA} preguntas. Con ${J.META_DIARIA} al día mantienes la racha, y los protectores salvan un día sin estudiar.`),
     el("ul", { class: "misiones" }, p.hoy.misiones.map((m) => {
       const d = J.misionPorId(m.id);
-      const lista = m.hecho >= d.meta;
       return el("li", { class: m.cobrada ? "cobrada" : "" },
         el("div", {}, el("span", {}, d.texto), barra(m.hecho / d.meta, d.texto)),
         m.cobrada ? el("span", { class: "suave" }, "Cobrada")
-          : lista ? boton(`Cobrar ${d.premio}`, () => {
-            const n = J.cobrarMision(p, m.id);
+          : m.hecho >= d.meta ? boton(`Cobrar ${d.premio}`, () => {
+            J.cobrarMision(p, m.id);
             revisar();
-            if (n) avisar("Misión cumplida", `+${n} monedas`, icono("moneda"));
-            verInicio();
+            verMascota("misiones");
           }, "principal pequeno")
             : el("span", { class: "suave cuenta" }, `${m.hecho}/${d.meta}`));
-    })),
-    el("p", { class: "suave" }, `Con ${J.META_DIARIA} preguntas al día mantienes la racha. Los protectores salvan un día sin estudiar.`),
-    hayCuentas && !nube.usuario && !leer("conectada", false) && el("p", { class: "suave" }, "¿Estudias también en el móvil? ", el("a", { href: "#progreso/copia" }, "Guarda tu progreso en tu cuenta"), "."));
+    }))];
+}
+
+function logros() {
+  const p = e.partida;
+  const t = temas();
+  const est = [...t.values()].map(estrellas);
+  const r = { vistos: [...t.values()].filter((x) => x.vistas).length, maxEstrellas: Math.max(...est), conTres: est.filter((n) => n >= 3).length };
+  const hechos = Object.keys(p.logros).length;
+  return [el("p", {}, `Tienes ${hechos} de ${J.LOGROS.length}. Cada uno da 15 monedas, y algunos, ropa que no se vende.`),
+    el("ul", { class: "logros" }, J.LOGROS.map((l) => {
+      const dia = p.logros[l.id];
+      const v = Math.min(l.meta, l.valor(p, r));
+      const regalo = J.PRENDAS.find((x) => x.logro === l.id);
+      return el("li", { class: dia !== undefined ? "hecho" : "" }, icono(dia !== undefined ? "estrella" : "candado"), el("div", {}, el("strong", {}, l.nombre), el("span", {}, l.texto), regalo && el("small", {}, `Premio: ${regalo.nombre.toLowerCase()}`),
+        dia !== undefined ? el("small", {}, `Conseguido el ${J.fechaDe(dia).split("-").reverse().join("/")}`) : l.meta > 1 && [barra(v / l.meta, l.nombre), el("small", {}, `${numero.format(v)} de ${numero.format(l.meta)}`)]));
+    }))];
 }
 
 export function verMascota(pestana = "comer") {
@@ -80,7 +71,9 @@ export function verMascota(pestana = "comer") {
     repintar();
   };
   let cuerpo;
-  if (pestana === "ropa") {
+  if (pestana === "misiones") cuerpo = misiones();
+  else if (pestana === "logros") cuerpo = logros();
+  else if (pestana === "ropa") {
     cuerpo = J.ZONAS.map(([zona, titulo]) => {
       const mias = J.PRENDAS.filter((x) => x.zona === zona && p.armario.includes(x.id));
       return mias.length > 0 && [el("h2", {}, titulo), el("div", { class: "estante" }, mias.map((x) => {
@@ -106,7 +99,11 @@ export function verMascota(pestana = "comer") {
     ];
   } else {
     const tengo = J.COMIDAS.filter((c) => p.despensa[c.id] > 0);
+    const pr = J.progresoNivel(p.xp);
     cuerpo = [
+      el("div", { class: "medidores" },
+        el("div", {}, el("span", { class: "rotulo" }, "Experiencia", el("b", {}, `${pr.hecho}/${pr.total}`)), barra(pr.parte, "Experiencia hasta el siguiente nivel")),
+        el("div", {}, el("span", { class: "rotulo" }, "Buche", el("b", {}, `${Math.round(saciada)} %`)), barra(saciada / 100, "Lo lleno que está el buche", "comida"))),
       el("p", {}, huevo ? "Dentro del huevo todavía no come. Llega al nivel 2 y nacerá." : saciada >= 97 ? "No le cabe ni un guisante más." : `Tiene el buche al ${Math.round(saciada)} %. Se vacía en unos tres días.`),
       tengo.length ? el("div", { class: "estante" }, tengo.map((c) =>
         el("button", { type: "button", class: "cosa", disabled: huevo || saciada >= 97, onclick: () => {
@@ -130,9 +127,12 @@ export function verMascota(pestana = "comer") {
     ];
   }
   pintar(
-    el("section", { class: "estanque bajo" }, escenaCaja, marcadores()),
-    el("h1", { class: "arriba" }, p.nombre),
-    el("nav", { class: "pestanas", "aria-label": "Cuidados" }, [["comer", "Comer"], ["ropa", "Armario"], ["tienda", "Tienda"]].map(([id, t]) => el("a", { href: `#mascota/${id}`, "aria-current": id === pestana ? "page" : null }, t))),
+    el("section", { class: "estanque" }, escenaCaja, marcadores(), el("p", { class: "bocadillo" }, frase())),
+    el("div", { class: "linea arriba" }, el("h1", {}, p.nombre), el("span", { class: "suave" }, `${J.etapaDe(n).nombre}, nivel ${n}`)),
+    e.novedades.length > 0 && el("section", { class: "novedades" }, el("h2", {}, "Novedades"),
+      el("ul", {}, e.novedades.map((x) => el("li", {}, el("strong", {}, x.titulo), ` ${x.texto}`))),
+      boton("Marcar como leídas", () => { leidas(); repintar(); }, "pequeno")),
+    el("nav", { class: "pestanas", "aria-label": "Cuidados" }, [["comer", "Cuidar"], ["misiones", "Misiones"], ["ropa", "Armario"], ["tienda", "Tienda"], ["logros", "Logros"]].map(([id, t]) => el("a", { href: `#mascota/${id}`, "aria-current": id === pestana ? "page" : null }, t))),
     cuerpo);
 }
 const muestras = (x) => muestra(x.id, x.zona);

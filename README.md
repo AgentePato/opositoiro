@@ -1,6 +1,6 @@
 # TAI test
 
-Preguntas tipo test, supuestos prácticos y retos de código para preparar la oposición de **Técnicos Auxiliares de Informática (C1), convocatoria 2026**. Se juega en el navegador y hay un pato al que cuidar.
+Preguntas tipo test, supuestos prácticos y retos de código para preparar la oposición de **Técnicos Auxiliares de Informática (C1), convocatoria 2026**. Funciona en el navegador.
 
 **Entrar: <https://agentepato.github.io/opositoiro/>**
 
@@ -9,8 +9,8 @@ Preguntas tipo test, supuestos prácticos y retos de código para preparar la op
 - **Tipo test.** Los 34 temas del temario oficial. Puedes hacer una mezcla, un tema suelto o un test a medida por tema y dificultad.
 - **Supuestos prácticos.** Un caso y 20 preguntas, con la explicación al momento o al final.
 - **Simulacro.** 80 preguntas y un supuesto en 120 minutos. También está el examen oficial de 2025, corregido con la plantilla definitiva.
-- **Retos de código.** SQL que se ejecuta de verdad, terminal (PowerShell, Linux, Git, Docker, Cisco), ordenar código, adivinar qué imprime, cazar el fallo, parejas y cálculo contrarreloj.
-- **El pato.** Come, crece y se viste. Se gana con rachas de días, misiones y logros.
+- **Retos de código.** SQL que se ejecuta de verdad, terminal (PowerShell, Linux, Git, Docker, Cisco), ordenar código, predecir la salida, encontrar el error, relacionar conceptos y cálculo.
+- **Mascota.** Un apartado opcional: un pato que come, crece y se viste con lo que se gana estudiando. Los premios se apuntan ahí y no interrumpen los test.
 
 Cada fallo resta un tercio de un acierto y las preguntas en blanco no restan, como en el examen.
 

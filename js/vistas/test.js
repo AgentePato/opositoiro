@@ -1,7 +1,9 @@
 // Preguntas tipo test: elegir temas, responder y ver el resumen.
-import { barajar, claveTema, crearFicha, elegirPonderadas, elegirRepaso, estadoFicha, estrellas, masFalladas, corregir, tocaRepasar, CAJA_DOMINADA } from "../motor.js";
-import { datos, e, escenaActual, hoy, infoTema, quitar, responder, salvar, temas, terminarTest } from "../estado.js";
-import { LETRAS, avisar, barra, boton, confirmar, el, enLinea, enlace, estrellasNodo, icono, numero, pintar, plural, textoRico, volver } from "../ui.js";
+import { barajar, claveTema, crearFicha, elegirPonderadas, elegirRepaso, estadoFicha, masFalladas, corregir, tocaRepasar, CAJA_DOMINADA } from "../motor.js";
+import { datos, e, hoy, infoTema, quitar, responder, salvar, temas, terminarTest } from "../estado.js";
+import { LETRAS, avisar, barra, boton, confirmar, dominio, el, enLinea, enlace, numero, pintar, plural, textoRico, volver } from "../ui.js";
+import { hayCuentas, nube } from "../nube.js";
+import { leer } from "../datos.js";
 
 const DIFICULTADES = [["fácil", "Fácil"], ["media", "Media"], ["difícil", "Difícil"]];
 
@@ -22,7 +24,7 @@ export function listaRespuestas(ficha, p, modo, alPulsar) {
     let marca = null;
     if (corregida && esCorrecta) {
       clase += " bien";
-      marca = esMarcada ? "Bien" : "Era esta";
+      marca = esMarcada ? "Correcta" : "Respuesta correcta";
     } else if (corregida && esMarcada) {
       clase += " mal";
       marca = "Tu respuesta";
@@ -48,24 +50,25 @@ export function verTest() {
   const repasar = datos.preguntas.filter((p) => tocaRepasar(e.historial[p.id], hoy())).length;
   const falladas = datos.preguntas.filter((p) => e.historial[p.id]?.f > 0).length;
   pintar(
-    el("h1", {}, "Preguntas tipo test"),
-    el("p", { class: "suave" }, `${numero.format(datos.preguntas.length)} preguntas de los 34 temas.`),
-    el("div", { class: "modos" },
-      modo("#empezar/mezcla/10", "Mezcla", "Nuevas y, más a menudo, las que fallas"),
-      modo(repasar ? "#empezar/repaso/15" : null, "Repaso de hoy", repasar ? plural(repasar, "pregunta te toca", "preguntas te tocan") : "Hoy no te toca ninguna"),
-      modo(falladas ? "#empezar/falladas/15" : null, "Las que más fallas", falladas ? `Tienes ${numero.format(falladas)} en la lista` : "Todavía no hay ninguna"),
-      modo("#medida", "A medida", "Eliges temas, dificultad y número"),
-      modo("#simulacro", "Simulacro", "100 preguntas en 120 minutos")),
-    datos.temario.bloques.map((b) => [
+    el("h1", {}, "Test por temas"),
+    e.examen && el("p", { class: "aviso" }, `Tienes a medias: ${e.examen.titulo}. `, el("a", { href: "#examen" }, "Continuar")),
+    e.sesion && el("p", { class: "aviso" }, `Tienes un test a medias (${e.sesion.fichas.filter((f) => f.marcada !== null).length} de ${e.sesion.fichas.length}). `, el("a", { href: "#sesion" }, "Continuar")),
+    el("div", { class: "atajos" },
+      enlace("Test mezclado", "#empezar/mezcla/10", "boton pequeno"),
+      enlace("A medida", "#medida", "boton pequeno"),
+      enlace("Simulacro", "#simulacro", "boton pequeno"),
+      repasar > 0 && enlace(`Repaso de hoy (${numero.format(repasar)})`, "#empezar/repaso/15", "boton pequeno"),
+      falladas > 0 && enlace(`Más falladas (${numero.format(falladas)})`, "#empezar/falladas/15", "boton pequeno")),
+    el("div", { class: "bloques" }, datos.temario.bloques.map((b) => el("section", {},
       el("h2", {}, `Bloque ${["", "I", "II", "III", "IV"][b.bloque]}. ${b.titulo}`),
       el("ul", { class: "temas" }, b.temas.map((x) => {
         const clave = claveTema({ bloque: b.bloque, tema: x.tema });
         const d = t.get(clave);
         return el("li", {}, el("a", { href: `#tema/${clave}` },
-          el("span", { class: "num" }, String(x.tema)), el("span", { class: "nombre" }, x.corto, el("small", {}, plural(d?.total ?? 0, "pregunta", "preguntas"))), estrellasNodo(estrellas(d))));
-      }))]));
+          el("span", { class: "num" }, String(x.tema)), el("span", { class: "nombre" }, x.corto, el("small", {}, plural(d?.total ?? 0, "pregunta", "preguntas"))), dominio(d)));
+      }))))),
+    hayCuentas && !nube.usuario && !leer("conectada", false) && el("p", { class: "suave" }, "¿Estudias también en otro dispositivo? ", el("a", { href: "#progreso/copia" }, "Guarda tu progreso en tu cuenta"), "."));
 }
-const modo = (href, titulo, texto) => el(href ? "a" : "div", { href, class: `modo${href ? "" : " apagado"}` }, el("strong", {}, titulo), el("span", {}, texto));
 
 export function verTema(clave) {
   const { bloque, tema } = infoTema(clave ?? "b0-t00");
@@ -76,8 +79,8 @@ export function verTema(clave) {
     volver("#test", "Temas"),
     el("h1", {}, `${tema.tema}. ${tema.corto}`),
     el("p", { class: "suave" }, tema.titulo),
-    el("div", { class: "linea" }, estrellasNodo(estrellas(d)), el("span", {}, `${d.dominadas} de ${d.total} dominadas`)),
-    barra(d.avance / d.total, "Dominio del tema"),
+    dominio(d),
+    el("p", {}, `${d.dominadas} de ${d.total} preguntas dominadas.`),
     el("p", { class: "suave" }, total ? `Has visto ${d.vistas} de ${d.total} y aciertas el ${Math.round((100 * d.aciertos) / total)} %.` : "Aún no has respondido ninguna de este tema."),
     el("div", { class: "acciones" },
       enlace("Test de 10", `#empezar/mezcla/10/${clave}`, "boton principal"), enlace("Test de 20", `#empezar/mezcla/20/${clave}`),
@@ -132,7 +135,7 @@ export function verMedida() {
 /* ---------- empezar ---------- */
 
 export function empezar(preguntas, titulo, extra = {}) {
-  e.sesion = { titulo, fichas: preguntas.map((p) => crearFicha(p)), actual: 0, xp: 0, monedas: 0, ...extra };
+  e.sesion = { titulo, fichas: preguntas.map((p) => crearFicha(p)), actual: 0, ...extra };
   salvar("sesion");
   // replace: al ir atrás no se crea otro test
   location.replace("#sesion");
@@ -153,7 +156,7 @@ export async function lanzar(tipo, cuantas, clave) {
     avisar("Nada por aquí", "No hay preguntas de ese tipo ahora mismo.");
     return location.replace("#test");
   }
-  empezar(r, nombre ?? { repaso: "Repaso de hoy", falladas: "Las que más fallas" }[tipo] ?? "Mezcla");
+  empezar(r, nombre ?? { repaso: "Repaso de hoy", falladas: "Las que más fallas" }[tipo] ?? "Mezcla", clave ? { clave } : {});
 }
 
 /* ---------- responder ---------- */
@@ -177,10 +180,7 @@ export function verSesion() {
   const marcar = (i) => {
     if (f.marcada !== null) return;
     f.marcada = i;
-    const premio = responder(p, estadoFicha(f, p) === "acierto");
-    s.xp += premio.xp;
-    s.monedas += premio.monedas;
-    s.ultimo = premio;
+    responder(p, estadoFicha(f, p) === "acierto");
     salvar("sesion");
     verSesion();
     document.getElementById("seguir")?.focus({ preventScroll: true });
@@ -198,7 +198,7 @@ export function verSesion() {
     el("div", { class: "enunciado" }, textoRico(p.pregunta)),
     listaRespuestas(f, p, "practica", marcar),
     respondida && el("div", { class: `veredicto ${bien ? "bien" : "mal"}`, role: "status" },
-      el("p", { class: "titular" }, bien ? (s.ultimo?.combo >= 3 ? `¡Bien! ${s.ultimo.combo} seguidas` : "¡Bien!") : "No era esa", s.ultimo && el("span", { class: "premio" }, `+${s.ultimo.xp} XP`, s.ultimo.monedas > 0 && [" ", icono("moneda"), `+${s.ultimo.monedas}`])),
+      el("p", { class: "titular" }, bien ? "Correcta" : "Incorrecta"),
       explicacion(p)),
     el("div", { class: "acciones pie" },
       respondida ? boton(ultima ? "Ver el resultado" : "Siguiente", seguir, "principal grande", { id: "seguir" })
@@ -211,9 +211,9 @@ function dejar() {
     quitar("sesion");
     return void (location.hash = "#test");
   }
-  confirmar("¿Dejar el test?", "Lo que has respondido ya cuenta. Puedes ver el resultado ahora o seguir más tarde desde el inicio.", "Ver el resultado", "Seguir más tarde").then((v) => {
+  confirmar("¿Dejar el test?", "Lo que has respondido ya cuenta. Puedes ver el resultado ahora o seguir más tarde.", "Ver el resultado", "Seguir más tarde").then((v) => {
     if (v) terminar();
-    else if (v === false) location.hash = "#inicio";
+    else if (v === false) location.hash = "#test";
   });
 }
 
@@ -221,16 +221,14 @@ function terminar() {
   const s = e.sesion;
   const contestadas = s.fichas.filter((f) => f.marcada !== null);
   const r = corregir(s.fichas, datos.porId);
-  const extra = contestadas.length ? terminarTest({ total: s.fichas.length, aciertos: r.acierto }) : 0;
+  if (contestadas.length) terminarTest({ total: s.fichas.length, aciertos: r.acierto });
   quitar("sesion");
   if (!contestadas.length) return void (location.hash = "#test");
   const malas = s.fichas.filter((f) => estadoFicha(f, datos.porId.get(f.id)) !== "acierto");
   pintar(
-    el("section", { class: "estanque bajo" }, el("div", { class: "marco-escena", svg: escenaActual(r.acierto >= r.total / 2 ? { humor: "feliz" } : {}) })),
-    el("h1", { class: "arriba" }, r.acierto === r.total ? "¡Pleno!" : `${r.acierto} de ${r.total}`),
+    el("h1", {}, `${r.acierto} de ${r.total}`),
     el("p", {}, `${s.titulo}: ${plural(r.acierto, "acierto", "aciertos")}, ${plural(r.fallo, "fallo", "fallos")} y ${r.blanco} en blanco. En el examen serían ${numero.format(r.puntos)} puntos de ${r.total}.`),
-    el("p", { class: "ganado" }, `+${s.xp} XP `, icono("moneda"), ` +${s.monedas + extra}`),
-    el("div", { class: "acciones" }, enlace("Otras 10", "#empezar/mezcla/10", "boton principal"), enlace("Inicio", "#inicio")),
+    el("div", { class: "acciones" }, s.supuesto ? enlace("Otro supuesto", "#supuestos", "boton principal") : s.clave ? enlace("Otro test del tema", `#empezar/mezcla/10/${s.clave}`, "boton principal") : enlace("Otro test de 10", "#empezar/mezcla/10", "boton principal"), enlace("Volver a los temas", "#test")),
     malas.length > 0 && [el("h2", {}, "Para repasar"), malas.map((f) => repasada(f))]);
   window.scrollTo(0, 0);
   document.getElementById("vista").focus({ preventScroll: true });
