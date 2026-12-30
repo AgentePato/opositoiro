@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 5,
   "titulo": "Arquitectura Java EE/Jakarta EE y plataforma .NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t05-001",
@@ -451,6 +451,198 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t05-029",
+      "pregunta": "¿Qué especificación de Jakarta EE se ocupa de los servicios REST?",
+      "respuestas": [
+        "Jakarta RESTful Web Services (JAX-RS)",
+        "Jakarta Messaging (JMS)",
+        "Jakarta Mail",
+        "Jakarta Persistence (JPA)"
+      ],
+      "correcta": 1,
+      "explicacion": "JPA trata la persistencia y JMS la mensajería.",
+      "fuente": "Especificación Jakarta RESTful Web Services 3.1",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-030",
+      "pregunta": "En JPA, ¿qué anotación marca la clave primaria de una entidad?",
+      "respuestas": [
+        "@Column",
+        "@Id",
+        "@Entity",
+        "@PrimaryKey"
+      ],
+      "correcta": 2,
+      "explicacion": "@Entity marca la clase. @GeneratedValue indica que la clave se genera sola.",
+      "fuente": "Especificación Jakarta Persistence",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-031",
+      "pregunta": "En JAX-RS, `@Path(\"/clientes/{id}\")` y `@PathParam(\"id\")` sirven para:",
+      "respuestas": [
+        "Leer el id del cuerpo JSON",
+        "Leer el id tras el signo ? de la URL",
+        "Leer el id de una cookie",
+        "Leer el id de la propia URL"
+      ],
+      "correcta": 4,
+      "explicacion": "Lo que va tras ? se lee con @QueryParam.",
+      "fuente": "Especificación Jakarta RESTful Web Services 3.1",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-032",
+      "pregunta": "¿Qué fichero describe las dependencias de un proyecto Maven?",
+      "respuestas": [
+        "package.json",
+        "web.xml",
+        "build.gradle",
+        "pom.xml"
+      ],
+      "correcta": 4,
+      "explicacion": "build.gradle es de Gradle, package.json de npm y web.xml configura una aplicación web.",
+      "fuente": "Documentación de Maven, POM",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-033",
+      "pregunta": "¿En qué fase de Maven se ejecutan las pruebas unitarias?",
+      "respuestas": [
+        "deploy, después de install",
+        "install, después de package",
+        "test, antes de package",
+        "compile, antes de test"
+      ],
+      "correcta": 3,
+      "explicacion": "El orden abreviado es validate, compile, test, package, verify, install, deploy.",
+      "fuente": "Documentación de Maven, ciclo de vida",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-034",
+      "pregunta": "¿Qué bean de sesión conserva el estado de un cliente entre llamadas?",
+      "respuestas": [
+        "@MessageDriven",
+        "@Stateless",
+        "@Stateful",
+        "@Singleton"
+      ],
+      "correcta": 3,
+      "explicacion": "@Singleton comparte una única instancia entre todos los clientes.",
+      "fuente": "Especificación Jakarta Enterprise Beans 4.0",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-035",
+      "pregunta": "En .NET, ¿a qué se compila el código C# antes de ejecutarse?",
+      "respuestas": [
+        "A bytecode de Java",
+        "A lenguaje intermedio (IL)",
+        "Directamente a ensamblador del equipo",
+        "A JavaScript"
+      ],
+      "correcta": 2,
+      "explicacion": "Después, el compilador JIT lo traduce a código máquina.",
+      "fuente": "Documentación de Microsoft, ejecución administrada",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-036",
+      "pregunta": "¿Qué gestor de paquetes usa .NET?",
+      "respuestas": [
+        "npm",
+        "Composer",
+        "NuGet",
+        "pip"
+      ],
+      "correcta": 3,
+      "explicacion": "npm es de Node.js, pip de Python y Composer de PHP.",
+      "fuente": "Documentación de Microsoft, NuGet",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-037",
+      "pregunta": "En C#, ¿qué garantiza la instrucción `using` con un objeto que implementa IDisposable?",
+      "respuestas": [
+        "Que se llama a Dispose al salir del bloque",
+        "Que el objeto se crea una sola vez",
+        "Que nadie más puede leer el objeto",
+        "Que el objeto se guarda en disco"
+      ],
+      "correcta": 1,
+      "explicacion": "Libera ficheros o conexiones aunque salte una excepción.",
+      "fuente": "Documentación de Microsoft, instrucción using",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-038",
+      "pregunta": "En ASP.NET Core, un servicio registrado con AddTransient se crea:",
+      "respuestas": [
+        "Una vez por usuario",
+        "Una vez por petición HTTP",
+        "Una vez para toda la aplicación",
+        "Cada vez que se solicita"
+      ],
+      "correcta": 4,
+      "explicacion": "Scoped es una por petición y Singleton una para toda la aplicación.",
+      "fuente": "Documentación de Microsoft, inyección de dependencias",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-039",
+      "pregunta": "Señale la afirmación INCORRECTA sobre PreparedStatement en JDBC:",
+      "respuestas": [
+        "Obliga a concatenar los valores en la consulta",
+        "Se puede ejecutar varias veces con otros valores",
+        "Ayuda a evitar la inyección SQL",
+        "Usa el signo ? para los parámetros"
+      ],
+      "correcta": 1,
+      "explicacion": "Los valores se pasan aparte, con métodos como setString o setInt.",
+      "fuente": "Documentación de Java, java.sql.PreparedStatement",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t05-040",
+      "pregunta": "¿Qué recorre la cadena de filtros en una aplicación Jakarta EE antes de llegar al servlet?",
+      "respuestas": [
+        "El fichero WAR",
+        "La petición HTTP",
+        "La conexión JDBC",
+        "El mensaje JMS"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada filtro puede registrar, autenticar o cortar la petición, y la pasa con chain.doFilter().",
+      "fuente": "Especificación Jakarta Servlet 6.0",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
