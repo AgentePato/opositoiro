@@ -28,7 +28,7 @@ Rama: `bloque-2`
 - [x] Tema 2. Periféricos
 - [x] Tema 3. Estructuras de datos y ficheros
 - [x] Tema 4. Sistemas operativos
-- [ ] Tema 5. Gestores de bases de datos
+- [x] Tema 5. Gestores de bases de datos
 - [ ] Tema 6. IA e inteligencia de negocio
 
 ## Bloque 3. Desarrollo de sistemas
