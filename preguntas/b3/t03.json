@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 3,
   "titulo": "Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t03-001",
@@ -451,6 +451,214 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t03-029",
+      "pregunta": "¿Qué sentencia añade una columna a una tabla existente?",
+      "respuestas": [
+        "ALTER TABLE",
+        "UPDATE TABLE",
+        "INSERT COLUMN",
+        "MODIFY SCHEMA"
+      ],
+      "correcta": 1,
+      "explicacion": "Por ejemplo: `ALTER TABLE empleado ADD COLUMN email TEXT`.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-030",
+      "pregunta": "¿Qué devuelve `SELECT COUNT(DISTINCT ciudad)` con los valores Lugo, Lugo, Vigo y NULL?",
+      "respuestas": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "correcta": 4,
+      "explicacion": "Cuenta los valores distintos y no tiene en cuenta los nulos.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-031",
+      "pregunta": "¿Qué consulta muestra los clientes que no tienen ningún pedido?",
+      "respuestas": [
+        "`SELECT c.* FROM cliente c LEFT JOIN pedido p ON p.cli = c.id WHERE p.cli = NULL`",
+        "`SELECT c.* FROM cliente c JOIN pedido p ON p.cli = c.id WHERE p.cli IS NULL`",
+        "`SELECT c.* FROM cliente c LEFT JOIN pedido p ON p.cli = c.id WHERE p.cli IS NULL`",
+        "`SELECT c.* FROM cliente c RIGHT JOIN pedido p ON p.cli = c.id WHERE c.id IS NULL`"
+      ],
+      "correcta": 3,
+      "explicacion": "LEFT JOIN conserva a los clientes sin pedido con nulos a la derecha. Un nulo se comprueba con IS NULL, nunca con =.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-032",
+      "pregunta": "Si la columna x contiene 1, 2 y NULL, ¿cuántas filas devuelve `WHERE x <> 1`?",
+      "respuestas": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "correcta": 4,
+      "explicacion": "Comparar con NULL da desconocido y la fila no pasa el filtro. Solo queda el 2.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-033",
+      "pregunta": "¿Qué devuelve `SELECT 5 WHERE 3 NOT IN (1, NULL)`?",
+      "respuestas": [
+        "Una fila con NULL",
+        "Un error de sintaxis",
+        "Ninguna fila",
+        "Una fila con 5"
+      ],
+      "correcta": 3,
+      "explicacion": "3 <> NULL es desconocido, así que la condición completa no llega a ser verdadera.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-034",
+      "pregunta": "¿Qué hace `SELECT nombre FROM empleado ORDER BY sueldo DESC LIMIT 3`?",
+      "respuestas": [
+        "Muestra los empleados que cobran más de 3",
+        "Muestra los tres empleados con más sueldo",
+        "Muestra tres empleados al azar",
+        "Muestra los tres empleados con menos sueldo"
+      ],
+      "correcta": 2,
+      "explicacion": "DESC ordena de mayor a menor y LIMIT corta el resultado.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-035",
+      "pregunta": "¿Qué falla en esta consulta en SQL estándar?\n\n`SELECT dep, nombre, SUM(sueldo) FROM empleado GROUP BY dep`",
+      "respuestas": [
+        "Falta la cláusula HAVING",
+        "nombre no está agrupado ni agregado",
+        "SUM no se puede usar con GROUP BY",
+        "dep no puede aparecer en el SELECT"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada columna del SELECT debe estar en GROUP BY o dentro de una función de agregación. Algunos SGBD lo permiten, pero el nombre sale arbitrario.",
+      "fuente": "Documentación de PostgreSQL, GROUP BY",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-036",
+      "pregunta": "Con los valores 10, 8, 8 y 7 en orden descendente, ¿qué posición da DENSE_RANK() al 7?",
+      "respuestas": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "correcta": 1,
+      "explicacion": "DENSE_RANK no deja huecos tras un empate. RANK daría 4.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-037",
+      "pregunta": "¿Qué hace `UPDATE empleado SET sueldo = sueldo * 1.1` sin WHERE?",
+      "respuestas": [
+        "No cambia nada hasta añadir WHERE",
+        "Sube el 10 % a todas las filas",
+        "Da error por falta de condición",
+        "Sube el 10 % solo a la primera fila"
+      ],
+      "correcta": 2,
+      "explicacion": "Sin WHERE afecta a toda la tabla. Conviene probar antes la condición con un SELECT.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-038",
+      "pregunta": "¿Qué orden retira a un usuario un permiso concedido?",
+      "respuestas": [
+        "DROP",
+        "GRANT",
+        "REVOKE",
+        "REMOVE"
+      ],
+      "correcta": 3,
+      "explicacion": "GRANT lo concede. Las dos son sentencias DCL.",
+      "fuente": "Documentación de PostgreSQL, REVOKE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-039",
+      "pregunta": "¿Qué calcula esta consulta?\n\n`SELECT fecha, SUM(importe) OVER (ORDER BY fecha) FROM venta`",
+      "respuestas": [
+        "El total acumulado hasta cada fecha",
+        "La venta media de cada fecha",
+        "El total de ventas de todo el periodo",
+        "La diferencia con la fecha anterior"
+      ],
+      "correcta": 1,
+      "explicacion": "Con ORDER BY dentro de OVER, el marco va desde la primera fila hasta la actual.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-040",
+      "pregunta": "¿Qué diferencia hay entre `EXCEPT` e `INTERSECT`?",
+      "respuestas": [
+        "INTERSECT deja lo que está solo en la primera consulta",
+        "No hay diferencia, son sinónimos",
+        "EXCEPT une ambas consultas sin duplicados",
+        "EXCEPT deja lo que está solo en la primera consulta"
+      ],
+      "correcta": 4,
+      "explicacion": "INTERSECT devuelve lo que aparece en las dos.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t03-041",
+      "pregunta": "¿Qué restricción obliga a que un importe sea positivo?",
+      "respuestas": [
+        "CHECK (importe > 0)",
+        "UNIQUE (importe)",
+        "NOT NULL",
+        "DEFAULT 0"
+      ],
+      "correcta": 1,
+      "explicacion": "CHECK comprueba una condición en cada fila que se inserta o modifica.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

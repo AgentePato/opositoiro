@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 9,
   "titulo": "Repositorios: estructura y actualización. Generación de código y documentación. Metodologías de desarrollo de aplicaciones: enfoques clásicos y ágiles. Modelos de integración continua: herramientas y aplicaciones. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t09-001",
@@ -451,6 +451,214 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t09-029",
+      "pregunta": "¿Cuánto dura como máximo un Sprint?",
+      "respuestas": [
+        "Una semana",
+        "Tres meses",
+        "Un mes",
+        "Dos semanas"
+      ],
+      "correcta": 3,
+      "explicacion": "Muchos equipos eligen dos semanas, pero el máximo de la guía es un mes.",
+      "fuente": "Guía de Scrum 2020",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-030",
+      "pregunta": "¿Qué tres responsabilidades define la Guía de Scrum?",
+      "respuestas": [
+        "Scrum Master, analista y tester",
+        "Product Owner, jefe de proyecto y Developers",
+        "Product Owner, Scrum Master y Developers",
+        "Cliente, Scrum Master y arquitecto"
+      ],
+      "correcta": 3,
+      "explicacion": "No existe la figura del jefe de proyecto. El equipo se organiza solo.",
+      "fuente": "Guía de Scrum 2020",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-031",
+      "pregunta": "¿Cuánto dura como máximo la Sprint Planning en un Sprint de un mes?",
+      "respuestas": [
+        "8 horas",
+        "4 horas",
+        "3 horas",
+        "2 días"
+      ],
+      "correcta": 1,
+      "explicacion": "La Sprint Review tiene un máximo de 4 horas y la Retrospective, de 3.",
+      "fuente": "Guía de Scrum 2020",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-032",
+      "pregunta": "Tras `git add fichero.txt`, el cambio está en:",
+      "respuestas": [
+        "La pila de stash",
+        "El último commit",
+        "El repositorio remoto",
+        "El área de preparación"
+      ],
+      "correcta": 4,
+      "explicacion": "Para guardarlo en el historial local falta git commit.",
+      "fuente": "Ejecutado con git status",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-033",
+      "pregunta": "¿Qué hace `git reset --soft HEAD~1`?",
+      "respuestas": [
+        "Deshace el último commit y deja los cambios preparados",
+        "Crea un commit nuevo que invierte el último",
+        "Borra la rama actual y todos los cambios sin guardar",
+        "Deshace el último commit y borra los cambios"
+      ],
+      "correcta": 1,
+      "explicacion": "--hard sí borra los cambios. git revert es el que crea un commit inverso.",
+      "fuente": "Ejecutado con git",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-034",
+      "pregunta": "Está en la rama `web` y ejecuta `git rebase main`. ¿Qué ocurre?",
+      "respuestas": [
+        "Se crea en main un commit que fusiona las dos ramas",
+        "La rama web se elimina",
+        "Los commits de web se aplican de nuevo sobre main",
+        "Los commits de main se borran"
+      ],
+      "correcta": 3,
+      "explicacion": "El historial queda lineal y cambian los identificadores. No conviene hacerlo con commits ya compartidos.",
+      "fuente": "Ejecutado con git",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-035",
+      "pregunta": "¿Qué orden de Git crea una rama nueva y se cambia a ella?",
+      "respuestas": [
+        "git tag nombre",
+        "git switch -c nombre",
+        "git merge nombre",
+        "git clone nombre"
+      ],
+      "correcta": 2,
+      "explicacion": "La forma clásica es git checkout -b nombre.",
+      "fuente": "Ejecutado con git",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-036",
+      "pregunta": "En un proyecto, EV = 80, PV = 100 y AC = 90. ¿Cómo va?",
+      "respuestas": [
+        "Adelantado y por encima del coste",
+        "Retrasado y por debajo del coste",
+        "Adelantado y por debajo del coste",
+        "Retrasado y por encima del coste"
+      ],
+      "correcta": 4,
+      "explicacion": "SPI = 80/100 = 0,8 y CPI = 80/90 = 0,89. Los dos son menores que 1.",
+      "fuente": "Cálculo: valor ganado",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-037",
+      "pregunta": "Las tareas A (3 días) y B (5 días) van en paralelo y después va C (2 días). ¿Cuánto dura el proyecto?",
+      "respuestas": [
+        "10 días",
+        "7 días",
+        "5 días",
+        "8 días"
+      ],
+      "correcta": 2,
+      "explicacion": "El camino crítico es B y C. A tiene una holgura de 2 días.",
+      "fuente": "Cálculo: camino crítico",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las pruebas de caja negra:",
+      "respuestas": [
+        "Se basan en entradas y salidas esperadas",
+        "Necesitan conocer el código fuente",
+        "Usan clases de equivalencia",
+        "Comprueban los requisitos funcionales"
+      ],
+      "correcta": 2,
+      "explicacion": "Las que se apoyan en el código son las de caja blanca.",
+      "fuente": "Técnicas de prueba de software",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-039",
+      "pregunta": "¿Qué hace un sistema de integración continua cuando alguien sube código?",
+      "respuestas": [
+        "Compila y pasa las pruebas de forma automática",
+        "Pide permiso al cliente para publicarlo",
+        "Borra las ramas que llevan tiempo sin uso",
+        "Escribe la documentación del proyecto"
+      ],
+      "correcta": 1,
+      "explicacion": "Así, los errores se detectan pronto, cuando el cambio aún es pequeño.",
+      "fuente": "M. Fowler, Continuous Integration",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-040",
+      "pregunta": "¿Qué doble de prueba comprueba además que se le ha llamado como se esperaba?",
+      "respuestas": [
+        "Dummy",
+        "Fake",
+        "Stub",
+        "Mock"
+      ],
+      "correcta": 4,
+      "explicacion": "El stub solo da respuestas preparadas y el dummy rellena un parámetro que no se usa.",
+      "fuente": "M. Fowler, Mocks Aren’t Stubs",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t09-041",
+      "pregunta": "En cascada, un requisito mal entendido suele descubrirse:",
+      "respuestas": [
+        "En las pruebas o en la entrega, cuando es caro",
+        "Al terminar cada iteración corta",
+        "Durante la reunión diaria",
+        "En la primera semana del proyecto, sin coste"
+      ],
+      "correcta": 1,
+      "explicacion": "Por eso los modelos iterativos enseñan resultados parciales pronto.",
+      "fuente": "Modelos de ciclo de vida",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
     }
   ]
 }

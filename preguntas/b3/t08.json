@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 8,
   "titulo": "Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t08-001",
@@ -419,6 +419,230 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t08-027",
+      "pregunta": "¿Qué tres niveles de conformidad tienen las WCAG?",
+      "respuestas": [
+        "1, 2 y 3",
+        "Básico, medio y alto",
+        "Bronce, plata y oro",
+        "A, AA y AAA"
+      ],
+      "correcta": 4,
+      "explicacion": "AAA es el más exigente. Las normas del sector público suelen pedir A y AA.",
+      "fuente": "WCAG 2.2, W3C",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-028",
+      "pregunta": "¿Qué contraste mínimo exige el nivel AA para texto grande?",
+      "respuestas": [
+        "7:1",
+        "3:1",
+        "4,5:1",
+        "2:1"
+      ],
+      "correcta": 2,
+      "explicacion": "Es texto grande el de 18 puntos, o 14 en negrita. 7:1 es el nivel AAA para texto normal.",
+      "fuente": "WCAG 2.2, criterio 1.4.3",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-029",
+      "pregunta": "Una web solo se puede manejar con el ratón. ¿Qué principio de las WCAG incumple?",
+      "respuestas": [
+        "Comprensible",
+        "Operable",
+        "Perceptible",
+        "Robusto"
+      ],
+      "correcta": 2,
+      "explicacion": "El criterio 2.1.1 pide que todo funcione con el teclado.",
+      "fuente": "WCAG 2.2, criterio 2.1.1",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-030",
+      "pregunta": "¿Qué criterio incumple marcar los campos con error solo en rojo?",
+      "respuestas": [
+        "Uso del color",
+        "Contraste mínimo",
+        "Foco visible",
+        "Idioma de la página"
+      ],
+      "correcta": 1,
+      "explicacion": "El color no puede ser el único medio de transmitir información. Hay que añadir texto o un icono.",
+      "fuente": "WCAG 2.2, criterio 1.4.1",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-031",
+      "pregunta": "¿Qué debe contener la declaración de accesibilidad según el RD 1112/2018?",
+      "respuestas": [
+        "El sueldo del equipo de desarrollo",
+        "Las partes del contenido que no son accesibles",
+        "Los datos bancarios de la entidad",
+        "El código fuente de la web"
+      ],
+      "correcta": 2,
+      "explicacion": "Explica también las razones, las alternativas y cómo comunicar problemas.",
+      "fuente": "Art. 15 RD 1112/2018",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-032",
+      "pregunta": "Una aplicación construye `\"SELECT * FROM u WHERE id = \" + id` con lo que escribe el usuario. ¿Qué riesgo hay?",
+      "respuestas": [
+        "Fuga de memoria",
+        "Denegación de servicio por volumen",
+        "Secuestro de sesión",
+        "Inyección SQL"
+      ],
+      "correcta": 4,
+      "explicacion": "Con `1 OR 1=1` se devolverían todas las filas. Se evita con parámetros.",
+      "fuente": "Ejecutado en SQLite",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-033",
+      "pregunta": "Insertar código JavaScript en una página que verán otras personas es un ataque:",
+      "respuestas": [
+        "XSS",
+        "SSRF",
+        "CSRF",
+        "DDoS"
+      ],
+      "correcta": 1,
+      "explicacion": "Se previene escapando la salida y con una política de seguridad de contenidos.",
+      "fuente": "OWASP, Cross Site Scripting",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-034",
+      "pregunta": "¿Qué hace la cabecera Content-Security-Policy?",
+      "respuestas": [
+        "Identifica al usuario conectado",
+        "Cifra el contenido de la página",
+        "Limita de dónde se cargan los recursos",
+        "Comprime las hojas de estilo"
+      ],
+      "correcta": 3,
+      "explicacion": "Reduce el impacto de un XSS, porque bloquea los scripts de orígenes no permitidos.",
+      "fuente": "Documentación de MDN, CSP",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-035",
+      "pregunta": "¿Qué ataque hace que el servidor pida una URL interna elegida por el atacante?",
+      "respuestas": [
+        "SSRF",
+        "Clickjacking",
+        "CSRF",
+        "XSS reflejado"
+      ],
+      "correcta": 1,
+      "explicacion": "En CSRF quien hace la petición engañada es el navegador de la víctima.",
+      "fuente": "OWASP, Server Side Request Forgery",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-036",
+      "pregunta": "¿Para qué se añade una sal a las contraseñas antes de aplicar el hash?",
+      "respuestas": [
+        "Para poder recuperar la clave si se olvida",
+        "Para que el hash ocupe menos en la base de datos",
+        "Para que dos claves iguales den hashes distintos",
+        "Para cifrar la conexión con el servidor"
+      ],
+      "correcta": 3,
+      "explicacion": "Inutiliza las tablas precalculadas. La sal no es secreta y se guarda junto al hash.",
+      "fuente": "Ejecutado: crypto.scryptSync de Node.js con dos sales",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-037",
+      "pregunta": "¿Qué principio dice que cada proceso debe tener solo los permisos que necesita?",
+      "respuestas": [
+        "Mínimo privilegio",
+        "Seguridad por oscuridad",
+        "Separación de entornos",
+        "Defensa en profundidad"
+      ],
+      "correcta": 1,
+      "explicacion": "Así, un fallo en ese proceso hace menos daño.",
+      "fuente": "Principios de diseño seguro",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre el texto alternativo de una imagen:",
+      "respuestas": [
+        "Puede quedar vacío si la imagen es decorativa",
+        "Lo leen los lectores de pantalla",
+        "Debe empezar siempre por «imagen de»",
+        "Describe la función o el contenido"
+      ],
+      "correcta": 3,
+      "explicacion": "El lector ya anuncia que es una imagen, así que repetirlo molesta.",
+      "fuente": "W3C WAI, guía sobre imágenes",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-039",
+      "pregunta": "¿Qué prueba analiza la aplicación en ejecución, desde fuera y sin ver el código?",
+      "respuestas": [
+        "Revisión por pares",
+        "DAST",
+        "SAST",
+        "SCA"
+      ],
+      "correcta": 2,
+      "explicacion": "SAST analiza el código fuente y SCA, las dependencias de terceros.",
+      "fuente": "OWASP, DevSecOps Guideline, DAST",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t08-040",
+      "pregunta": "¿Qué elemento de HTML asocia un texto visible a un campo de formulario?",
+      "respuestas": [
+        "`<legend>`",
+        "`<caption>`",
+        "`<title>`",
+        "`<label>`"
+      ],
+      "correcta": 4,
+      "explicacion": "Con el atributo for igual al id del campo, el lector de pantalla lo anuncia y se puede pulsar el texto.",
+      "fuente": "Documentación de MDN, elemento label",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

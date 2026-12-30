@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 1,
   "titulo": "Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t01-001",
@@ -435,6 +435,214 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t01-028",
+      "pregunta": "En el modelo E/R, un atributo que puede tener varios valores, como los teléfonos, es:",
+      "respuestas": [
+        "Multivaluado",
+        "Derivado",
+        "Compuesto",
+        "Identificador"
+      ],
+      "correcta": 1,
+      "explicacion": "Al pasar a tablas se crea una tabla aparte. El compuesto se divide en partes, como una dirección.",
+      "fuente": "Modelo entidad-relación",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-029",
+      "pregunta": "En R(A, B, C, D) con A → B y B → C, ¿cuál es el cierre de A?",
+      "respuestas": [
+        "{A, B, C, D}",
+        "{A, B, C}",
+        "{A, B}",
+        "{B, C}"
+      ],
+      "correcta": 2,
+      "explicacion": "A determina B, y B determina C. Ningún camino lleva a D.",
+      "fuente": "Cálculo: algoritmo del cierre",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-030",
+      "pregunta": "En R(A, B, C, D) con A → B, B → C y C → D, ¿cuál es la única clave candidata?",
+      "respuestas": [
+        "AD",
+        "AB",
+        "D",
+        "A"
+      ],
+      "correcta": 4,
+      "explicacion": "El cierre de A es {A, B, C, D} y ningún otro atributo por sí solo llega a A.",
+      "fuente": "Cálculo: algoritmo del cierre",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-031",
+      "pregunta": "En R(A, B, C) con AB → C y C → B, ¿en qué forma normal máxima está?",
+      "respuestas": [
+        "1FN",
+        "FNBC",
+        "2FN",
+        "3FN"
+      ],
+      "correcta": 4,
+      "explicacion": "Las claves son AB y AC, así que B es primo y se cumple 3FN. Falla FNBC porque C no es superclave.",
+      "fuente": "Cálculo: claves candidatas y definición de 3FN",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-032",
+      "pregunta": "NOTA(alumno, asignatura, nombre_alumno, nota) tiene clave (alumno, asignatura) y alumno → nombre_alumno. ¿Qué incumple?",
+      "respuestas": [
+        "Ninguna",
+        "La 2FN",
+        "La 1FN",
+        "La 3FN, pero cumple la 2FN"
+      ],
+      "correcta": 2,
+      "explicacion": "El nombre depende solo de una parte de la clave. Se resuelve con una tabla ALUMNO.",
+      "fuente": "Cálculo: dependencia parcial de la clave",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-033",
+      "pregunta": "Una tabla EMPLEADO(id, dep, tel_dep) con id → dep y dep → tel_dep incumple:",
+      "respuestas": [
+        "La 3FN",
+        "La 1FN",
+        "Ninguna",
+        "La 2FN"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay una dependencia transitiva de la clave a través de dep.",
+      "fuente": "Cálculo: dependencia transitiva",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-034",
+      "pregunta": "Guardar «A1, B2, C3» en una sola columna para poder filtrar luego por cada código incumple:",
+      "respuestas": [
+        "La FNBC",
+        "La 2FN",
+        "La 1FN",
+        "La 3FN"
+      ],
+      "correcta": 3,
+      "explicacion": "La primera forma normal exige valores atómicos, sin listas.",
+      "fuente": "Normalización",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-035",
+      "pregunta": "¿Cuántas tablas salen de dos entidades con una relación N:M y un atributo multivaluado en una de ellas?",
+      "respuestas": [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "correcta": 3,
+      "explicacion": "Dos entidades, una tabla para la relación N:M y otra para el atributo multivaluado.",
+      "fuente": "Reglas de paso del modelo E/R al relacional",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-036",
+      "pregunta": "En notación (mín, máx), ¿qué indica un 0 en el mínimo?",
+      "respuestas": [
+        "Participación obligatoria",
+        "Entidad débil",
+        "Participación opcional",
+        "Relación recursiva"
+      ],
+      "correcta": 3,
+      "explicacion": "Un 1 en el mínimo indica que todo elemento participa al menos una vez.",
+      "fuente": "Modelo entidad-relación",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-037",
+      "pregunta": "La relación «empleado dirige a empleado» es:",
+      "respuestas": [
+        "Reflexiva o recursiva",
+        "De especialización",
+        "Ternaria",
+        "Débil"
+      ],
+      "correcta": 1,
+      "explicacion": "Se traduce en una clave ajena que apunta a la misma tabla.",
+      "fuente": "Modelo entidad-relación",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre desnormalizar:",
+      "respuestas": [
+        "Se hace a propósito y por rendimiento",
+        "Elimina la redundancia de datos",
+        "Puede acelerar las consultas",
+        "Complica las actualizaciones"
+      ],
+      "correcta": 2,
+      "explicacion": "Hace justo lo contrario: introduce redundancia para evitar reuniones.",
+      "fuente": "Diseño físico de bases de datos",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-039",
+      "pregunta": "Se descompone R(A, B, C) en R1(A, B) y R2(B, C). ¿Qué dependencia asegura que la reunión no pierde información?",
+      "respuestas": [
+        "B → C",
+        "A → C",
+        "C → A",
+        "A → B"
+      ],
+      "correcta": 1,
+      "explicacion": "El atributo común, B, debe determinar a uno de los dos lados: B → A o B → C.",
+      "fuente": "Cálculo: prueba de reunión sin pérdida",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t01-040",
+      "pregunta": "Una tabla de 200.000 filas tiene un índice sobre una columna con 200.000 valores distintos. Su selectividad es:",
+      "respuestas": [
+        "Media, porque depende del tamaño de la fila",
+        "Baja, porque hay demasiados valores",
+        "Nula, porque no se repite ninguno",
+        "Alta, porque cada valor lleva a una fila"
+      ],
+      "correcta": 4,
+      "explicacion": "Es el caso ideal para un índice: cada búsqueda descarta casi toda la tabla.",
+      "fuente": "Cálculo: valores distintos entre filas",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 4,
   "titulo": "Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML)",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t04-001",
@@ -435,6 +435,214 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t04-028",
+      "pregunta": "Ocultar los datos internos de un objeto y dar acceso mediante métodos es:",
+      "respuestas": [
+        "Polimorfismo",
+        "Herencia",
+        "Instanciación",
+        "Encapsulación"
+      ],
+      "correcta": 4,
+      "explicacion": "Permite cambiar el interior sin que quien usa la clase lo note.",
+      "fuente": "Principios de la orientación a objetos",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-029",
+      "pregunta": "Un objeto es a una clase lo que:",
+      "respuestas": [
+        "Un plano es a su casa",
+        "Una interfaz es a un paquete",
+        "Una casa es a su plano",
+        "Un método es a un atributo"
+      ],
+      "correcta": 3,
+      "explicacion": "La clase define la estructura y el objeto es una instancia concreta.",
+      "fuente": "Principios de la orientación a objetos",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-030",
+      "pregunta": "¿Qué imprime este código de Python?\n\n`class A:`\n`    def hola(self): return \"A\"`\n`class B(A):`\n`    def hola(self): return \"B\"`\n\n`x = B(); print(x.hola(), isinstance(x, A))`",
+      "respuestas": [
+        "A False",
+        "B True",
+        "A True",
+        "B False"
+      ],
+      "correcta": 2,
+      "explicacion": "Se ejecuta el método redefinido, y un objeto de la subclase también es de la clase base.",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-031",
+      "pregunta": "¿Qué patrón garantiza que una clase tenga una única instancia?",
+      "respuestas": [
+        "Prototype",
+        "Factory Method",
+        "Facade",
+        "Singleton"
+      ],
+      "correcta": 4,
+      "explicacion": "Los tres primeros son creacionales. Facade es estructural y da una entrada sencilla a un subsistema.",
+      "fuente": "Patrones de diseño GoF",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-032",
+      "pregunta": "Un enchufe adaptador que permite usar una interfaz donde se espera otra ilustra el patrón:",
+      "respuestas": [
+        "Proxy",
+        "Adapter",
+        "Bridge",
+        "Observer"
+      ],
+      "correcta": 2,
+      "explicacion": "Proxy mantiene la misma interfaz y controla el acceso al objeto real.",
+      "fuente": "Patrones de diseño GoF",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-033",
+      "pregunta": "¿Qué patrón cambia un algoritmo en tiempo de ejecución sin tocar la clase que lo usa?",
+      "respuestas": [
+        "Strategy",
+        "Composite",
+        "Builder",
+        "Singleton"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada algoritmo va en su propia clase y todas comparten interfaz.",
+      "fuente": "Patrones de diseño GoF",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-034",
+      "pregunta": "¿Qué principio SOLID se rompe si una clase guarda datos, calcula impuestos y además imprime facturas?",
+      "respuestas": [
+        "Responsabilidad única",
+        "Inversión de dependencias",
+        "Sustitución de Liskov",
+        "Segregación de interfaces"
+      ],
+      "correcta": 1,
+      "explicacion": "La clase tendría tres motivos distintos para cambiar.",
+      "fuente": "Principios SOLID",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-035",
+      "pregunta": "Una interfaz obliga a implementar diez métodos cuando un cliente solo usa dos. ¿Qué principio SOLID incumple?",
+      "respuestas": [
+        "Abierto/cerrado",
+        "Sustitución de Liskov",
+        "Responsabilidad única",
+        "Segregación de interfaces"
+      ],
+      "correcta": 4,
+      "explicacion": "Es mejor tener varias interfaces pequeñas que una general.",
+      "fuente": "Principios SOLID",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-036",
+      "pregunta": "En UML, ¿qué indica un rombo vacío?",
+      "respuestas": [
+        "Dependencia",
+        "Herencia",
+        "Agregación",
+        "Composición"
+      ],
+      "correcta": 3,
+      "explicacion": "En la agregación, la parte puede existir sin el todo. La composición lleva el rombo relleno.",
+      "fuente": "Notación UML",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-037",
+      "pregunta": "¿Qué diagrama UML muestra los mensajes entre objetos ordenados en el tiempo?",
+      "respuestas": [
+        "Secuencia",
+        "Clases",
+        "Despliegue",
+        "Componentes"
+      ],
+      "correcta": 1,
+      "explicacion": "El tiempo avanza hacia abajo en las líneas de vida.",
+      "fuente": "Notación UML",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-038",
+      "pregunta": "En un caso de uso, la relación «include» indica que el caso incluido:",
+      "respuestas": [
+        "Se ejecuta siempre",
+        "Lo inicia un actor distinto",
+        "Sustituye al caso base",
+        "Se ejecuta solo a veces"
+      ],
+      "correcta": 1,
+      "explicacion": "El comportamiento opcional se representa con «extend».",
+      "fuente": "Notación UML",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-039",
+      "pregunta": "En un diagrama de clases, `# saldo: Real` significa que saldo es:",
+      "respuestas": [
+        "Público",
+        "Privado",
+        "Protegido",
+        "De paquete"
+      ],
+      "correcta": 3,
+      "explicacion": "Los símbolos son + público, − privado, # protegido y ~ de paquete.",
+      "fuente": "Notación UML",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t04-040",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las interfaces en Java:",
+      "respuestas": [
+        "Una clase puede implementar varias",
+        "Se pueden instanciar con new",
+        "Pueden tener métodos por defecto",
+        "Definen un contrato que la clase cumple"
+      ],
+      "correcta": 2,
+      "explicacion": "No se crea un objeto de una interfaz, sino de una clase que la implementa. Una clase anónima también es una clase.",
+      "fuente": "Documentación de Java, interfaces",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

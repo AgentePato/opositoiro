@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 7,
   "titulo": "Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t07-001",
@@ -435,6 +435,214 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t07-028",
+      "pregunta": "¿Qué etiqueta de HTML crea un enlace?",
+      "respuestas": [
+        "`<url>`",
+        "`<href>`",
+        "`<link>`",
+        "`<a>`"
+      ],
+      "correcta": 4,
+      "explicacion": "link relaciona el documento con recursos externos, como una hoja de estilos.",
+      "fuente": "Documentación de MDN, elemento a",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-029",
+      "pregunta": "¿Qué selector CSS elige los `li` que son hijos directos de `ul`?",
+      "respuestas": [
+        "`ul + li`",
+        "`ul li`",
+        "`ul > li`",
+        "`ul ~ li`"
+      ],
+      "correcta": 3,
+      "explicacion": "Con un espacio se eligen también los descendientes más profundos. + y ~ buscan hermanos.",
+      "fuente": "Documentación de MDN, combinador de hijo",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-030",
+      "pregunta": "Ordene de menor a mayor especificidad:",
+      "respuestas": [
+        "`#pie`, `.aviso`, `p`",
+        "`.aviso`, `p`, `#pie`",
+        "`p`, `#pie`, `.aviso`",
+        "`p`, `.aviso`, `#pie`"
+      ],
+      "correcta": 4,
+      "explicacion": "Pesan más los identificadores que las clases, y las clases más que las etiquetas.",
+      "fuente": "Documentación de MDN, especificidad",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-031",
+      "pregunta": "Una caja con `box-sizing: content-box`, `width: 200px`, relleno de 10 px y borde de 2 px por lado mide de ancho:",
+      "respuestas": [
+        "224 px",
+        "220 px",
+        "212 px",
+        "200 px"
+      ],
+      "correcta": 1,
+      "explicacion": "Se suman relleno y borde a los dos lados: 200 + 20 + 4.",
+      "fuente": "Cálculo: modelo de caja",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-032",
+      "pregunta": "¿Qué devuelve `[3, 1, 10].sort()` en JavaScript?",
+      "respuestas": [
+        "[1, 10, 3]",
+        "[10, 3, 1]",
+        "[1, 3, 10]",
+        "[3, 1, 10]"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin función de comparación ordena como texto. Para números se usa sort((a, b) => a - b).",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-033",
+      "pregunta": "¿Qué diferencia hay entre `let` y `var` en JavaScript?",
+      "respuestas": [
+        "var no permite cambiar el valor",
+        "var solo existe dentro de clases",
+        "let tiene ámbito de bloque",
+        "let solo guarda números"
+      ],
+      "correcta": 3,
+      "explicacion": "var tiene ámbito de función. La que no permite reasignar es const.",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-034",
+      "pregunta": "¿Qué método convierte un objeto de JavaScript en texto JSON?",
+      "respuestas": [
+        "JSON.toText()",
+        "JSON.stringify()",
+        "JSON.parse()",
+        "JSON.encode()"
+      ],
+      "correcta": 2,
+      "explicacion": "JSON.parse() hace el camino contrario.",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-035",
+      "pregunta": "¿Qué devuelve `[1, 2, 3, 4].filter(n => n % 2 === 0).map(n => n * n)`?",
+      "respuestas": [
+        "[4, 16]",
+        "[2, 4]",
+        "[1, 4, 9, 16]",
+        "[1, 9]"
+      ],
+      "correcta": 1,
+      "explicacion": "filter deja los pares, 2 y 4, y map los eleva al cuadrado.",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-036",
+      "pregunta": "¿Qué función de JavaScript pide datos al servidor y devuelve una promesa?",
+      "respuestas": [
+        "ajax()",
+        "fetch()",
+        "load()",
+        "alert()"
+      ],
+      "correcta": 2,
+      "explicacion": "La promesa se resuelve aunque la respuesta sea 404. Hay que mirar response.ok.",
+      "fuente": "Documentación de MDN, fetch",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-037",
+      "pregunta": "Una petición fetch recibe un 404. ¿Qué ocurre con la promesa?",
+      "respuestas": [
+        "Queda pendiente para siempre",
+        "Se resuelve, con `ok` a false",
+        "Se repite de forma automática",
+        "Se rechaza con un error de red"
+      ],
+      "correcta": 2,
+      "explicacion": "Solo se rechaza si falla la red o se cancela la petición.",
+      "fuente": "Ejecutado en Node.js con un servidor local",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre XML:",
+      "respuestas": [
+        "Todo elemento abierto debe cerrarse",
+        "Los atributos van entre comillas",
+        "Las etiquetas no distinguen mayúsculas",
+        "Debe haber un único elemento raíz"
+      ],
+      "correcta": 3,
+      "explicacion": "`<Dato>` y `<dato>` son etiquetas distintas en XML. En HTML no importa.",
+      "fuente": "Ejecutado: analizador XML de Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-039",
+      "pregunta": "Dado `<t><n id=\"1\">a</n><n id=\"2\">b</n></t>`, ¿qué selecciona `//n[@id='2']/text()`?",
+      "respuestas": [
+        "b",
+        "2",
+        "ab",
+        "a"
+      ],
+      "correcta": 1,
+      "explicacion": "Busca los elementos n con id igual a 2 y toma su texto.",
+      "fuente": "Ejecutado con xmllint",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t07-040",
+      "pregunta": "¿Qué regla CSS aplica estilos solo en pantallas de hasta 600 px?",
+      "respuestas": [
+        "`@media (min-width: 600px)`",
+        "`@import (width: 600px)`",
+        "`@screen 600px`",
+        "`@media (max-width: 600px)`"
+      ],
+      "correcta": 4,
+      "explicacion": "min-width se usa cuando se diseña primero para móvil y se amplía.",
+      "fuente": "Documentación de MDN, media queries",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
