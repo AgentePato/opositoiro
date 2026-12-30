@@ -29,7 +29,7 @@ Rama: `bloque-2`
 - [x] Tema 3. Estructuras de datos y ficheros
 - [x] Tema 4. Sistemas operativos
 - [x] Tema 5. Gestores de bases de datos
-- [ ] Tema 6. IA e inteligencia de negocio
+- [x] Tema 6. IA e inteligencia de negocio
 
 ## Bloque 3. Desarrollo de sistemas
 
