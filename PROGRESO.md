@@ -51,7 +51,7 @@ Rama: `bloque-4`
 
 - [x] Tema 1. Administración del sistema operativo
 - [x] Tema 2. Administración de BD, almacenamiento y backup
-- [ ] Tema 3. Correo, contenedores y nube
+- [x] Tema 3. Correo, contenedores y nube
 - [ ] Tema 4. Administración de redes locales
 - [ ] Tema 5. Seguridad y criptografía
 - [ ] Tema 6. Comunicaciones y redes móviles
