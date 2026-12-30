@@ -13,7 +13,7 @@ Rama: `bloque-1`
 - [x] Tema 1. Constitución y Corona
 - [x] Tema 2. Cortes, TC y Defensor del Pueblo
 - [x] Tema 3. El Gobierno
-- [ ] Tema 4. EBEP, transparencia y Agenda 2030
+- [x] Tema 4. EBEP, transparencia y Agenda 2030
 - [ ] Tema 5. Igualdad, LGTBI, discapacidad y dependencia
 - [ ] Tema 6. Identidad y firma electrónica
 - [ ] Tema 7. Protección de datos e IA
