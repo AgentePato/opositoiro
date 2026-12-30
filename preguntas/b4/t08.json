@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 8,
   "titulo": "Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t08-001",
@@ -451,6 +451,198 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t08-029",
+      "pregunta": "¿Qué código HTTP indica que no existe el recurso pedido?",
+      "respuestas": [
+        "403",
+        "500",
+        "301",
+        "404"
+      ],
+      "correcta": 4,
+      "explicacion": "410 indica además que se eliminó y no volverá.",
+      "fuente": "RFC 9110, sección 15.5.5",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-030",
+      "pregunta": "¿Qué puerto usa HTTPS por defecto?",
+      "respuestas": [
+        "80",
+        "8080",
+        "22",
+        "443"
+      ],
+      "correcta": 4,
+      "explicacion": "80 es HTTP y 22 es SSH.",
+      "fuente": "RFC 9110, sección 4.2.2",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-031",
+      "pregunta": "¿Qué código responde el servidor si la copia guardada en caché sigue siendo válida?",
+      "respuestas": [
+        "302",
+        "200",
+        "304",
+        "204"
+      ],
+      "correcta": 3,
+      "explicacion": "El navegador pregunta con If-None-Match o If-Modified-Since y se ahorra la descarga.",
+      "fuente": "RFC 9110, sección 15.4.5",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-032",
+      "pregunta": "En `https://www.ejemplo.es:8443/buscar?q=tai#fin`, ¿cuál es la cadena de consulta?",
+      "respuestas": [
+        "q=tai",
+        "www.ejemplo.es:8443",
+        "/buscar",
+        "fin"
+      ],
+      "correcta": 1,
+      "explicacion": "La consulta va entre ? y #. Lo que sigue a # es el fragmento.",
+      "fuente": "Ejecutado: clase URL de Node.js",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-033",
+      "pregunta": "¿Qué garantiza el atributo Secure de una cookie?",
+      "respuestas": [
+        "Que JavaScript no puede leerla",
+        "Que su contenido va cifrado en disco",
+        "Que solo se envía por HTTPS",
+        "Que caduca al cerrar el navegador"
+      ],
+      "correcta": 3,
+      "explicacion": "Impedir la lectura desde JavaScript es tarea de HttpOnly.",
+      "fuente": "RFC 6265, sección 4.1.2.5",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-034",
+      "pregunta": "En un acuerdo TLS 1.3, ¿para qué sirve el certificado del servidor?",
+      "respuestas": [
+        "Para demostrar su identidad",
+        "Para comprimir la sesión",
+        "Para cifrar todos los datos con su clave pública",
+        "Para identificar al usuario"
+      ],
+      "correcta": 1,
+      "explicacion": "La clave de sesión sale de un intercambio efímero de Diffie-Hellman. El certificado firma el acuerdo.",
+      "fuente": "RFC 8446, sección 2",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-035",
+      "pregunta": "¿Qué cabecera indica al servidor qué formatos de respuesta admite el cliente?",
+      "respuestas": [
+        "Accept",
+        "Allow",
+        "Host",
+        "Content-Type"
+      ],
+      "correcta": 1,
+      "explicacion": "Content-Type describe el cuerpo que se envía y Allow enumera los métodos admitidos.",
+      "fuente": "RFC 9110, sección 12.5.1",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-036",
+      "pregunta": "¿Qué hace un servidor DNS recursivo?",
+      "respuestas": [
+        "Asigna direcciones IP a los equipos",
+        "Busca la respuesta completa por el cliente",
+        "Solo contesta por sus propias zonas",
+        "Registra nombres de dominio nuevos"
+      ],
+      "correcta": 2,
+      "explicacion": "Pregunta a la raíz, al dominio de primer nivel y al autoritativo, y guarda el resultado en caché.",
+      "fuente": "RFC 1034, sección 4.3.1",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-037",
+      "pregunta": "¿Qué organización coordina a nivel mundial los nombres de dominio y las direcciones IP?",
+      "respuestas": [
+        "ISO",
+        "W3C",
+        "ICANN",
+        "IEEE"
+      ],
+      "correcta": 3,
+      "explicacion": "El W3C publica estándares web y el IEEE, entre otros, Ethernet y wifi.",
+      "fuente": "ICANN, What Does ICANN Do?",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre HTTP/2:",
+      "respuestas": [
+        "Comprime las cabeceras",
+        "Obliga a abrir una conexión por recurso",
+        "Mantiene los métodos de HTTP/1.1",
+        "Es un protocolo binario"
+      ],
+      "correcta": 2,
+      "explicacion": "Multiplexa varios flujos en una sola conexión TCP.",
+      "fuente": "RFC 9113",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-039",
+      "pregunta": "Una página tiene max-age=3600. ¿Durante cuánto tiempo se considera fresca en caché?",
+      "respuestas": [
+        "1 día",
+        "6 horas",
+        "36 minutos",
+        "1 hora"
+      ],
+      "correcta": 4,
+      "explicacion": "El valor va en segundos. Pasado ese tiempo hay que revalidarla.",
+      "fuente": "RFC 9111, sección 5.2.2.1",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t08-040",
+      "pregunta": "¿Qué error da el navegador si el certificado es para `a.es` y se visita `b.es`?",
+      "respuestas": [
+        "El certificado ha caducado",
+        "El nombre no coincide",
+        "La autoridad no es de confianza",
+        "El certificado está revocado"
+      ],
+      "correcta": 2,
+      "explicacion": "Se compara el nombre visitado con los que figuran en el campo subjectAltName.",
+      "fuente": "RFC 9110, sección 4.3.4",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

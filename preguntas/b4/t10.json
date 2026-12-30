@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 10,
   "titulo": "Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t10-001",
@@ -435,6 +435,230 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t10-028",
+      "pregunta": "¿Qué norma del IEEE define Ethernet?",
+      "respuestas": [
+        "802.11",
+        "802.3",
+        "802.15",
+        "802.1X"
+      ],
+      "correcta": 2,
+      "explicacion": "802.11 es wifi, 802.15 redes personales y 802.1X control de acceso.",
+      "fuente": "Normas IEEE 802",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-029",
+      "pregunta": "¿Cuántos dominios de colisión tiene un conmutador de 24 puertos con un equipo en cada uno?",
+      "respuestas": [
+        "24",
+        "1",
+        "48",
+        "12"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada puerto es un dominio de colisión. Sin VLAN, todos forman un solo dominio de difusión.",
+      "fuente": "Conmutación Ethernet",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-030",
+      "pregunta": "Dos conmutadores de 8 puertos se unen con un cable. ¿Cuántos equipos se pueden conectar en total?",
+      "respuestas": [
+        "15",
+        "14",
+        "16",
+        "8"
+      ],
+      "correcta": 2,
+      "explicacion": "El enlace ocupa un puerto en cada uno: 16 − 2.",
+      "fuente": "Cálculo: puertos libres",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-031",
+      "pregunta": "¿Qué conector se usa en un cable de red de par trenzado?",
+      "respuestas": [
+        "RJ-11",
+        "LC",
+        "BNC",
+        "RJ-45"
+      ],
+      "correcta": 4,
+      "explicacion": "LC es de fibra, BNC de coaxial y RJ-11 de teléfono.",
+      "fuente": "Cableado de redes locales",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-032",
+      "pregunta": "¿Qué parte de la dirección MAC 3C:22:FB:10:20:30 identifica al fabricante?",
+      "respuestas": [
+        "FB:10:20:30",
+        "3C:22:FB",
+        "10:20:30",
+        "3C:22"
+      ],
+      "correcta": 2,
+      "explicacion": "Los tres primeros bytes son el OUI que asigna el IEEE.",
+      "fuente": "Direcciones MAC, IEEE",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-033",
+      "pregunta": "¿Qué dato de la dirección MAC 01:00:5E:00:00:FB indica que es de multidifusión?",
+      "respuestas": [
+        "El bit menos significativo del primer byte es 1",
+        "Empieza por cero",
+        "El último byte es distinto de cero",
+        "El segundo byte vale 00"
+      ],
+      "correcta": 1,
+      "explicacion": "En 01 ese bit vale 1. En una dirección de un solo equipo vale 0.",
+      "fuente": "Ejecutado: 0x01 & 1 en Python",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-034",
+      "pregunta": "¿Qué distancia máxima se admite entre un conmutador y un equipo con par trenzado?",
+      "respuestas": [
+        "50 m",
+        "500 m",
+        "200 m",
+        "100 m"
+      ],
+      "correcta": 4,
+      "explicacion": "Incluye los latiguillos. Para distancias mayores se usa fibra o un equipo intermedio.",
+      "fuente": "Cableado estructurado",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-035",
+      "pregunta": "¿Qué estándar wifi se conoce como Wi-Fi 6?",
+      "respuestas": [
+        "802.11be",
+        "802.11n",
+        "802.11ax",
+        "802.11ac"
+      ],
+      "correcta": 3,
+      "explicacion": "Wi-Fi 4 es n, Wi-Fi 5 es ac y Wi-Fi 7 es be.",
+      "fuente": "Wi-Fi Alliance",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-036",
+      "pregunta": "¿Qué técnica usaba Ethernet clásica en semidúplex para compartir el medio?",
+      "respuestas": [
+        "CSMA/CD",
+        "Paso de testigo",
+        "CSMA/CA",
+        "TDMA"
+      ],
+      "correcta": 1,
+      "explicacion": "Detecta la colisión y reintenta tras un tiempo aleatorio. La wifi usa CSMA/CA.",
+      "fuente": "IEEE 802.3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-037",
+      "pregunta": "¿Cuántos enlaces quedan activos si STP actúa en una red de 5 conmutadores con 7 enlaces entre ellos?",
+      "respuestas": [
+        "3",
+        "5",
+        "4",
+        "7"
+      ],
+      "correcta": 3,
+      "explicacion": "El árbol de expansión de n nodos tiene n − 1 enlaces. Los otros 3 quedan bloqueados.",
+      "fuente": "Cálculo: aristas de un árbol",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las VLAN:",
+      "respuestas": [
+        "Separan dominios de difusión",
+        "Exigen un conmutador distinto para cada una",
+        "Se pueden asignar por puerto",
+        "Viajan etiquetadas por un enlace troncal"
+      ],
+      "correcta": 2,
+      "explicacion": "Son redes lógicas: varias comparten el mismo conmutador físico.",
+      "fuente": "Redes locales virtuales",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-039",
+      "pregunta": "¿Qué técnica une varios enlaces físicos para que funcionen como uno?",
+      "respuestas": [
+        "Agregación de enlaces (LACP)",
+        "Traducción de direcciones (NAT)",
+        "Árbol de expansión (STP)",
+        "Reserva de direcciones (DHCP)"
+      ],
+      "correcta": 1,
+      "explicacion": "Suma capacidad y mantiene la conexión si falla un cable.",
+      "fuente": "IEEE 802.1AX",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-040",
+      "pregunta": "Una trama lleva 1.500 bytes de datos, 18 de cabecera y FCS, y 20 de preámbulo y separación. ¿Qué eficiencia tiene?",
+      "respuestas": [
+        "100 %",
+        "92,6 %",
+        "97,5 %",
+        "98,8 %"
+      ],
+      "correcta": 3,
+      "explicacion": "1.500 / 1.538 = 0,975.",
+      "fuente": "Cálculo: datos útiles entre bytes transmitidos",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t10-041",
+      "pregunta": "¿Qué banda wifi llega más lejos y atraviesa mejor las paredes?",
+      "respuestas": [
+        "60 GHz",
+        "6 GHz",
+        "5 GHz",
+        "2,4 GHz"
+      ],
+      "correcta": 4,
+      "explicacion": "A cambio tiene menos canales y más interferencias.",
+      "fuente": "Redes inalámbricas",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
     }
   ]
 }

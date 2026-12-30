@@ -49,13 +49,13 @@ Rama: `bloque-3`
 
 Rama: `bloque-4`
 
-- [ ] Tema 1. Administración del sistema operativo
-- [ ] Tema 2. Administración de BD, almacenamiento y backup
-- [ ] Tema 3. Correo, contenedores y nube
-- [ ] Tema 4. Administración de redes locales
-- [ ] Tema 5. Seguridad y criptografía
-- [ ] Tema 6. Comunicaciones y redes móviles
-- [ ] Tema 7. TCP/IP y OSI
-- [ ] Tema 8. Internet, HTTP y TLS
-- [ ] Tema 9. Seguridad perimetral y VPN
-- [ ] Tema 10. Redes locales
+- [x] Tema 1. Administración del sistema operativo
+- [x] Tema 2. Administración de BD, almacenamiento y backup
+- [x] Tema 3. Correo, contenedores y nube
+- [x] Tema 4. Administración de redes locales
+- [x] Tema 5. Seguridad y criptografía
+- [x] Tema 6. Comunicaciones y redes móviles
+- [x] Tema 7. TCP/IP y OSI
+- [x] Tema 8. Internet, HTTP y TLS
+- [x] Tema 9. Seguridad perimetral y VPN
+- [x] Tema 10. Redes locales

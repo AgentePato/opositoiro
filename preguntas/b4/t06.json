@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 6,
   "titulo": "Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t06-001",
@@ -435,6 +435,214 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t06-028",
+      "pregunta": "¿Qué cable transmite los datos con luz?",
+      "respuestas": [
+        "UTP",
+        "Fibra óptica",
+        "Par trenzado",
+        "Coaxial"
+      ],
+      "correcta": 2,
+      "explicacion": "No le afectan las interferencias electromagnéticas y tiene mucho alcance.",
+      "fuente": "Medios de transmisión",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-029",
+      "pregunta": "Un canal sin ruido tiene 4 kHz de ancho de banda y usa 8 niveles. ¿Qué velocidad máxima da Nyquist?",
+      "respuestas": [
+        "12 kb/s",
+        "64 kb/s",
+        "24 kb/s",
+        "32 kb/s"
+      ],
+      "correcta": 3,
+      "explicacion": "C = 2 · B · log2(8) = 2 · 4.000 · 3 = 24.000 b/s.",
+      "fuente": "Cálculo: fórmula de Nyquist",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-030",
+      "pregunta": "Una señal pasa de 100 mW a 1 mW. ¿Cuánto se ha atenuado?",
+      "respuestas": [
+        "20 dB",
+        "100 dB",
+        "2 dB",
+        "10 dB"
+      ],
+      "correcta": 1,
+      "explicacion": "10 · log10(100/1) = 20 dB.",
+      "fuente": "Cálculo: decibelios",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-031",
+      "pregunta": "Para digitalizar una señal de hasta 20 kHz, el teorema del muestreo pide al menos:",
+      "respuestas": [
+        "20.000 muestras por segundo",
+        "10.000 muestras por segundo",
+        "80.000 muestras por segundo",
+        "40.000 muestras por segundo"
+      ],
+      "correcta": 4,
+      "explicacion": "Se muestrea como mínimo al doble de la frecuencia máxima.",
+      "fuente": "Cálculo: teorema de Nyquist-Shannon",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-032",
+      "pregunta": "¿Cuánto tarda en enviarse un fichero de 10 MB por una línea de 20 Mb/s?",
+      "respuestas": [
+        "40 s",
+        "2 s",
+        "4 s",
+        "0,5 s"
+      ],
+      "correcta": 3,
+      "explicacion": "10 MB son 80 Mb, y 80/20 = 4 segundos. MB son megabytes y Mb, megabits.",
+      "fuente": "Cálculo: tamaño en bits entre velocidad",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-033",
+      "pregunta": "A 2.400 baudios con 16 estados por símbolo, la velocidad es de:",
+      "respuestas": [
+        "9.600 b/s",
+        "2.400 b/s",
+        "19.200 b/s",
+        "38.400 b/s"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada símbolo lleva log2(16) = 4 bits: 2.400 · 4 = 9.600.",
+      "fuente": "Cálculo: baudios por bits de cada símbolo",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-034",
+      "pregunta": "¿Qué técnica reparte el canal dando a cada usuario un turno de tiempo?",
+      "respuestas": [
+        "TDM",
+        "FDM",
+        "CDMA",
+        "WDM"
+      ],
+      "correcta": 1,
+      "explicacion": "FDM reparte frecuencias, WDM longitudes de onda y CDMA usa códigos.",
+      "fuente": "Multiplexación",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-035",
+      "pregunta": "¿Qué generación móvil introdujo LTE?",
+      "respuestas": [
+        "3G",
+        "5G",
+        "2G",
+        "4G"
+      ],
+      "correcta": 4,
+      "explicacion": "2G es GSM, 3G es UMTS y 5G usa la interfaz NR.",
+      "fuente": "Generaciones móviles, 3GPP",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-036",
+      "pregunta": "¿Qué elemento identifica al abonado en una red móvil y está en la SIM?",
+      "respuestas": [
+        "IMSI",
+        "MAC",
+        "SSID",
+        "IMEI"
+      ],
+      "correcta": 1,
+      "explicacion": "El IMEI identifica el aparato.",
+      "fuente": "Redes móviles, 3GPP",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-037",
+      "pregunta": "Señale la afirmación INCORRECTA sobre la fibra multimodo:",
+      "respuestas": [
+        "Es habitual dentro de edificios",
+        "Llega más lejos que la monomodo",
+        "Admite varios caminos para la luz",
+        "Tiene un núcleo más ancho"
+      ],
+      "correcta": 2,
+      "explicacion": "La dispersión entre modos limita su alcance. Para largas distancias se usa monomodo.",
+      "fuente": "Medios de transmisión",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-038",
+      "pregunta": "En FTTH, un puerto GPON de 2,5 Gb/s se reparte entre 64 hogares que descargan a la vez. ¿Cuánto toca a cada uno?",
+      "respuestas": [
+        "Unos 4 Mb/s",
+        "Unos 160 Mb/s",
+        "Unos 39 Mb/s",
+        "Unos 2,5 Gb/s"
+      ],
+      "correcta": 3,
+      "explicacion": "2.500 / 64 = 39. En la práctica no todos descargan a la vez.",
+      "fuente": "Cálculo: reparto del enlace compartido",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-039",
+      "pregunta": "¿Qué diferencia hay entre jitter y latencia?",
+      "respuestas": [
+        "La latencia mide los paquetes perdidos",
+        "El jitter es la variación del retardo",
+        "El jitter es el retardo total",
+        "La latencia es la variación del jitter"
+      ],
+      "correcta": 2,
+      "explicacion": "En voz y vídeo el jitter se compensa con una memoria intermedia.",
+      "fuente": "Calidad de servicio en redes",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t06-040",
+      "pregunta": "¿Qué transmisión envía los bits de uno en uno por la misma línea?",
+      "respuestas": [
+        "En paralelo",
+        "En difusión",
+        "En banda ancha",
+        "En serie"
+      ],
+      "correcta": 4,
+      "explicacion": "USB, SATA y Ethernet transmiten en serie.",
+      "fuente": "Transmisión de datos",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
     }
   ]
 }

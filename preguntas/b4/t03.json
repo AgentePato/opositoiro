@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 3,
   "titulo": "Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t03-001",
@@ -451,6 +451,214 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t03-029",
+      "pregunta": "¿Qué puerto usa SMTP entre servidores de correo?",
+      "respuestas": [
+        "143",
+        "25",
+        "53",
+        "110"
+      ],
+      "correcta": 2,
+      "explicacion": "110 es POP3, 143 es IMAP y 53 es DNS.",
+      "fuente": "RFC 5321",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-030",
+      "pregunta": "¿Qué puerto usa IMAP sobre TLS implícito?",
+      "respuestas": [
+        "465",
+        "993",
+        "995",
+        "143"
+      ],
+      "correcta": 2,
+      "explicacion": "995 es POP3S y 465 es el envío de correo con TLS implícito.",
+      "fuente": "RFC 8314, sección 3.2",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-031",
+      "pregunta": "¿Qué orden de SMTP indica a quién va dirigido el mensaje?",
+      "respuestas": [
+        "DATA",
+        "MAIL FROM",
+        "RCPT TO",
+        "EHLO"
+      ],
+      "correcta": 3,
+      "explicacion": "MAIL FROM indica el remitente del sobre y DATA abre el contenido.",
+      "fuente": "RFC 5321, sección 3.3",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-032",
+      "pregunta": "Un dominio publica `v=spf1 ip4:192.0.2.10 -all`. ¿Qué indica?",
+      "respuestas": [
+        "Solo esa dirección puede enviar su correo",
+        "Esa dirección está bloqueada",
+        "Cualquier servidor puede enviar su correo",
+        "El correo de esa dirección va cifrado"
+      ],
+      "correcta": 1,
+      "explicacion": "-all pide que falle el resto. Con ~all sería un fallo suave.",
+      "fuente": "RFC 7208",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-033",
+      "pregunta": "DMARC exige alineación. ¿Con qué dominio deben coincidir SPF o DKIM?",
+      "respuestas": [
+        "Con el de la cabecera Reply-To",
+        "Con el de la cabecera From",
+        "Con el del registro PTR del emisor",
+        "Con el del servidor MX del destino"
+      ],
+      "correcta": 2,
+      "explicacion": "Es el dominio que ve la persona. Basta con que uno de los dos mecanismos pase y esté alineado.",
+      "fuente": "RFC 7489, sección 3.1",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-034",
+      "pregunta": "¿Qué hace `docker build -t web:1.0 .`?",
+      "respuestas": [
+        "Crea una imagen a partir del Dockerfile",
+        "Arranca un contenedor llamado web",
+        "Descarga la imagen web del registro",
+        "Borra la imagen web:1.0"
+      ],
+      "correcta": 1,
+      "explicacion": "El punto indica el contexto: el directorio cuyos ficheros puede usar la construcción.",
+      "fuente": "Documentación de Docker, docker build",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-035",
+      "pregunta": "Se borra un contenedor que guardaba datos en un volumen con nombre. ¿Qué pasa con los datos?",
+      "respuestas": [
+        "Se conservan en el volumen",
+        "Pasan a la imagen",
+        "Se envían al registro",
+        "Se borran con el contenedor"
+      ],
+      "correcta": 1,
+      "explicacion": "El volumen vive aparte. Lo escrito en la capa del propio contenedor sí se pierde.",
+      "fuente": "Documentación de Docker, volúmenes",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-036",
+      "pregunta": "En Kubernetes, un Deployment pide 3 réplicas y se borra un pod a mano. ¿Qué ocurre?",
+      "respuestas": [
+        "Se queda en 2 réplicas",
+        "El Deployment se elimina",
+        "Se crea otro para volver a 3",
+        "Se paran las otras dos"
+      ],
+      "correcta": 3,
+      "explicacion": "El controlador compara el estado real con el deseado y corrige la diferencia.",
+      "fuente": "Documentación de Kubernetes, ReplicaSet",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-037",
+      "pregunta": "¿Qué objeto de Kubernetes guarda contraseñas y tokens?",
+      "respuestas": [
+        "ConfigMap",
+        "Namespace",
+        "Ingress",
+        "Secret"
+      ],
+      "correcta": 4,
+      "explicacion": "Por defecto solo van codificados en Base64, así que conviene cifrarlos en etcd y limitar el acceso.",
+      "fuente": "Documentación de Kubernetes, Secrets",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-038",
+      "pregunta": "En PaaS, ¿de qué se ocupa el cliente?",
+      "respuestas": [
+        "De la virtualización",
+        "Del sistema operativo",
+        "De los servidores físicos",
+        "De su aplicación y sus datos"
+      ],
+      "correcta": 4,
+      "explicacion": "El proveedor se ocupa de lo que hay por debajo. En SaaS también gestiona la aplicación.",
+      "fuente": "NIST SP 800-145",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-039",
+      "pregunta": "Una nube usada solo por una organización es:",
+      "respuestas": [
+        "Híbrida",
+        "Comunitaria",
+        "Pública",
+        "Privada"
+      ],
+      "correcta": 4,
+      "explicacion": "Puede estar en sus instalaciones o en las de un tercero.",
+      "fuente": "NIST SP 800-145",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-040",
+      "pregunta": "Señale la afirmación INCORRECTA sobre POP3:",
+      "respuestas": [
+        "Descarga los mensajes al equipo",
+        "Usa el puerto 110 sin cifrar",
+        "Sincroniza carpetas entre varios dispositivos",
+        "Puede dejar copia en el servidor"
+      ],
+      "correcta": 3,
+      "explicacion": "Las carpetas y los estados en el servidor son propios de IMAP.",
+      "fuente": "RFC 1939",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t03-041",
+      "pregunta": "¿Qué fichero describe varios contenedores que se levantan juntos con Docker?",
+      "respuestas": [
+        "compose.yaml",
+        "Dockerfile",
+        "package.json",
+        "Vagrantfile"
+      ],
+      "correcta": 1,
+      "explicacion": "Se arrancan todos con docker compose up. El Dockerfile describe una sola imagen.",
+      "fuente": "Documentación de Docker, Compose",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
