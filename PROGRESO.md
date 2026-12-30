@@ -25,7 +25,7 @@ Rama: `bloque-1`
 Rama: `bloque-2`
 
 - [x] Tema 1. Informática básica y arquitectura
-- [ ] Tema 2. Periféricos
+- [x] Tema 2. Periféricos
 - [ ] Tema 3. Estructuras de datos y ficheros
 - [ ] Tema 4. Sistemas operativos
 - [ ] Tema 5. Gestores de bases de datos

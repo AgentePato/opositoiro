@@ -2,7 +2,7 @@
   "bloque": 2,
   "tema": 2,
   "titulo": "Periféricos: conectividad y administración. Elementos de impresión. Elementos de almacenamiento. Elementos de visualización y digitalización. Elementos de videoconferencia",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b2-t02-001",
@@ -467,6 +467,214 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b2-t02-030",
+      "pregunta": "¿Cuántos discos hacen falta como mínimo para un RAID 10?",
+      "respuestas": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "correcta": 1,
+      "explicacion": "Combina espejos y reparto: dos parejas en espejo repartidas en franjas.",
+      "fuente": "Niveles RAID",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-031",
+      "pregunta": "Cinco discos de 4 TB en RAID 5 ofrecen una capacidad útil de:",
+      "respuestas": [
+        "12 TB",
+        "20 TB",
+        "16 TB",
+        "10 TB"
+      ],
+      "correcta": 3,
+      "explicacion": "RAID 5 dedica a paridad el equivalente a un disco: (5 − 1) · 4 = 16 TB.",
+      "fuente": "Cálculo: capacidad (n − 1) · tamaño",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-032",
+      "pregunta": "Seis discos de 3 TB en RAID 10 ofrecen una capacidad útil de:",
+      "respuestas": [
+        "9 TB",
+        "12 TB",
+        "15 TB",
+        "18 TB"
+      ],
+      "correcta": 1,
+      "explicacion": "La mitad se dedica al espejo: 6 · 3 / 2 = 9 TB.",
+      "fuente": "Cálculo: capacidad total entre 2",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-033",
+      "pregunta": "En un RAID 5, los bloques de datos valen 1010 y 0110. ¿Cuánto vale la paridad?",
+      "respuestas": [
+        "1110",
+        "0011",
+        "0010",
+        "1100"
+      ],
+      "correcta": 4,
+      "explicacion": "La paridad es el XOR de los datos. Con ella y un bloque se recupera el otro.",
+      "fuente": "Cálculo: 1010 XOR 0110",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-034",
+      "pregunta": "Una imagen sin comprimir de 1920 × 1080 píxeles y 24 bits por píxel ocupa:",
+      "respuestas": [
+        "6.220.800 bytes",
+        "49.766.400 bytes",
+        "2.073.600 bytes",
+        "8.294.400 bytes"
+      ],
+      "correcta": 1,
+      "explicacion": "1920 · 1080 · 3 bytes = 6.220.800, casi 6 MiB. La tercera opción es la cifra en bits.",
+      "fuente": "Cálculo: ancho · alto · bytes por píxel",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-035",
+      "pregunta": "¿Cuántos píxeles tiene de ancho un escaneo de 4 pulgadas a 300 ppp?",
+      "respuestas": [
+        "2.400",
+        "900",
+        "1.200",
+        "300"
+      ],
+      "correcta": 3,
+      "explicacion": "Se multiplica el tamaño en pulgadas por los puntos por pulgada.",
+      "fuente": "Cálculo: 4 · 300",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-036",
+      "pregunta": "¿Qué dispositivo es de entrada y también de salida?",
+      "respuestas": [
+        "Un altavoz",
+        "Un escáner",
+        "Un ratón",
+        "Una pantalla táctil"
+      ],
+      "correcta": 4,
+      "explicacion": "Muestra la imagen y recoge las pulsaciones.",
+      "fuente": "Clasificación de periféricos",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-037",
+      "pregunta": "Un disco gira a 7.200 rpm y su tiempo medio de búsqueda es de 8 ms. ¿Cuál es el tiempo medio de acceso, sin contar la transferencia?",
+      "respuestas": [
+        "10 ms",
+        "12,17 ms",
+        "16,33 ms",
+        "8,33 ms"
+      ],
+      "correcta": 2,
+      "explicacion": "Una vuelta dura 60/7200 = 8,33 ms. La latencia media es la mitad, 4,17 ms, que se suma a la búsqueda.",
+      "fuente": "Cálculo: búsqueda más media vuelta",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las unidades SSD:",
+      "respuestas": [
+        "Conviene desfragmentarlas cada semana",
+        "Reparten el desgaste entre las celdas",
+        "No tienen partes móviles",
+        "Tienen un número limitado de escrituras"
+      ],
+      "correcta": 1,
+      "explicacion": "Desfragmentar no mejora un acceso que ya es uniforme y además gasta ciclos de escritura.",
+      "fuente": "Funcionamiento de la memoria flash",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-039",
+      "pregunta": "¿Qué lenguaje de descripción de páginas creó Adobe?",
+      "respuestas": [
+        "ESC/P",
+        "PostScript",
+        "ZPL",
+        "PCL"
+      ],
+      "correcta": 2,
+      "explicacion": "PCL es de HP, ESC/P de Epson y ZPL se usa en impresoras de etiquetas Zebra.",
+      "fuente": "Lenguajes de impresión",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-040",
+      "pregunta": "¿Qué fabricante creó el lenguaje de impresión PCL?",
+      "respuestas": [
+        "Xerox",
+        "Adobe",
+        "Epson",
+        "HP"
+      ],
+      "correcta": 4,
+      "explicacion": "Es el Printer Command Language, muy usado en impresoras láser de oficina.",
+      "fuente": "Lenguajes de impresión",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-041",
+      "pregunta": "¿Qué técnica usa la impresora 3D doméstica más habitual, que funde un filamento de plástico?",
+      "respuestas": [
+        "SLA",
+        "SLS",
+        "FDM",
+        "OCR"
+      ],
+      "correcta": 3,
+      "explicacion": "SLA endurece resina con luz y SLS funde polvo con láser. OCR reconoce texto en imágenes.",
+      "fuente": "Tecnologías de impresión 3D",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b2-t02-042",
+      "pregunta": "¿Qué estándar de vídeo admite conectar varios monitores en cadena con MST?",
+      "respuestas": [
+        "VGA",
+        "DisplayPort",
+        "HDMI 1.4",
+        "DVI-D"
+      ],
+      "correcta": 2,
+      "explicacion": "El transporte multiflujo (MST) llegó con DisplayPort 1.2.",
+      "fuente": "DisplayPort 1.2, multiflujo",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "nueva"
     }
   ]
 }
