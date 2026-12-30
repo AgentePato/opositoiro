@@ -2,7 +2,7 @@
   "bloque": 1,
   "tema": 7,
   "titulo": "La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b1-t07-001",
@@ -239,9 +239,9 @@
       ],
       "correcta": 4,
       "explicacion": "Artículo 35.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 15",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 15. Comprobada en: art. 35 RGPD",
       "dificultad": "media",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -303,9 +303,9 @@
       ],
       "correcta": 2,
       "explicacion": "Artículo 9.",
-      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 19",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 19. Comprobada en: art. 9 RGPD",
       "dificultad": "media",
-      "verificada": false,
+      "verificada": true,
       "origen": "apuntes"
     },
     {
@@ -435,6 +435,246 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t07-028",
+      "pregunta": "¿Qué se considera dato personal según el RGPD?",
+      "respuestas": [
+        "Solo la información que la persona declara confidencial",
+        "Toda información sobre una persona física identificada o identificable",
+        "Solo los datos que permiten identificar directamente a alguien, como el DNI",
+        "Toda información sobre personas físicas y jurídicas inscritas en un registro"
+      ],
+      "correcta": 2,
+      "explicacion": "Una dirección IP o un dato de localización pueden serlo, porque permiten identificar de forma indirecta.",
+      "fuente": "Art. 4.1 RGPD",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-029",
+      "pregunta": "Una empresa usa para publicidad unos correos que recogió solo para enviar facturas. ¿Qué principio incumple?",
+      "respuestas": [
+        "Exactitud",
+        "Integridad y confidencialidad",
+        "Limitación de la finalidad",
+        "Limitación del plazo de conservación"
+      ],
+      "correcta": 3,
+      "explicacion": "Los datos se recogen para fines determinados y no se pueden usar después de forma incompatible con ellos.",
+      "fuente": "Art. 5.1.b) RGPD",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-030",
+      "pregunta": "Conservar expedientes de clientes veinte años después de que dejen de hacer falta vulnera:",
+      "respuestas": [
+        "La limitación del plazo de conservación",
+        "La minimización de datos",
+        "La limitación de la finalidad",
+        "La exactitud"
+      ],
+      "correcta": 1,
+      "explicacion": "Los datos que identifican a alguien se guardan solo el tiempo necesario, salvo fines de archivo, investigación o estadística.",
+      "fuente": "Art. 5.1.e) RGPD",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-031",
+      "pregunta": "¿Qué base jurídica permite tratar los datos de una persona inconsciente en urgencias?",
+      "respuestas": [
+        "La ejecución de un contrato de seguro",
+        "Proteger sus intereses vitales",
+        "El interés legítimo del hospital privado",
+        "Su consentimiento tácito"
+      ],
+      "correcta": 2,
+      "explicacion": "El consentimiento tácito no existe en el RGPD. Para los datos de salud hay que cumplir además el artículo 9.",
+      "fuente": "Arts. 6.1.d) y 9.2.c) RGPD",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-032",
+      "pregunta": "¿Cuál es la edad mínima que un Estado puede fijar para el consentimiento digital de menores?",
+      "respuestas": [
+        "16 años",
+        "13 años",
+        "14 años",
+        "12 años"
+      ],
+      "correcta": 2,
+      "explicacion": "El RGPD parte de 16 y deja bajar hasta 13. España eligió 14.",
+      "fuente": "Art. 8.1 RGPD",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-033",
+      "pregunta": "Un proveedor de alojamiento detecta una brecha en los datos de un ayuntamiento. ¿A quién debe avisar?",
+      "respuestas": [
+        "A la AEPD directamente, en 72 horas",
+        "Al ayuntamiento, sin dilación indebida",
+        "A nadie, si ya la ha corregido",
+        "A las personas afectadas, en 24 horas"
+      ],
+      "correcta": 2,
+      "explicacion": "El proveedor es encargado del tratamiento y avisa al responsable. Es este quien notifica a la autoridad.",
+      "fuente": "Art. 33.2 RGPD",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-034",
+      "pregunta": "¿Cuándo hay que comunicar una brecha a las personas afectadas?",
+      "respuestas": [
+        "Siempre, en un plazo máximo de 72 horas desde que se conoce",
+        "Solo cuando lo pida un juez",
+        "Cuando afecte a más de 1.000 personas",
+        "Cuando sea probable que entrañe un alto riesgo"
+      ],
+      "correcta": 4,
+      "explicacion": "No hace falta, por ejemplo, si los datos estaban cifrados y resultan ilegibles.",
+      "fuente": "Art. 34 RGPD",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-035",
+      "pregunta": "¿Qué recoge el derecho de acceso?",
+      "respuestas": [
+        "Pasar los datos a otra empresa",
+        "Corregir los datos inexactos",
+        "Saber si tratan tus datos y obtenerlos",
+        "Borrar los datos ya innecesarios"
+      ],
+      "correcta": 3,
+      "explicacion": "También informa de los fines, los destinatarios y el plazo previsto de conservación.",
+      "fuente": "Art. 15 RGPD",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-036",
+      "pregunta": "Que un formulario público solo muestre los datos imprescindibles, sin que nadie cambie nada, responde a:",
+      "respuestas": [
+        "La protección de datos por defecto",
+        "La responsabilidad del encargado",
+        "La portabilidad de los datos",
+        "La seudonimización"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 25 recoge dos ideas: desde el diseño, al planificar el tratamiento, y por defecto, en la configuración de partida.",
+      "fuente": "Art. 25.2 RGPD",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-037",
+      "pregunta": "Los herederos de una persona fallecida:",
+      "respuestas": [
+        "Nunca pueden acceder a sus datos, aunque ella lo permitiera",
+        "Pueden acceder aunque ella lo hubiera prohibido",
+        "Solo pueden acceder con una autorización judicial previa",
+        "Pueden pedir acceso a sus datos, salvo que ella lo prohibiera"
+      ],
+      "correcta": 4,
+      "explicacion": "El RGPD no se aplica a fallecidos, pero la LO 3/2018 regula este acceso. La prohibición no afecta a los datos patrimoniales.",
+      "fuente": "Art. 3.1 LO 3/2018",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-038",
+      "pregunta": "¿A los cuántos años prescriben las infracciones muy graves de protección de datos?",
+      "respuestas": [
+        "5 años",
+        "1 año",
+        "3 años",
+        "2 años"
+      ],
+      "correcta": 3,
+      "explicacion": "Las graves prescriben a los dos años y las leves al año.",
+      "fuente": "Arts. 72 a 74 LO 3/2018",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-039",
+      "pregunta": "Señale la afirmación INCORRECTA sobre los dispositivos digitales que entrega la empresa:",
+      "respuestas": [
+        "El acceso sirve para controlar obligaciones laborales",
+        "La empresa debe fijar criterios de uso",
+        "La persona trabajadora conserva su derecho a la intimidad",
+        "La empresa puede leer todo su contenido sin límites"
+      ],
+      "correcta": 4,
+      "explicacion": "El acceso se limita a comprobar el cumplimiento de las obligaciones y garantizar la integridad del dispositivo.",
+      "fuente": "Art. 87 LO 3/2018",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-040",
+      "pregunta": "Según el Reglamento de IA, quien desarrolla un sistema de IA y lo introduce en el mercado es:",
+      "respuestas": [
+        "El usuario final",
+        "El responsable del despliegue",
+        "El proveedor",
+        "El importador"
+      ],
+      "correcta": 3,
+      "explicacion": "El responsable del despliegue es quien lo utiliza bajo su autoridad.",
+      "fuente": "Art. 3.3 Reglamento (UE) 2024/1689",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-041",
+      "pregunta": "¿Qué exige el Reglamento de IA a los sistemas de alto riesgo en cuanto a las personas?",
+      "respuestas": [
+        "Que se puedan supervisar por humanos de forma efectiva",
+        "Que solo los usen personas con título en informática",
+        "Que un juez autorice cada uso antes de ponerlos en marcha",
+        "Que cada resultado lo firme un empleado público habilitado"
+      ],
+      "correcta": 1,
+      "explicacion": "La supervisión busca prevenir o reducir los riesgos para la salud, la seguridad y los derechos fundamentales.",
+      "fuente": "Art. 14 Reglamento (UE) 2024/1689",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b1-t07-042",
+      "pregunta": "Antes de desplegar ciertos sistemas de IA de alto riesgo, un organismo público debe hacer:",
+      "respuestas": [
+        "Una evaluación de impacto en los derechos fundamentales",
+        "Una consulta pública a la ciudadanía de treinta días",
+        "Una licitación de ámbito europeo",
+        "Una auditoría de las cuentas anuales del proveedor"
+      ],
+      "correcta": 1,
+      "explicacion": "Es distinta de la evaluación de impacto de protección de datos del artículo 35 del RGPD, aunque la puede complementar.",
+      "fuente": "Art. 27 Reglamento (UE) 2024/1689",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
