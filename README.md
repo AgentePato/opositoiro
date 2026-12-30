@@ -65,7 +65,7 @@ node validar.js
 node --test pruebas/*.test.js
 ```
 
-Hace falta Node 22 o posterior; no hay nada que instalar.
+GitHub pasa las dos comprobaciones en cada pull request. Hace falta Node 22 o posterior; no hay nada que instalar.
 
 ## Cómo está hecha
 
