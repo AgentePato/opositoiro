@@ -41,7 +41,7 @@ Rama: `bloque-3`
 - [x] Tema 4. Orientación a objetos y UML
 - [x] Tema 5. Jakarta EE y .NET
 - [x] Tema 6. Cliente/servidor y servicios web
-- [ ] Tema 7. Desarrollo web
+- [x] Tema 7. Desarrollo web
 - [ ] Tema 8. Accesibilidad y seguridad en el desarrollo
 - [ ] Tema 9. Metodologías, CI y control de versiones
 
