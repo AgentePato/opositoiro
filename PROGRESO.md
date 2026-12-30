@@ -11,7 +11,7 @@ Al cerrar un bloque se revisa al azar el 10 % de sus preguntas contra la fuente 
 Rama: `bloque-1`
 
 - [x] Tema 1. Constitución y Corona
-- [ ] Tema 2. Cortes, TC y Defensor del Pueblo
+- [x] Tema 2. Cortes, TC y Defensor del Pueblo
 - [ ] Tema 3. El Gobierno
 - [ ] Tema 4. EBEP, transparencia y Agenda 2030
 - [ ] Tema 5. Igualdad, LGTBI, discapacidad y dependencia
