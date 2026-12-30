@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 5,
   "titulo": "Conceptos de seguridad de los sistemas de información. Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t05-001",
@@ -483,6 +483,182 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t05-031",
+      "pregunta": "¿Qué tres propiedades forman la tríada clásica de la seguridad?",
+      "respuestas": [
+        "Confidencialidad, integridad y disponibilidad",
+        "Autenticidad, trazabilidad y rapidez",
+        "Cifrado, copia y contraseña",
+        "Prevención, detección y respuesta"
+      ],
+      "correcta": 1,
+      "explicacion": "El ENS añade la autenticidad y la trazabilidad.",
+      "fuente": "Principios de seguridad de la información",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-032",
+      "pregunta": "Ana quiere firmar un documento para Luis. ¿Qué clave usa?",
+      "respuestas": [
+        "La privada de Ana",
+        "La privada de Luis",
+        "La pública de Luis",
+        "La pública de Ana"
+      ],
+      "correcta": 1,
+      "explicacion": "Luis comprueba la firma con la clave pública de Ana.",
+      "fuente": "Ejecutado con OpenSSL",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-033",
+      "pregunta": "¿Cuántos bits tiene un resumen SHA-256 escrito en hexadecimal con 64 caracteres?",
+      "respuestas": [
+        "64",
+        "128",
+        "256",
+        "512"
+      ],
+      "correcta": 3,
+      "explicacion": "Cada carácter hexadecimal representa 4 bits: 64 · 4 = 256.",
+      "fuente": "Ejecutado con OpenSSL",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-034",
+      "pregunta": "¿Cuántas claves simétricas necesitan 10 personas para hablar en secreto por parejas?",
+      "respuestas": [
+        "100",
+        "45",
+        "10",
+        "20"
+      ],
+      "correcta": 2,
+      "explicacion": "n(n − 1)/2 = 45. Con cifrado asimétrico bastan 10 parejas de claves.",
+      "fuente": "Cálculo: parejas de 10 personas",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-035",
+      "pregunta": "Un activo vale 40.000 €, una inundación destruiría el 25 % y ocurre cada 10 años. ¿Cuál es la pérdida anual esperada?",
+      "respuestas": [
+        "10.000 €",
+        "400 €",
+        "4.000 €",
+        "1.000 €"
+      ],
+      "correcta": 4,
+      "explicacion": "Pérdida por suceso = 10.000 €. Al ocurrir 0,1 veces al año, son 1.000 € anuales.",
+      "fuente": "Cálculo: ALE = SLE · ARO",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-036",
+      "pregunta": "Un correo que imita a un banco para robar la contraseña es:",
+      "respuestas": [
+        "Phishing",
+        "Un ataque de fuerza bruta",
+        "Un rootkit",
+        "Spyware"
+      ],
+      "correcta": 1,
+      "explicacion": "Si va dirigido a una persona concreta con datos suyos, se llama spear phishing.",
+      "fuente": "NIST, glosario, phishing",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-037",
+      "pregunta": "¿Qué programa se oculta para mantener el control de un sistema con altos privilegios?",
+      "respuestas": [
+        "Keylogger",
+        "Cookie",
+        "Adware",
+        "Rootkit"
+      ],
+      "correcta": 4,
+      "explicacion": "El keylogger registra las teclas y el adware muestra publicidad.",
+      "fuente": "NIST, glosario, rootkit",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las funciones hash:",
+      "respuestas": [
+        "Se usan para comprobar la integridad",
+        "Dan una salida de tamaño fijo",
+        "Se pueden invertir con la clave adecuada",
+        "Un cambio mínimo altera toda la salida"
+      ],
+      "correcta": 3,
+      "explicacion": "No llevan clave ni tienen inversa. Eso las distingue del cifrado.",
+      "fuente": "Ejecutado con OpenSSL",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-039",
+      "pregunta": "¿Qué algoritmo es asimétrico?",
+      "respuestas": [
+        "AES",
+        "RSA",
+        "ChaCha20",
+        "3DES"
+      ],
+      "correcta": 2,
+      "explicacion": "Los otros tres usan la misma clave para cifrar y descifrar.",
+      "fuente": "Algoritmos criptográficos",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-040",
+      "pregunta": "¿Qué respuesta a un riesgo es contratar un seguro?",
+      "respuestas": [
+        "Aceptarlo",
+        "Evitarlo",
+        "Transferirlo",
+        "Eliminarlo"
+      ],
+      "correcta": 3,
+      "explicacion": "Una parte del impacto pasa a la aseguradora. El riesgo sigue existiendo.",
+      "fuente": "Gestión de riesgos",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t05-041",
+      "pregunta": "¿Qué extintor es adecuado en una sala de servidores?",
+      "respuestas": [
+        "De espuma",
+        "De agente limpio o CO2",
+        "De polvo ABC, siempre como primera opción",
+        "De agua a chorro"
+      ],
+      "correcta": 2,
+      "explicacion": "El agua y la espuma conducen la electricidad, y el polvo daña los equipos.",
+      "fuente": "Seguridad física del CPD",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
     }
   ]
 }
