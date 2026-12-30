@@ -2,7 +2,7 @@
   "bloque": 3,
   "tema": 2,
   "titulo": "Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b3-t02-001",
@@ -419,6 +419,230 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t02-027",
+      "pregunta": "¿Qué imprime este código de Python?\n\n`print([x * 2 for x in range(3)])`",
+      "respuestas": [
+        "[0, 2, 4]",
+        "[0, 1, 2]",
+        "[0, 2, 4, 6]",
+        "[2, 4, 6]"
+      ],
+      "correcta": 1,
+      "explicacion": "range(3) genera 0, 1 y 2.",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-028",
+      "pregunta": "¿Qué imprime este código de Python?\n\n`a = [1, 2]; b = a; b.append(3); print(a)`",
+      "respuestas": [
+        "[1, 2]",
+        "[3]",
+        "Da un error",
+        "[1, 2, 3]"
+      ],
+      "correcta": 4,
+      "explicacion": "b y a son dos nombres de la misma lista. Para copiarla habría que usar a.copy().",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-029",
+      "pregunta": "¿Qué imprime la segunda llamada?\n\n`def f(x, l=[]):`\n`    l.append(x)`\n`    return l`\n\n`f(1); print(f(2))`",
+      "respuestas": [
+        "[1]",
+        "[2]",
+        "[1, 2]",
+        "[2, 1]"
+      ],
+      "correcta": 3,
+      "explicacion": "El valor por defecto se crea una sola vez, al definir la función, y se comparte entre llamadas.",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-030",
+      "pregunta": "En JavaScript, ¿qué devuelve `typeof null`?",
+      "respuestas": [
+        "\"boolean\"",
+        "\"null\"",
+        "\"undefined\"",
+        "\"object\""
+      ],
+      "correcta": 4,
+      "explicacion": "Es un error histórico del lenguaje que se mantiene por compatibilidad.",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-031",
+      "pregunta": "¿Qué muestra en JavaScript `console.log(\"5\" + 3, \"5\" - 3)`?",
+      "respuestas": [
+        "8 \"2\"",
+        "53 2",
+        "53 53",
+        "8 2"
+      ],
+      "correcta": 2,
+      "explicacion": "Con +, si hay una cadena, se concatena. Con − se convierte a número.",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-032",
+      "pregunta": "¿Qué orden de salida produce este código de JavaScript?\n\n`setTimeout(() => console.log(\"A\"), 0);`\n`Promise.resolve().then(() => console.log(\"B\"));`\n`console.log(\"C\");`",
+      "respuestas": [
+        "C, A, B",
+        "C, B, A",
+        "B, C, A",
+        "A, B, C"
+      ],
+      "correcta": 2,
+      "explicacion": "Primero termina el código síncrono, luego las microtareas de las promesas y al final los temporizadores.",
+      "fuente": "Ejecutado en Node.js",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-033",
+      "pregunta": "En C, ¿cuánto vale `17 % 5 + 17 / 5`?",
+      "respuestas": [
+        "3",
+        "5,4",
+        "5",
+        "7"
+      ],
+      "correcta": 3,
+      "explicacion": "17 % 5 = 2 y 17 / 5 = 3, porque la división es entre enteros.",
+      "fuente": "Cálculo: operaciones con enteros",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-034",
+      "pregunta": "Una función que se llama a sí misma necesita sobre todo:",
+      "respuestas": [
+        "Un valor de retorno de tipo entero",
+        "Un bucle for en su interior",
+        "Un caso base que la detenga",
+        "Una variable global"
+      ],
+      "correcta": 3,
+      "explicacion": "Sin caso base, las llamadas se apilan hasta agotar la pila.",
+      "fuente": "Recursividad",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-035",
+      "pregunta": "¿Qué imprime?\n\n`def f(n):`\n`    return 1 if n == 0 else n * f(n - 1)`\n\n`print(f(5))`",
+      "respuestas": [
+        "15",
+        "120",
+        "24",
+        "0"
+      ],
+      "correcta": 2,
+      "explicacion": "Es el factorial: 5 · 4 · 3 · 2 · 1.",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-036",
+      "pregunta": "¿Cuántas veces se ejecuta la instrucción interior?\n\n`for i in range(4):`\n`    for j in range(i):`\n`        paso()`",
+      "respuestas": [
+        "10",
+        "16",
+        "12",
+        "6"
+      ],
+      "correcta": 4,
+      "explicacion": "Las vueltas interiores son 0 + 1 + 2 + 3 = 6.",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-037",
+      "pregunta": "¿Qué diferencia a un lenguaje compilado de uno interpretado?",
+      "respuestas": [
+        "Se traduce a código máquina antes de ejecutarse",
+        "No necesita ningún programa traductor",
+        "Solo se puede ejecutar en un sistema operativo",
+        "No admite variables de tipo cadena"
+      ],
+      "correcta": 1,
+      "explicacion": "En la práctica hay mezclas: Java compila a bytecode y luego la máquina virtual lo interpreta o lo compila.",
+      "fuente": "Lenguajes de programación",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-038",
+      "pregunta": "¿Qué expresión regular reconoce una matrícula de cuatro cifras y tres letras mayúsculas, como 1234BCD?",
+      "respuestas": [
+        "`^\\w{4}\\d{3}$`",
+        "`^\\d{4}[A-Z]{3}$`",
+        "`^\\d{3}[A-Z]{4}$`",
+        "`^[0-9]+[a-z]+$`"
+      ],
+      "correcta": 2,
+      "explicacion": "Los símbolos ^ y $ obligan a que coincida la cadena entera.",
+      "fuente": "Ejecutado en Python con el módulo re",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-039",
+      "pregunta": "Señale la afirmación INCORRECTA sobre las excepciones:",
+      "respuestas": [
+        "El bloque finally solo se ejecuta si hay error",
+        "catch o except trata el error",
+        "Se pueden lanzar excepciones propias",
+        "try encierra el código que puede fallar"
+      ],
+      "correcta": 1,
+      "explicacion": "finally se ejecuta tanto si hay error como si no. Por eso se usa para liberar recursos.",
+      "fuente": "Ejecutado en Python y en Node.js",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b3-t02-040",
+      "pregunta": "¿Qué imprime en Python `print(0.1 + 0.2 == 0.3)`?",
+      "respuestas": [
+        "False",
+        "0.3",
+        "Da un error",
+        "True"
+      ],
+      "correcta": 1,
+      "explicacion": "0,1 y 0,2 no se representan de forma exacta en binario. La suma sale 0.30000000000000004.",
+      "fuente": "Ejecutado en Python",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

@@ -36,7 +36,7 @@ Rama: `bloque-2`
 Rama: `bloque-3`
 
 - [x] Tema 1. Modelado de datos
-- [ ] Tema 2. Lenguajes de programación
+- [x] Tema 2. Lenguajes de programación
 - [ ] Tema 3. SQL
 - [ ] Tema 4. Orientación a objetos y UML
 - [ ] Tema 5. Jakarta EE y .NET
