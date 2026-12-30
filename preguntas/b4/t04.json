@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 4,
   "titulo": "Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t04-001",
@@ -419,6 +419,230 @@
       "dificultad": "media",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t04-027",
+      "pregunta": "¿Qué puerto usa un servidor DHCP para recibir peticiones?",
+      "respuestas": [
+        "UDP 68",
+        "UDP 53",
+        "UDP 67",
+        "TCP 67"
+      ],
+      "correcta": 3,
+      "explicacion": "El cliente escucha en el UDP 68.",
+      "fuente": "RFC 2131, sección 4.1",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-028",
+      "pregunta": "¿Qué registro DNS da la dirección IPv6 de un nombre?",
+      "respuestas": [
+        "MX",
+        "A",
+        "CNAME",
+        "AAAA"
+      ],
+      "correcta": 4,
+      "explicacion": "El registro A da la dirección IPv4.",
+      "fuente": "RFC 3596, sección 2",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-029",
+      "pregunta": "¿Qué registro DNS crea un alias de otro nombre?",
+      "respuestas": [
+        "CNAME",
+        "SOA",
+        "NS",
+        "PTR"
+      ],
+      "correcta": 1,
+      "explicacion": "NS indica los servidores del dominio y SOA, los datos de la zona.",
+      "fuente": "RFC 1034, sección 3.6",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-030",
+      "pregunta": "Un equipo resuelve direcciones IP pero no nombres. ¿Qué se comprueba primero?",
+      "respuestas": [
+        "El servidor DNS configurado",
+        "El cable de red",
+        "La máscara de red",
+        "La puerta de enlace"
+      ],
+      "correcta": 1,
+      "explicacion": "Si hay conexión por IP, la capa física y el encaminamiento funcionan. Falla la resolución.",
+      "fuente": "Diagnóstico de redes",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-031",
+      "pregunta": "Un cliente DHCP tiene una concesión de 8 días. ¿Cuándo intenta renovarla por primera vez?",
+      "respuestas": [
+        "A los 7 días",
+        "A los 4 días",
+        "A los 8 días",
+        "Al día siguiente"
+      ],
+      "correcta": 2,
+      "explicacion": "El temporizador T1 es, por defecto, la mitad de la concesión. T2 es el 87,5 %.",
+      "fuente": "RFC 2131, sección 4.4.5",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-032",
+      "pregunta": "¿Qué operación de SNMP usa el gestor para leer un valor del agente?",
+      "respuestas": [
+        "Set",
+        "Trap",
+        "Get",
+        "Bind"
+      ],
+      "correcta": 3,
+      "explicacion": "Set cambia un valor y Trap lo envía el agente sin que se lo pidan.",
+      "fuente": "RFC 3416, sección 4.2.1",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-033",
+      "pregunta": "¿Qué es la MIB en SNMP?",
+      "respuestas": [
+        "La contraseña compartida con el agente",
+        "El programa que dibuja las gráficas",
+        "El registro de avisos recibidos",
+        "La definición de los objetos que se pueden consultar"
+      ],
+      "correcta": 4,
+      "explicacion": "Cada objeto tiene un identificador numérico, el OID. La contraseña de v1 y v2c es la comunidad.",
+      "fuente": "RFC 3411",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-034",
+      "pregunta": "En un conmutador, los puertos 1 a 4 están en la VLAN 10 y los 5 a 8 en la 20. ¿Qué hace falta para que se comuniquen?",
+      "respuestas": [
+        "Otro conmutador de capa 2",
+        "Un encaminador o conmutador de capa 3",
+        "Un cable cruzado entre dos puertos",
+        "Un servidor DHCP común"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada VLAN es un dominio de difusión distinto, normalmente con su propia red IP.",
+      "fuente": "Conmutación y VLAN",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-035",
+      "pregunta": "¿Qué mensaje DHCP envía un servidor para rechazar la dirección que pide el cliente?",
+      "respuestas": [
+        "DHCPRELEASE",
+        "DHCPOFFER",
+        "DHCPDECLINE",
+        "DHCPNAK"
+      ],
+      "correcta": 4,
+      "explicacion": "DECLINE lo envía el cliente cuando ve que la dirección ya está en uso, y RELEASE cuando la devuelve.",
+      "fuente": "RFC 2131, tabla 2",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-036",
+      "pregunta": "¿Qué protocolo sincroniza la hora de los equipos?",
+      "respuestas": [
+        "TFTP",
+        "SNMP",
+        "NTP",
+        "LDAP"
+      ],
+      "correcta": 3,
+      "explicacion": "Usa el puerto UDP 123. Kerberos falla si los relojes difieren demasiado.",
+      "fuente": "RFC 5905",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-037",
+      "pregunta": "¿Qué orden comprueba qué servidor de correo tiene un dominio?",
+      "respuestas": [
+        "`dig MX ejemplo.es`",
+        "`route MX ejemplo.es`",
+        "`ping -mx ejemplo.es`",
+        "`arp -a ejemplo.es`"
+      ],
+      "correcta": 1,
+      "explicacion": "En Windows se puede usar nslookup -type=mx.",
+      "fuente": "Página de manual dig(1)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre Active Directory:",
+      "respuestas": [
+        "Las unidades organizativas agrupan objetos",
+        "Un dominio solo puede tener un controlador",
+        "Un bosque puede tener varios dominios",
+        "Usa DNS para localizar servicios"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo recomendable es tener al menos dos controladores, que replican los datos entre sí.",
+      "fuente": "Documentación de Microsoft, AD DS",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-039",
+      "pregunta": "En syslog, un mensaje tiene recurso 4 y gravedad 2. ¿Qué valor de prioridad (PRI) lleva?",
+      "respuestas": [
+        "6",
+        "34",
+        "42",
+        "24"
+      ],
+      "correcta": 2,
+      "explicacion": "PRI = recurso · 8 + gravedad = 4 · 8 + 2.",
+      "fuente": "RFC 5424, sección 6.2.1",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t04-040",
+      "pregunta": "¿Qué orden de PowerShell da de alta un usuario en Active Directory?",
+      "respuestas": [
+        "New-ADUser",
+        "Create-User",
+        "Set-ADUser",
+        "Add-ADAccount"
+      ],
+      "correcta": 1,
+      "explicacion": "Set-ADUser modifica uno que ya existe.",
+      "fuente": "Documentación de Microsoft, New-ADUser",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
