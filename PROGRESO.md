@@ -57,5 +57,5 @@ Rama: `bloque-4`
 - [x] Tema 6. Comunicaciones y redes móviles
 - [x] Tema 7. TCP/IP y OSI
 - [x] Tema 8. Internet, HTTP y TLS
-- [ ] Tema 9. Seguridad perimetral y VPN
+- [x] Tema 9. Seguridad perimetral y VPN
 - [ ] Tema 10. Redes locales

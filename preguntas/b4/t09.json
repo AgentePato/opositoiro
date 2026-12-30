@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 9,
   "titulo": "Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t09-001",
@@ -435,6 +435,214 @@
       "dificultad": "fácil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t09-028",
+      "pregunta": "¿Qué hace un cortafuegos?",
+      "respuestas": [
+        "Filtra el tráfico según unas reglas",
+        "Reparte direcciones IP",
+        "Acelera la conexión a Internet",
+        "Guarda copias de los ficheros"
+      ],
+      "correcta": 1,
+      "explicacion": "Puede ser de red, de equipo o de aplicación web.",
+      "fuente": "Seguridad perimetral",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-029",
+      "pregunta": "¿Qué orden de iptables permite conexiones SSH entrantes?",
+      "respuestas": [
+        "`iptables -A FORWARD -p icmp -j ACCEPT`",
+        "`iptables -A OUTPUT -p tcp --dport 22 -j DROP`",
+        "`iptables -A INPUT -p tcp --dport 22 -j ACCEPT`",
+        "`iptables -A INPUT -p udp --sport 22 -j ACCEPT`"
+      ],
+      "correcta": 3,
+      "explicacion": "INPUT es el tráfico dirigido al propio equipo y SSH usa el puerto TCP 22.",
+      "fuente": "Página de manual iptables(8)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-030",
+      "pregunta": "¿Qué diferencia hay entre las acciones DROP y REJECT?",
+      "respuestas": [
+        "REJECT descarta sin avisar",
+        "DROP descarta sin avisar",
+        "DROP permite el paso y lo registra",
+        "No hay ninguna diferencia"
+      ],
+      "correcta": 2,
+      "explicacion": "REJECT devuelve un mensaje de error al origen.",
+      "fuente": "Página de manual iptables-extensions(8)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-031",
+      "pregunta": "Hay estas reglas en orden: 1) denegar 10.0.0.0/8, 2) permitir 10.1.1.5, 3) denegar todo. ¿Qué pasa con 10.1.1.5?",
+      "respuestas": [
+        "Se deniega por la regla 3",
+        "Se deniega por la regla 1",
+        "Se permite por la regla 2",
+        "Se permite por ser más específica"
+      ],
+      "correcta": 2,
+      "explicacion": "Se aplica la primera que coincide. La excepción debería ir antes de la regla general.",
+      "fuente": "Ejecutado: simulación con el módulo ipaddress de Python",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-032",
+      "pregunta": "¿Qué fase de IKEv2 negocia el canal seguro inicial?",
+      "respuestas": [
+        "QUICK_MODE",
+        "CREATE_CHILD_SA",
+        "IKE_SA_INIT",
+        "INFORMATIONAL"
+      ],
+      "correcta": 3,
+      "explicacion": "Después IKE_AUTH autentica a las partes. El modo rápido era de IKEv1.",
+      "fuente": "RFC 7296, sección 1.2",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-033",
+      "pregunta": "¿Por qué AH de IPsec no funciona bien a través de NAT?",
+      "respuestas": [
+        "Porque protege también las direcciones IP",
+        "Porque cifra el puerto de destino",
+        "Porque usa siempre TCP",
+        "Porque no admite IPv6"
+      ],
+      "correcta": 1,
+      "explicacion": "NAT cambia la dirección y la comprobación de integridad falla. ESP se puede encapsular en UDP 4500.",
+      "fuente": "RFC 4302 y RFC 3948",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-034",
+      "pregunta": "¿Qué puerto usa por defecto OpenVPN?",
+      "respuestas": [
+        "UDP 500",
+        "UDP 1194",
+        "TCP 22",
+        "TCP 3389"
+      ],
+      "correcta": 2,
+      "explicacion": "500 es de IKE, 22 de SSH y 3389 de RDP.",
+      "fuente": "Manual de OpenVPN 2.6",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-035",
+      "pregunta": "Una VPN que une dos sedes de forma permanente es:",
+      "respuestas": [
+        "De navegador",
+        "De acceso remoto",
+        "De usuario final",
+        "De sitio a sitio"
+      ],
+      "correcta": 4,
+      "explicacion": "La de acceso remoto conecta a una persona con la red de la organización.",
+      "fuente": "Redes privadas virtuales",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-036",
+      "pregunta": "¿Qué detecta un IDS basado en firmas?",
+      "respuestas": [
+        "Solo los ataques cifrados",
+        "Solo los errores de hardware",
+        "Cualquier ataque nuevo",
+        "Ataques conocidos con patrones definidos"
+      ],
+      "correcta": 4,
+      "explicacion": "Frente a ataques nuevos ayuda más la detección de anomalías, a cambio de más falsos positivos.",
+      "fuente": "Sistemas de detección de intrusos",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-037",
+      "pregunta": "¿Qué debe hacerse con la contraseña de administración de un router nuevo?",
+      "respuestas": [
+        "Publicarla en la intranet",
+        "Escribirla en la carcasa",
+        "Dejarla, porque es única en el mundo",
+        "Cambiarla antes de ponerlo en servicio"
+      ],
+      "correcta": 4,
+      "explicacion": "Las claves de fábrica son públicas y es lo primero que prueba un atacante.",
+      "fuente": "Buenas prácticas de seguridad",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-038",
+      "pregunta": "Señale la afirmación INCORRECTA sobre un proxy directo:",
+      "respuestas": [
+        "Protege a los servidores web publicados",
+        "Puede filtrar las páginas que se visitan",
+        "Hace las peticiones en nombre del cliente",
+        "Puede guardar contenido en caché"
+      ],
+      "correcta": 1,
+      "explicacion": "Eso lo hace un proxy inverso, que se coloca delante de los servidores.",
+      "fuente": "Seguridad perimetral",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-039",
+      "pregunta": "En una wifi de empresa con WPA2-Enterprise, ¿quién comprueba las credenciales?",
+      "respuestas": [
+        "Un servidor RADIUS",
+        "El servidor DHCP",
+        "El navegador del usuario",
+        "El propio punto de acceso"
+      ],
+      "correcta": 1,
+      "explicacion": "El punto de acceso solo reenvía la autenticación con 802.1X. Así cada persona usa su propia cuenta.",
+      "fuente": "RFC 2865",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t09-040",
+      "pregunta": "Un atacante se coloca entre el usuario y el servidor y lee el tráfico. ¿Qué lo evita mejor?",
+      "respuestas": [
+        "Cambiar el puerto del servicio",
+        "Usar una IP privada",
+        "TLS con validación del certificado",
+        "Ocultar el SSID de la wifi"
+      ],
+      "correcta": 3,
+      "explicacion": "Sin validar el certificado, el atacante podría presentar el suyo.",
+      "fuente": "RFC 8446, apéndice E",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }
