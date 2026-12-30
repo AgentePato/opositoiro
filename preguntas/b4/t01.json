@@ -2,7 +2,7 @@
   "bloque": 4,
   "tema": 1,
   "titulo": "Administración del sistema operativo y software de base. Actualización, mantenimiento y reparación del sistema operativo",
-  "terminado": false,
+  "terminado": true,
   "preguntas": [
     {
       "id": "b4-t01-001",
@@ -451,6 +451,214 @@
       "dificultad": "difícil",
       "verificada": true,
       "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t01-029",
+      "pregunta": "¿Qué orden de Linux muestra el espacio libre de los sistemas de ficheros montados?",
+      "respuestas": [
+        "du -sh",
+        "ls -lh",
+        "free -h",
+        "df -h"
+      ],
+      "correcta": 4,
+      "explicacion": "du mide lo que ocupa un directorio y free muestra la memoria.",
+      "fuente": "Página de manual df(1)",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-030",
+      "pregunta": "El disco está lleno y quiere saber qué directorio de /var ocupa más. ¿Qué orden usa?",
+      "respuestas": [
+        "`du -sh /var/* | sort -h`",
+        "`free -m /var`",
+        "`ls -l /var | wc -l`",
+        "`df -h /var | sort -h`"
+      ],
+      "correcta": 1,
+      "explicacion": "du -s suma cada directorio y sort -h ordena tamaños como 20K, 3M o 1G.",
+      "fuente": "Ejecutado en Bash",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-031",
+      "pregunta": "En cron, ¿cuándo se ejecuta `*/15 9-17 * * 1-5`?",
+      "respuestas": [
+        "A las 9:15 y a las 17:15, de lunes a viernes",
+        "Cada 15 minutos, todos los días del 9 al 17",
+        "Cada 15 horas, los días del 1 al 5",
+        "Cada 15 minutos de 9:00 a 17:45, de lunes a viernes"
+      ],
+      "correcta": 4,
+      "explicacion": "Los campos son minuto, hora, día del mes, mes y día de la semana. La hora 17 está incluida entera.",
+      "fuente": "Página de manual crontab(5)",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-032",
+      "pregunta": "¿Qué orden de PowerShell lista los servicios del equipo?",
+      "respuestas": [
+        "Get-Service",
+        "List-Service",
+        "Show-Service",
+        "Get-Daemon"
+      ],
+      "correcta": 1,
+      "explicacion": "Con Start-Service y Stop-Service se arrancan y se detienen.",
+      "fuente": "Documentación de Microsoft, Get-Service",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-033",
+      "pregunta": "¿Qué hace esta orden de PowerShell?\n\n`Get-Service | Where-Object Status -eq 'Stopped'`",
+      "respuestas": [
+        "Detiene todos los servicios",
+        "Muestra los servicios detenidos",
+        "Cuenta los servicios activos",
+        "Reinicia los servicios detenidos"
+      ],
+      "correcta": 2,
+      "explicacion": "Where-Object filtra los objetos que llegan por la tubería.",
+      "fuente": "Documentación de Microsoft, Get-Service y Where-Object",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-034",
+      "pregunta": "¿Cuál es la orden para añadir a la usuaria ana al grupo sudo sin quitarla de otros grupos?",
+      "respuestas": [
+        "usermod -aG sudo ana",
+        "useradd -g sudo ana",
+        "groupadd sudo ana",
+        "usermod -G sudo ana"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin -a, la opción -G sustituye la lista de grupos secundarios.",
+      "fuente": "Página de manual usermod(8)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-035",
+      "pregunta": "¿Qué orden muestra los puertos TCP en escucha y el proceso de cada uno en un Linux actual?",
+      "respuestas": [
+        "ss -tlnp",
+        "ping -p",
+        "traceroute -t",
+        "ip route"
+      ],
+      "correcta": 1,
+      "explicacion": "t es TCP, l es en escucha, n evita resolver nombres y p muestra el proceso.",
+      "fuente": "Página de manual ss(8)",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-036",
+      "pregunta": "¿Qué imprime este script?\n\n`for f in a.txt b.log c.txt; do`\n`  case $f in`\n`    *.txt) echo -n \"${f%.txt} \";;`\n`  esac`\n`done`",
+      "respuestas": [
+        "a.txt c.txt",
+        "txt txt",
+        "a c",
+        "a b c"
+      ],
+      "correcta": 3,
+      "explicacion": "${f%.txt} quita ese final del nombre. b.log no coincide con el patrón.",
+      "fuente": "Ejecutado en Bash",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-037",
+      "pregunta": "¿Qué hace `find /tmp -name \"*.tmp\" -mtime +7 -delete`?",
+      "respuestas": [
+        "Borra todo /tmp cada 7 días",
+        "Borra los .tmp modificados en los últimos 7 días",
+        "Lista los .tmp de más de 7 megas",
+        "Borra los .tmp modificados hace más de 7 días"
+      ],
+      "correcta": 4,
+      "explicacion": "Conviene ejecutarlo antes sin -delete para ver qué borraría.",
+      "fuente": "Página de manual find(1)",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-038",
+      "pregunta": "¿Qué hace `orden > salida.txt 2>&1`?",
+      "respuestas": [
+        "Guarda solo los errores en el fichero",
+        "Guarda en el fichero la salida normal y los errores",
+        "Muestra los errores y descarta la salida",
+        "Ejecuta la orden dos veces"
+      ],
+      "correcta": 2,
+      "explicacion": "2>&1 envía los errores al mismo sitio que la salida estándar.",
+      "fuente": "Ejecutado en Bash",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-039",
+      "pregunta": "¿Qué orden de systemd muestra si un servicio está activo y sus últimos mensajes?",
+      "respuestas": [
+        "systemctl mask",
+        "systemctl list",
+        "systemctl status",
+        "systemctl enable"
+      ],
+      "correcta": 3,
+      "explicacion": "enable lo activa en el arranque y mask impide que se inicie.",
+      "fuente": "Página de manual systemctl(1)",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-040",
+      "pregunta": "Señale la afirmación INCORRECTA sobre el particionado:",
+      "respuestas": [
+        "GPT guarda una copia de su tabla al final",
+        "MBR admite más particiones primarias que GPT",
+        "GPT se usa con el arranque UEFI",
+        "MBR admite cuatro particiones primarias"
+      ],
+      "correcta": 2,
+      "explicacion": "MBR se queda en cuatro primarias, mientras que GPT reserva normalmente 128 entradas.",
+      "fuente": "Documentación de Microsoft, discos básicos y dinámicos",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
+    },
+    {
+      "id": "b4-t01-041",
+      "pregunta": "¿Qué orden de Windows muestra la configuración IP completa, con los servidores DNS?",
+      "respuestas": [
+        "ipconfig /release",
+        "nslookup /all",
+        "ipconfig /all",
+        "netstat -a"
+      ],
+      "correcta": 3,
+      "explicacion": "/release libera la dirección obtenida por DHCP y /flushdns vacía la caché de nombres.",
+      "fuente": "Documentación de Microsoft, ipconfig",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "nueva"
     }
   ]
 }

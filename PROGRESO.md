@@ -49,7 +49,7 @@ Rama: `bloque-3`
 
 Rama: `bloque-4`
 
-- [ ] Tema 1. Administración del sistema operativo
+- [x] Tema 1. Administración del sistema operativo
 - [ ] Tema 2. Administración de BD, almacenamiento y backup
 - [ ] Tema 3. Correo, contenedores y nube
 - [ ] Tema 4. Administración de redes locales
