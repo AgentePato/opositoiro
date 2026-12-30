@@ -43,7 +43,7 @@ Rama: `bloque-3`
 - [x] Tema 6. Cliente/servidor y servicios web
 - [x] Tema 7. Desarrollo web
 - [x] Tema 8. Accesibilidad y seguridad en el desarrollo
-- [ ] Tema 9. Metodologías, CI y control de versiones
+- [x] Tema 9. Metodologías, CI y control de versiones
 
 ## Bloque 4. Sistemas y comunicaciones
 
