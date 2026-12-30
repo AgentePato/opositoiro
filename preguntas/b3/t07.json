@@ -1,0 +1,440 @@
+{
+  "bloque": 3,
+  "tema": 7,
+  "titulo": "Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b3-t07-001",
+      "pregunta": "¿Qué atributo impide que JavaScript lea una cookie?",
+      "respuestas": [
+        "Secure",
+        "Path",
+        "HttpOnly",
+        "SameSite"
+      ],
+      "correcta": 3,
+      "explicacion": "Secure obliga a usar HTTPS.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-002",
+      "pregunta": "¿Qué selector tiene mayor especificidad?",
+      "respuestas": [
+        "#menu",
+        "ul li a",
+        ".menu .activo a",
+        "a:hover"
+      ],
+      "correcta": 1,
+      "explicacion": "(1,0,0) vence a cualquier combinación de clases y etiquetas.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-003",
+      "pregunta": "Un documento XML que cumple su esquema XSD es:",
+      "respuestas": [
+        "Anidado",
+        "Transformado",
+        "Bien formado",
+        "Válido"
+      ],
+      "correcta": 4,
+      "explicacion": "Bien formado es solo que cumple la sintaxis.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-004",
+      "pregunta": "¿Qué organismo publica ECMAScript?",
+      "respuestas": [
+        "WHATWG",
+        "ECMA International",
+        "ISO en exclusiva",
+        "W3C"
+      ],
+      "correcta": 2,
+      "explicacion": "Es la norma ECMA-262.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-005",
+      "pregunta": "¿Qué devuelve 0 === \"0\" en JavaScript?",
+      "respuestas": [
+        "false",
+        "Un error",
+        "true",
+        "undefined"
+      ],
+      "correcta": 1,
+      "explicacion": "Los tipos son distintos. Con == sería verdadero.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-006",
+      "pregunta": "¿Qué atributo ejecuta los scripts en orden al terminar de analizar el HTML?",
+      "respuestas": [
+        "lazy",
+        "async",
+        "defer",
+        "src"
+      ],
+      "correcta": 3,
+      "explicacion": "async no garantiza el orden.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 6",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-007",
+      "pregunta": "¿Qué tecnología transforma un documento XML en HTML?",
+      "respuestas": [
+        "XSD",
+        "XSLT",
+        "DTD",
+        "XPath"
+      ],
+      "correcta": 2,
+      "explicacion": "XPath solo selecciona nodos.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 7",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-008",
+      "pregunta": "¿Qué motor de presentación utiliza Firefox?",
+      "respuestas": [
+        "V8",
+        "WebKit",
+        "Gecko",
+        "Blink"
+      ],
+      "correcta": 3,
+      "explicacion": "Blink es de Chrome y WebKit, de Safari.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 8",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-009",
+      "pregunta": "¿Qué sistema de disposición CSS trabaja en dos dimensiones?",
+      "respuestas": [
+        "Inline",
+        "Flexbox",
+        "Grid",
+        "Float"
+      ],
+      "correcta": 3,
+      "explicacion": "Flexbox trabaja en una dimensión.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-010",
+      "pregunta": "¿Qué almacenamiento desaparece al cerrar la pestaña?",
+      "respuestas": [
+        "Cookie persistente",
+        "sessionStorage",
+        "IndexedDB",
+        "localStorage"
+      ],
+      "correcta": 2,
+      "explicacion": "localStorage permanece.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 10",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-011",
+      "pregunta": "¿Qué método de análisis de XML carga todo el documento en memoria?",
+      "respuestas": [
+        "StAX",
+        "CSV",
+        "SAX",
+        "DOM"
+      ],
+      "correcta": 4,
+      "explicacion": "SAX y StAX lo recorren sin cargarlo entero.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-012",
+      "pregunta": "¿Qué componente permite a una PWA funcionar sin conexión?",
+      "respuestas": [
+        "Service Worker",
+        "WebSocket",
+        "Web Font",
+        "iframe"
+      ],
+      "correcta": 1,
+      "explicacion": "Intercepta las peticiones y responde desde la caché.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-013",
+      "pregunta": "Para subir un fichero, el formulario necesita enctype:",
+      "respuestas": [
+        "application/json",
+        "multipart/form-data",
+        "text/plain",
+        "application/x-www-form-urlencoded"
+      ],
+      "correcta": 2,
+      "explicacion": "El valor por defecto no transmite el contenido del fichero.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 13",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-014",
+      "pregunta": "¿Qué código está bien escrito como JSON?",
+      "respuestas": [
+        "`{'nombre': 'Ana'}`",
+        "`{\"nombre\": \"Ana\"}`",
+        "`{nombre: \"Ana\"}`",
+        "`{\"nombre\": \"Ana\",}`"
+      ],
+      "correcta": 2,
+      "explicacion": "Comillas dobles y sin coma final.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 14",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-015",
+      "pregunta": "¿Qué propiedad es más segura para mostrar texto del usuario?",
+      "respuestas": [
+        "document.write",
+        "outerHTML",
+        "innerHTML",
+        "textContent"
+      ],
+      "correcta": 4,
+      "explicacion": "No interpreta HTML.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-016",
+      "pregunta": "Una caja con box-sizing: border-box, width: 300px, relleno de 20 px y borde de 5 px ocupa de ancho:",
+      "respuestas": [
+        "300 px",
+        "325 px",
+        "350 px",
+        "340 px"
+      ],
+      "correcta": 1,
+      "explicacion": "El ancho ya incluye relleno y borde.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 16",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-017",
+      "pregunta": "¿Qué etiqueta es la adecuada para una noticia con sentido propio?",
+      "respuestas": [
+        "aside",
+        "span",
+        "article",
+        "div"
+      ],
+      "correcta": 3,
+      "explicacion": "aside es contenido complementario.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 17",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-018",
+      "pregunta": "¿Qué indica 1rem en CSS?",
+      "respuestas": [
+        "El tamaño de letra del padre",
+        "Un 1 % del ancho",
+        "El tamaño de letra de la raíz",
+        "Un píxel"
+      ],
+      "correcta": 3,
+      "explicacion": "em se refiere al elemento o a su padre.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-019",
+      "pregunta": "¿Qué valor de JavaScript es falso al evaluarse como booleano?",
+      "respuestas": [
+        "`[]`",
+        "`{}`",
+        "`\"0\"`",
+        "`\"\"` (cadena vacía)"
+      ],
+      "correcta": 4,
+      "explicacion": "Las listas y objetos vacíos y la cadena \"0\" son verdaderos.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 19",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-020",
+      "pregunta": "Una SPA se caracteriza por:",
+      "respuestas": [
+        "Funcionar solo en móviles",
+        "Pedir una página nueva en cada enlace",
+        "No usar JavaScript",
+        "Actualizar la página sin recargarla entera"
+      ],
+      "correcta": 4,
+      "explicacion": "Pedir una página nueva en cada enlace describe una MPA.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-021",
+      "pregunta": "¿Qué norma se usa para la factura electrónica española en XML?",
+      "respuestas": [
+        "Facturae",
+        "MathML",
+        "GML",
+        "XBRL"
+      ],
+      "correcta": 1,
+      "explicacion": "XBRL es información financiera.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-022",
+      "pregunta": "¿Qué expresión XPath obtiene todos los elementos b en cualquier nivel?",
+      "respuestas": [
+        "b[1]",
+        "//b",
+        "/b",
+        "@b"
+      ],
+      "correcta": 2,
+      "explicacion": "La doble barra busca en cualquier nivel.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-023",
+      "pregunta": "Node.js se basa en el motor:",
+      "respuestas": [
+        "Gecko",
+        "SpiderMonkey",
+        "V8",
+        "Zend"
+      ],
+      "correcta": 3,
+      "explicacion": "El mismo motor que Chrome.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 23",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-024",
+      "pregunta": "¿Qué cabecera meta es imprescindible para el diseño adaptable en móviles?",
+      "respuestas": [
+        "viewport",
+        "author",
+        "keywords",
+        "refresh"
+      ],
+      "correcta": 1,
+      "explicacion": "Ajusta el ancho lógico al del dispositivo.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-025",
+      "pregunta": "¿Qué indicador mide la estabilidad visual de la página?",
+      "respuestas": [
+        "LCP",
+        "INP",
+        "TTFB",
+        "CLS"
+      ],
+      "correcta": 4,
+      "explicacion": "LCP mide la carga e INP, la respuesta.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 7, test, pregunta 25",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t07-026",
+      "pregunta": "Según el HTML Living Standard de WHATWG, ¿en qué posición debe aparecer la declaración DOCTYPE dentro de la estructura de un documento HTML?",
+      "respuestas": [
+        "Al inicio del elemento <body>, antes de cualquier contenido visible.",
+        "En la primera línea, antes del elemento raíz <html>.",
+        "Dentro del elemento raíz <html>, como primera instrucción.",
+        "Dentro del elemento <head>, como primera instrucción antes de cualquier metadato."
+      ],
+      "correcta": 2,
+      "explicacion": "El DOCTYPE va al principio, antes de <html>, y activa el modo estándar del navegador.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 52. HTML Living Standard",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t07-027",
+      "pregunta": "Según la especificación XML del W3C, ¿cuántos elementos raíz puede contener un documento XML bien formado?",
+      "respuestas": [
+        "Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento.",
+        "Varios, siempre que estén separados por instrucciones de procesamiento.",
+        "Solo dos: uno para el prólogo y otro para el contenido del documento.",
+        "Ninguno, si el documento declara un DTD externo que lo define."
+      ],
+      "correcta": 1,
+      "explicacion": "Un documento XML bien formado tiene exactamente un elemento raíz.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 53. W3C, XML 1.0",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

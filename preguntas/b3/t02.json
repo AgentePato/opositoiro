@@ -1,0 +1,424 @@
+{
+  "bloque": 3,
+  "tema": 2,
+  "titulo": "Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b3-t02-001",
+      "pregunta": "¿Qué fase del compilador agrupa los caracteres en tokens?",
+      "respuestas": [
+        "Análisis léxico",
+        "Optimización",
+        "Análisis sintáctico",
+        "Análisis semántico"
+      ],
+      "correcta": 1,
+      "explicacion": "El sintáctico organiza los tokens según la gramática.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-002",
+      "pregunta": "¿Qué bucle garantiza al menos una ejecución?",
+      "respuestas": [
+        "do-while",
+        "for",
+        "for-each",
+        "while"
+      ],
+      "correcta": 1,
+      "explicacion": "Comprueba la condición al final.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-003",
+      "pregunta": "En Java, tras int x = 7 / 2;, x vale:",
+      "respuestas": [
+        "Error de compilación",
+        "4",
+        "3",
+        "3.5"
+      ],
+      "correcta": 3,
+      "explicacion": "Los dos operandos son enteros: la división trunca.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-004",
+      "pregunta": "Python es un lenguaje de tipado:",
+      "respuestas": [
+        "Estático y fuerte",
+        "Estático y débil",
+        "Dinámico y débil",
+        "Dinámico y fuerte"
+      ],
+      "correcta": 4,
+      "explicacion": "Comprueba al ejecutar y no mezcla tipos: \"3\" + 4 falla.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-005",
+      "pregunta": "¿Cuántos bits ocupa un long en Java?",
+      "respuestas": [
+        "64",
+        "Depende de la plataforma",
+        "128",
+        "32"
+      ],
+      "correcta": 1,
+      "explicacion": "En Java el tamaño es fijo en todas las plataformas.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-006",
+      "pregunta": "El teorema de Böhm y Jacopini establece que bastan:",
+      "respuestas": [
+        "Funciones y procedimientos",
+        "Secuencia, selección e iteración",
+        "Clases, objetos y mensajes",
+        "Secuencia y recursividad"
+      ],
+      "correcta": 2,
+      "explicacion": "Es la base de la programación estructurada.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 6",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-007",
+      "pregunta": "¿Qué hace el paso de parámetros por referencia?",
+      "respuestas": [
+        "Copia el resultado al terminar",
+        "Permite que la función modifique la variable original",
+        "Copia el valor del argumento",
+        "Evalúa la expresión en cada uso"
+      ],
+      "correcta": 2,
+      "explicacion": "Recibe un alias. Copiar el valor es el paso por valor; evaluar en cada uso, por nombre; y copiar al terminar, por resultado.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 7",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-008",
+      "pregunta": "¿Cuántos movimientos exige la torre de Hanói con 5 discos?",
+      "respuestas": [
+        "31",
+        "25",
+        "120",
+        "32"
+      ],
+      "correcta": 1,
+      "explicacion": "2^5 − 1 = 31.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 8",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-009",
+      "pregunta": "¿Dónde se almacenan los objetos creados con new en Java?",
+      "respuestas": [
+        "En la pila",
+        "En los registros",
+        "En la zona de código",
+        "En el montículo"
+      ],
+      "correcta": 4,
+      "explicacion": "En la pila queda la referencia, si es una variable local.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-010",
+      "pregunta": "Lo deseable en un diseño modular es:",
+      "respuestas": [
+        "Baja cohesión y bajo acoplamiento",
+        "Alta cohesión y bajo acoplamiento",
+        "Alta cohesión y alto acoplamiento",
+        "Baja cohesión y alto acoplamiento"
+      ],
+      "correcta": 2,
+      "explicacion": "Módulos centrados en una tarea y poco dependientes.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 10",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-011",
+      "pregunta": "Con i = 3, tras x = i++ * 2; los valores son:",
+      "respuestas": [
+        "x = 6, i = 4",
+        "x = 6, i = 3",
+        "x = 8, i = 4",
+        "x = 8, i = 3"
+      ],
+      "correcta": 1,
+      "explicacion": "Usa el 3 y después incrementa.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 11",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-012",
+      "pregunta": "¿Qué ocurre en Java si falta break en un case clásico?",
+      "respuestas": [
+        "Se sigue ejecutando el caso siguiente",
+        "Se ejecuta solo default",
+        "Se repite el switch",
+        "Error de compilación"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la caída o fall-through.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-013",
+      "pregunta": "¿Qué programa une ficheros objeto y bibliotecas en un ejecutable?",
+      "respuestas": [
+        "Ensamblador",
+        "Preprocesador",
+        "Enlazador",
+        "Cargador"
+      ],
+      "correcta": 3,
+      "explicacion": "El cargador lleva el ejecutable a memoria.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-014",
+      "pregunta": "Una función que solo depende de sus argumentos y no altera nada externo es:",
+      "respuestas": [
+        "Sobrecargada",
+        "Recursiva",
+        "Pura",
+        "Virtual"
+      ],
+      "correcta": 3,
+      "explicacion": "Con los mismos argumentos da siempre el mismo resultado.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-015",
+      "pregunta": "¿Cuál es una excepción comprobada en Java?",
+      "respuestas": [
+        "ArithmeticException",
+        "NullPointerException",
+        "OutOfMemoryError",
+        "IOException"
+      ],
+      "correcta": 4,
+      "explicacion": "NullPointerException y ArithmeticException heredan de RuntimeException; OutOfMemoryError es un Error.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 15",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-016",
+      "pregunta": "En C, si int v[3] = {5, 6, 7}, ¿cuánto vale * (v + 1)?",
+      "respuestas": [
+        "Una dirección",
+        "6",
+        "5",
+        "7"
+      ],
+      "correcta": 2,
+      "explicacion": "Equivale a v[1].",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 16",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-017",
+      "pregunta": "¿Qué operación combina todos los elementos de una lista en un solo valor?",
+      "respuestas": [
+        "zip",
+        "filter",
+        "map",
+        "reduce"
+      ],
+      "correcta": 4,
+      "explicacion": "map transforma y filter selecciona.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 17",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-018",
+      "pregunta": "La complejidad ciclomática de una función con cuatro if seguidos es:",
+      "respuestas": [
+        "16",
+        "8",
+        "4",
+        "5"
+      ],
+      "correcta": 4,
+      "explicacion": "Número de decisiones más uno.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 18",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-019",
+      "pregunta": "¿Qué expresión regular reconoce exactamente cinco dígitos?",
+      "respuestas": [
+        "`\\d*5`",
+        "`\\w{5}`",
+        "`[0-9]+`",
+        "`^\\d{5}$`"
+      ],
+      "correcta": 4,
+      "explicacion": "Las anclas evitan que haya texto delante o detrás.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 19",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-020",
+      "pregunta": "¿Qué modo de apertura borra el contenido previo del fichero?",
+      "respuestas": [
+        "rb",
+        "r",
+        "w",
+        "a"
+      ],
+      "correcta": 3,
+      "explicacion": "a añade al final.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 20",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-021",
+      "pregunta": "¿Qué garantiza volatile en Java?",
+      "respuestas": [
+        "La atomicidad de los incrementos",
+        "La exclusión mutua",
+        "Que los hilos ven el último valor escrito",
+        "La inmutabilidad"
+      ],
+      "correcta": 3,
+      "explicacion": "Para incrementos hace falta sincronización o tipos atómicos.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-022",
+      "pregunta": "¿Qué estructura de Java mantiene las claves ordenadas?",
+      "respuestas": [
+        "TreeMap",
+        "ArrayList",
+        "HashSet",
+        "HashMap"
+      ],
+      "correcta": 1,
+      "explicacion": "Se basa en un árbol rojo-negro.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 22",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-023",
+      "pregunta": "Mejorar la estructura interna del código sin cambiar su comportamiento es:",
+      "respuestas": [
+        "Compilar",
+        "Refactorizar",
+        "Ofuscar",
+        "Depurar"
+      ],
+      "correcta": 2,
+      "explicacion": "Se apoya en pruebas que confirman que nada cambia.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-024",
+      "pregunta": "En el depurador, «step over»:",
+      "respuestas": [
+        "Entra en la función",
+        "Ejecuta la llamada completa y para en la línea siguiente",
+        "Termina el programa",
+        "Sale de la función actual"
+      ],
+      "correcta": 2,
+      "explicacion": "Step into entra y step out sale.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-025",
+      "pregunta": "Al comprobar si n es primo por tanteo, basta probar divisores hasta:",
+      "respuestas": [
+        "n",
+        "log n",
+        "√n",
+        "n/2 obligatoriamente"
+      ],
+      "correcta": 3,
+      "explicacion": "Todo número compuesto tiene un divisor no mayor que su raíz.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 2, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t02-026",
+      "pregunta": "En JavaScript, siendo a = 10, b = 4 y c = 4, la expresión condicional (a + b) % 2 == 0 ? c + 4 : c - 2 da como resultado:",
+      "respuestas": [
+        "7",
+        "8",
+        "9",
+        "4"
+      ],
+      "correcta": 2,
+      "explicacion": "(10 + 4) % 2 es 0, así que la condición es verdadera y se devuelve c + 4 = 8.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 40. Cálculo comprobado en JavaScript",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

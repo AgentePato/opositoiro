@@ -1,0 +1,424 @@
+{
+  "bloque": 2,
+  "tema": 6,
+  "titulo": "Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b2-t06-001",
+      "pregunta": "¿Qué técnica es de aprendizaje no supervisado?",
+      "respuestas": [
+        "k-NN",
+        "Regresión logística",
+        "k-medias",
+        "Árbol de decisión"
+      ],
+      "correcta": 3,
+      "explicacion": "Las otras tres necesitan datos etiquetados.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-002",
+      "pregunta": "Un modelo acierta mucho en entrenamiento y poco con datos nuevos. ¿Qué ocurre?",
+      "respuestas": [
+        "Subajuste",
+        "Sobreajuste",
+        "Alucinación",
+        "Convergencia"
+      ],
+      "correcta": 2,
+      "explicacion": "Ha memorizado los datos de entrenamiento y no generaliza.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 2",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-003",
+      "pregunta": "¿Qué métrica es VP/(VP+FN)?",
+      "respuestas": [
+        "Exactitud",
+        "Precisión",
+        "Exhaustividad",
+        "Especificidad"
+      ],
+      "correcta": 3,
+      "explicacion": "De los positivos reales, cuántos detecta. La precisión divide entre VP+FP.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 3",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-004",
+      "pregunta": "¿Qué arquitectura se basa en el mecanismo de atención?",
+      "respuestas": [
+        "Perceptrón",
+        "CNN",
+        "Transformer",
+        "GAN"
+      ],
+      "correcta": 3,
+      "explicacion": "Presentada en 2017 en Attention Is All You Need.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-005",
+      "pregunta": "¿Qué operación OLAP pasa de datos mensuales a anuales?",
+      "respuestas": [
+        "Slice",
+        "Roll-up",
+        "Pivot",
+        "Drill-down"
+      ],
+      "correcta": 2,
+      "explicacion": "Sube en la jerarquía temporal y agrega.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-006",
+      "pregunta": "¿Cuál NO es una característica del almacén de datos según Inmon?",
+      "respuestas": [
+        "Volátil",
+        "Orientado a temas",
+        "Variable en el tiempo",
+        "Integrado"
+      ],
+      "correcta": 1,
+      "explicacion": "Es no volátil: los datos cargados no se modifican.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 6",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-007",
+      "pregunta": "En un esquema en copo de nieve, las dimensiones están:",
+      "respuestas": [
+        "Normalizadas",
+        "Eliminadas",
+        "En la tabla de hechos",
+        "Desnormalizadas en una sola tabla"
+      ],
+      "correcta": 1,
+      "explicacion": "En la estrella están desnormalizadas.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 7",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-008",
+      "pregunta": "¿Cuál NO es una perspectiva del cuadro de mando integral?",
+      "respuestas": [
+        "Competencia",
+        "Financiera",
+        "Procesos internos",
+        "Clientes"
+      ],
+      "correcta": 1,
+      "explicacion": "La cuarta es aprendizaje y crecimiento.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 8",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-009",
+      "pregunta": "Según el Reglamento (UE) 2024/1689, la puntuación social es una práctica:",
+      "respuestas": [
+        "De riesgo limitado",
+        "De riesgo mínimo",
+        "De alto riesgo",
+        "Prohibida"
+      ],
+      "correcta": 4,
+      "explicacion": "Figura entre las prácticas prohibidas del artículo 5.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-010",
+      "pregunta": "Tras el Reglamento (UE) 2026/1744, ¿desde cuándo se aplican las obligaciones de los sistemas de alto riesgo del anexo III?",
+      "respuestas": [
+        "2 de agosto de 2026",
+        "2 de agosto de 2028",
+        "2 de diciembre de 2027",
+        "2 de agosto de 2025"
+      ],
+      "correcta": 3,
+      "explicacion": "Se aplazó desde el 2-8-2026. El 2-8-2028 corresponde al anexo I.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 10",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-011",
+      "pregunta": "¿Dónde tiene su sede la AESIA?",
+      "respuestas": [
+        "Madrid",
+        "León",
+        "A Coruña",
+        "Granada"
+      ],
+      "correcta": 3,
+      "explicacion": "Su estatuto está en el Real Decreto 729/2023.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 11",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-012",
+      "pregunta": "¿Qué técnica añade al prompt documentos recuperados para fundamentar la respuesta?",
+      "respuestas": [
+        "RAG",
+        "RNN",
+        "RPA",
+        "RLHF"
+      ],
+      "correcta": 1,
+      "explicacion": "Retrieval-Augmented Generation. RLHF ajusta el modelo con valoraciones humanas.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-013",
+      "pregunta": "¿Qué característica es propia de OLTP?",
+      "respuestas": [
+        "Transacciones cortas y frecuentes",
+        "Consultas complejas de solo lectura",
+        "Datos históricos agregados",
+        "Diseño en estrella"
+      ],
+      "correcta": 1,
+      "explicacion": "Las demás describen OLAP.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-014",
+      "pregunta": "¿Qué tipo de OLAP guarda los datos en una estructura multidimensional propia?",
+      "respuestas": [
+        "HOLAP",
+        "MOLAP",
+        "OLTP",
+        "ROLAP"
+      ],
+      "correcta": 2,
+      "explicacion": "ROLAP usa una base relacional y HOLAP combina ambos.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-015",
+      "pregunta": "¿Qué analítica responde a «qué conviene hacer»?",
+      "respuestas": [
+        "Prescriptiva",
+        "Descriptiva",
+        "Predictiva",
+        "Diagnóstica"
+      ],
+      "correcta": 1,
+      "explicacion": "La predictiva dice qué pasará; la prescriptiva recomienda una acción.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 15",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-016",
+      "pregunta": "La regresión logística se utiliza para:",
+      "respuestas": [
+        "Predecir una cantidad",
+        "Reducir dimensiones",
+        "Clasificar",
+        "Agrupar"
+      ],
+      "correcta": 3,
+      "explicacion": "Devuelve la probabilidad de pertenecer a una clase.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-017",
+      "pregunta": "En un fraude con un 1 % de casos, ¿qué métrica es engañosa?",
+      "respuestas": [
+        "Exactitud",
+        "Exhaustividad",
+        "Precisión",
+        "F1"
+      ],
+      "correcta": 1,
+      "explicacion": "Decir siempre «no» acertaría el 99 %.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 17",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-018",
+      "pregunta": "¿Qué efecto tiene una temperatura cercana a 0 en un modelo de lenguaje?",
+      "respuestas": [
+        "Más variedad",
+        "Más memoria",
+        "Más velocidad de red",
+        "Respuestas más previsibles"
+      ],
+      "correcta": 4,
+      "explicacion": "Elige casi siempre el token más probable.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-019",
+      "pregunta": "El grano de una tabla de hechos es:",
+      "respuestas": [
+        "Su tamaño en disco",
+        "El nivel de detalle de cada fila",
+        "Su número de columnas",
+        "La clave subrogada"
+      ],
+      "correcta": 2,
+      "explicacion": "Condiciona todo lo que se podrá consultar.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-020",
+      "pregunta": "¿Qué tipo de dimensión lentamente cambiante conserva toda la historia con filas nuevas?",
+      "respuestas": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "correcta": 4,
+      "explicacion": "El tipo 1 sobrescribe.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-021",
+      "pregunta": "El número de expedientes pendientes a fin de mes es una medida:",
+      "respuestas": [
+        "Factual",
+        "Semiaditiva",
+        "Derivada",
+        "Aditiva"
+      ],
+      "correcta": 2,
+      "explicacion": "No tiene sentido sumarla a lo largo del tiempo.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-022",
+      "pregunta": "¿Qué función de activación convierte las salidas en probabilidades que suman 1?",
+      "respuestas": [
+        "ReLU",
+        "Tanh",
+        "Lineal",
+        "Softmax"
+      ],
+      "correcta": 4,
+      "explicacion": "Se usa en la última capa de un clasificador.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-023",
+      "pregunta": "Un texto oculto en un documento que el modelo obedece como una orden es:",
+      "respuestas": [
+        "Alucinación",
+        "Inyección de instrucciones",
+        "RAG",
+        "Sobreajuste"
+      ],
+      "correcta": 2,
+      "explicacion": "Se limita con permisos mínimos y confirmación humana.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-024",
+      "pregunta": "¿Qué diferencia a ELT de ETL?",
+      "respuestas": [
+        "Solo usa CSV",
+        "No carga",
+        "No extrae",
+        "Transforma dentro del destino"
+      ],
+      "correcta": 4,
+      "explicacion": "Carga primero en bruto.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 24",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-025",
+      "pregunta": "¿Qué gráfico es adecuado para mostrar la evolución mensual de un indicador?",
+      "respuestas": [
+        "Sectores",
+        "Mapa",
+        "Dispersión",
+        "Líneas"
+      ],
+      "correcta": 4,
+      "explicacion": "Los sectores muestran partes de un todo.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 6, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t06-026",
+      "pregunta": "En el modelo de datos dimensional de Kimball, una dimensión outrigger es:",
+      "respuestas": [
+        "Una tabla de hechos enlazada en otra tabla de hechos.",
+        "Una tabla de dimensión enlazada en otra tabla de dimensión.",
+        "Una tabla de hechos enlazada en una tabla de dimensión.",
+        "Una tabla de dimensión enlazada en una tabla de hechos."
+      ],
+      "correcta": 2,
+      "explicacion": "Una dimensión outrigger es una dimensión referenciada desde otra dimensión.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 37. Kimball Group, técnicas de modelado dimensional",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

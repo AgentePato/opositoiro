@@ -1,0 +1,424 @@
+{
+  "bloque": 4,
+  "tema": 2,
+  "titulo": "Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b4-t02-001",
+      "pregunta": "¿Qué copia guarda los cambios desde la última copia completa?",
+      "respuestas": [
+        "Sintética",
+        "Espejo",
+        "Diferencial",
+        "Incremental"
+      ],
+      "correcta": 3,
+      "explicacion": "La incremental parte de la última copia de cualquier tipo.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-002",
+      "pregunta": "¿Qué proceso de Oracle escribe el diario en disco?",
+      "respuestas": [
+        "PMON",
+        "LGWR",
+        "DBWn",
+        "SMON"
+      ],
+      "correcta": 2,
+      "explicacion": "DBWn escribe los bloques de datos.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-003",
+      "pregunta": "El RPO determina principalmente:",
+      "respuestas": [
+        "El tiempo máximo de parada",
+        "La marca de la cabina",
+        "El número de administradores",
+        "La frecuencia de las copias"
+      ],
+      "correcta": 4,
+      "explicacion": "El tiempo de parada es el RTO.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-004",
+      "pregunta": "¿Cuál es un hipervisor de tipo 2?",
+      "respuestas": [
+        "VMware ESXi",
+        "Hyper-V",
+        "Xen",
+        "VirtualBox"
+      ],
+      "correcta": 4,
+      "explicacion": "Se instala sobre un sistema operativo.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-005",
+      "pregunta": "¿Qué puerto TCP usa iSCSI?",
+      "respuestas": [
+        "3389",
+        "445",
+        "3260",
+        "2049"
+      ],
+      "correcta": 3,
+      "explicacion": "2049 es NFS y 445, SMB.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-006",
+      "pregunta": "¿Qué función de VMware mueve una máquina encendida a otro host?",
+      "respuestas": [
+        "DRS",
+        "vMotion",
+        "Snapshot",
+        "HA"
+      ],
+      "correcta": 2,
+      "explicacion": "HA actúa cuando cae el host.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-007",
+      "pregunta": "¿Qué fichero de PostgreSQL controla quién puede conectarse?",
+      "respuestas": [
+        "recovery.conf",
+        "postgresql.conf",
+        "pg_hba.conf",
+        "pg_ident.map"
+      ],
+      "correcta": 3,
+      "explicacion": "postgresql.conf guarda los parámetros.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 7",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-008",
+      "pregunta": "Una copia inmutable protege sobre todo frente a:",
+      "respuestas": [
+        "Cortes de luz",
+        "Fallos de red",
+        "Falta de espacio",
+        "Ransomware que cifra las copias"
+      ],
+      "correcta": 4,
+      "explicacion": "No puede modificarse durante el plazo fijado.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-009",
+      "pregunta": "¿Qué se necesita para recuperar una base de datos a un instante concreto?",
+      "respuestas": [
+        "Una copia física y los diarios archivados",
+        "Una réplica síncrona",
+        "Una copia lógica diaria",
+        "Una instantánea del host"
+      ],
+      "correcta": 1,
+      "explicacion": "Una réplica también reproduce el error.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 9",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-010",
+      "pregunta": "El zoning de una SAN se configura en:",
+      "respuestas": [
+        "El hipervisor",
+        "Los conmutadores de Fibre Channel",
+        "La cabina",
+        "El sistema operativo"
+      ],
+      "correcta": 2,
+      "explicacion": "En la cabina se hace el LUN masking.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 10",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-011",
+      "pregunta": "¿Qué modalidad da a cada usuario una máquina virtual propia con sistema de cliente?",
+      "respuestas": [
+        "App-V",
+        "VDI",
+        "RemoteApp",
+        "RDS"
+      ],
+      "correcta": 2,
+      "explicacion": "RDS comparte un servidor entre sesiones.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-012",
+      "pregunta": "Copia completa el domingo e incrementales diarias. Para restaurar el estado del miércoles por la noche hacen falta:",
+      "respuestas": [
+        "3 copias",
+        "4 copias",
+        "1 copia",
+        "2 copias"
+      ],
+      "correcta": 2,
+      "explicacion": "Domingo, lunes, martes y miércoles.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 12",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-013",
+      "pregunta": "¿Qué acceso ofrece el almacenamiento de objetos?",
+      "respuestas": [
+        "Fibre Channel",
+        "SCSI",
+        "NFS",
+        "HTTP con API"
+      ],
+      "correcta": 4,
+      "explicacion": "Habitualmente compatible con S3.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 13",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-014",
+      "pregunta": "¿Qué penalización de escritura tiene RAID 5?",
+      "respuestas": [
+        "4",
+        "1",
+        "2",
+        "6"
+      ],
+      "correcta": 1,
+      "explicacion": "Leer dato y paridad, y escribir ambos.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-015",
+      "pregunta": "En RMAN, la incremental «acumulativa» equivale a la copia clásica:",
+      "respuestas": [
+        "Espejo",
+        "Completa",
+        "Diferencial",
+        "Incremental"
+      ],
+      "correcta": 3,
+      "explicacion": "Copia desde la última de nivel 0.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-016",
+      "pregunta": "¿Qué centro alternativo dispone de equipos y datos casi actualizados?",
+      "respuestas": [
+        "Caliente",
+        "Templado",
+        "Móvil",
+        "Frío"
+      ],
+      "correcta": 1,
+      "explicacion": "El templado tiene equipos, pero datos atrasados.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 16",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-017",
+      "pregunta": "La alta disponibilidad (HA) de un clúster de virtualización:",
+      "respuestas": [
+        "Reinicia las máquinas en otro host",
+        "Requiere dos cabinas",
+        "Sustituye a las copias",
+        "Evita cualquier corte"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay un corte breve.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 17",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-018",
+      "pregunta": "¿Qué servicio de Windows coordina las copias coherentes con las aplicaciones?",
+      "respuestas": [
+        "WSUS",
+        "WINS",
+        "DFS",
+        "VSS"
+      ],
+      "correcta": 4,
+      "explicacion": "Volume Shadow Copy Service.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-019",
+      "pregunta": "¿Qué opción de NFS convierte al root del cliente en un usuario sin privilegios?",
+      "respuestas": [
+        "root_squash",
+        "rw",
+        "no_root_squash",
+        "sync"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la opción por defecto.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-020",
+      "pregunta": "¿Qué fase de arranque de Oracle lee el fichero de control?",
+      "respuestas": [
+        "MOUNT",
+        "SHUTDOWN",
+        "OPEN",
+        "NOMOUNT"
+      ],
+      "correcta": 1,
+      "explicacion": "NOMOUNT lee los parámetros y OPEN abre los datos.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 20",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-021",
+      "pregunta": "El aprovisionamiento ligero (thin) exige vigilar:",
+      "respuestas": [
+        "El espacio físico realmente disponible",
+        "El número de usuarios",
+        "La temperatura",
+        "La resolución DNS"
+      ],
+      "correcta": 1,
+      "explicacion": "Se ha prometido más de lo que hay.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-022",
+      "pregunta": "¿Qué elemento de una VDI autentica al usuario y le asigna un escritorio?",
+      "respuestas": [
+        "Imagen maestra",
+        "Hipervisor",
+        "Cliente ligero",
+        "Connection broker"
+      ],
+      "correcta": 4,
+      "explicacion": "Es el intermediario de conexión.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 22",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-023",
+      "pregunta": "¿Qué base del sistema de SQL Server se recrea en cada arranque?",
+      "respuestas": [
+        "master",
+        "model",
+        "tempdb",
+        "msdb"
+      ],
+      "correcta": 3,
+      "explicacion": "Solo guarda datos temporales.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 23",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-024",
+      "pregunta": "¿Qué rastrea Changed Block Tracking?",
+      "respuestas": [
+        "Paquetes perdidos",
+        "Bloques modificados desde la última copia",
+        "Direcciones MAC",
+        "Usuarios conectados"
+      ],
+      "correcta": 2,
+      "explicacion": "Acelera las incrementales.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-025",
+      "pregunta": "¿Qué norma ISO trata la continuidad de negocio?",
+      "respuestas": [
+        "27001",
+        "22301",
+        "20000",
+        "9001"
+      ],
+      "correcta": 2,
+      "explicacion": "27001 es seguridad y 20000, gestión de servicios.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 2, test, pregunta 25",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t02-026",
+      "pregunta": "En sistemas de almacenamiento virtualizado, ¿cuál de las siguientes es una diferencia entre un snapshot y una copia de seguridad?",
+      "respuestas": [
+        "El snapshot garantiza la conservación permanente de los datos de un sistema, mientras que la copia de seguridad es temporal.",
+        "El snapshot replica los datos en un sistema independiente, mientras que la copia de seguridad se mantiene en el mismo sistema.",
+        "Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error.",
+        "El snapshot sustituye completamente a la copia de seguridad cuando existe redundancia en el almacenamiento."
+      ],
+      "correcta": 3,
+      "explicacion": "El snapshot captura un estado y suele depender del almacenamiento original, por lo que no sustituye a la copia de seguridad.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 63. Concepto de copias de seguridad",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

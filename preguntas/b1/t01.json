@@ -1,0 +1,456 @@
+{
+  "bloque": 1,
+  "tema": 1,
+  "titulo": "La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b1-t01-001",
+      "pregunta": "¿En qué fecha entró en vigor la Constitución?",
+      "respuestas": [
+        "6 de diciembre de 1978",
+        "31 de octubre de 1978",
+        "29 de diciembre de 1978",
+        "27 de diciembre de 1978"
+      ],
+      "correcta": 3,
+      "explicacion": "El mismo día de su publicación.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-002",
+      "pregunta": "¿Cuál NO es un valor superior según el artículo 1.1?",
+      "respuestas": [
+        "Pluralismo político",
+        "Libertad",
+        "Justicia",
+        "Seguridad jurídica"
+      ],
+      "correcta": 4,
+      "explicacion": "Es un principio del artículo 9.3.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 2",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-003",
+      "pregunta": "¿Cuántos artículos tiene la Constitución?",
+      "respuestas": [
+        "168",
+        "170",
+        "169",
+        "165"
+      ],
+      "correcta": 3,
+      "explicacion": "El 169 prohíbe iniciar la reforma en tiempo de guerra o durante los estados del 116.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 3",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-004",
+      "pregunta": "¿Qué artículo limita el uso de la informática?",
+      "respuestas": [
+        "17.3",
+        "20.4",
+        "18.4",
+        "24.2"
+      ],
+      "correcta": 3,
+      "explicacion": "Base de la protección de datos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-005",
+      "pregunta": "La detención preventiva no puede durar más de:",
+      "respuestas": [
+        "48 horas",
+        "96 horas",
+        "72 horas",
+        "24 horas"
+      ],
+      "correcta": 3,
+      "explicacion": "Es un máximo: debe durar lo estrictamente necesario.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-006",
+      "pregunta": "¿Cuántas reformas ha tenido la Constitución hasta diciembre de 2026?",
+      "respuestas": [
+        "Cuatro",
+        "Cinco",
+        "Tres",
+        "Dos"
+      ],
+      "correcta": 1,
+      "explicacion": "1992, 2011, 2024 y 2026.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 6",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-007",
+      "pregunta": "¿Qué derecho tiene protección de amparo?",
+      "respuestas": [
+        "Salud",
+        "Reunión",
+        "Propiedad",
+        "Vivienda"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 21, sección 1.ª.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 7",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-008",
+      "pregunta": "¿Quién declara el estado de sitio?",
+      "respuestas": [
+        "El Congreso por mayoría absoluta",
+        "El Rey",
+        "El Senado",
+        "El Gobierno"
+      ],
+      "correcta": 1,
+      "explicacion": "A propuesta exclusiva del Gobierno.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-009",
+      "pregunta": "En el estado de alarma:",
+      "respuestas": [
+        "Dura 30 días",
+        "No se suspenden derechos fundamentales",
+        "Se suspende el derecho de huelga",
+        "Lo declara el Congreso"
+      ],
+      "correcta": 2,
+      "explicacion": "Solo caben limitaciones. Dura 15 días.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-010",
+      "pregunta": "¿Qué apartado solo puede suspenderse en el estado de sitio?",
+      "respuestas": [
+        "21",
+        "19",
+        "18.2",
+        "17.3"
+      ],
+      "correcta": 4,
+      "explicacion": "Son los derechos de la persona detenida.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 10",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-011",
+      "pregunta": "Los actos del Rey son refrendados con carácter general por:",
+      "respuestas": [
+        "El Presidente del Senado",
+        "El Presidente del Gobierno y los ministros competentes",
+        "El Defensor del Pueblo",
+        "El Tribunal Constitucional"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 64.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 11",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-012",
+      "pregunta": "El nombramiento del Presidente del Gobierno lo refrenda:",
+      "respuestas": [
+        "El Presidente saliente",
+        "Nadie",
+        "El Presidente del Senado",
+        "El Presidente del Congreso"
+      ],
+      "correcta": 4,
+      "explicacion": "Igual que la propuesta y la disolución del artículo 99.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-013",
+      "pregunta": "La reforma del título II exige:",
+      "respuestas": [
+        "Procedimiento agravado con referéndum obligatorio",
+        "Mayoría de 3/5",
+        "Mayoría simple",
+        "Solo ley orgánica"
+      ],
+      "correcta": 1,
+      "explicacion": "2/3, disolución, 2/3 y referéndum.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 13",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-014",
+      "pregunta": "¿Qué artículo se reformó en 2024?",
+      "respuestas": [
+        "69.3",
+        "49",
+        "135",
+        "13.2"
+      ],
+      "correcta": 2,
+      "explicacion": "El 69.3 es de 2026.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-015",
+      "pregunta": "La igualdad ante la ley se reconoce en el artículo:",
+      "respuestas": [
+        "23",
+        "1.1",
+        "9.2",
+        "14"
+      ],
+      "correcta": 4,
+      "explicacion": "El 9.2 se refiere a la igualdad real.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 15",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-016",
+      "pregunta": "¿En qué título se regula la Corona?",
+      "respuestas": [
+        "II",
+        "III",
+        "IV",
+        "I"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículos 56 a 65.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-017",
+      "pregunta": "La vivienda digna se reconoce como:",
+      "respuestas": [
+        "Derecho fundamental",
+        "Principio rector",
+        "Deber",
+        "Valor superior"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 47, capítulo III.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 17",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-018",
+      "pregunta": "Las leyes las sanciona el Rey en el plazo de:",
+      "respuestas": [
+        "15 días",
+        "7 días",
+        "10 días",
+        "20 días"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 91.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 18",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-019",
+      "pregunta": "El referéndum en la reforma ordinaria se celebra si lo pide:",
+      "respuestas": [
+        "El Gobierno",
+        "Un tercio del Congreso",
+        "Una décima parte de los miembros de cualquiera de las Cámaras",
+        "500 000 ciudadanos"
+      ],
+      "correcta": 3,
+      "explicacion": "Dentro de los 15 días siguientes a la aprobación.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-020",
+      "pregunta": "¿Quién NO tiene iniciativa de reforma constitucional?",
+      "respuestas": [
+        "Los ciudadanos mediante iniciativa popular",
+        "El Senado",
+        "El Congreso",
+        "El Gobierno"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 166 se remite solo a los apartados 1 y 2 del 87.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 20",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-021",
+      "pregunta": "¿Qué exige una reunión en lugar de tránsito público?",
+      "respuestas": [
+        "Resolución judicial",
+        "Comunicación previa",
+        "Autorización",
+        "Nada"
+      ],
+      "correcta": 2,
+      "explicacion": "Solo puede prohibirse por alteración del orden con peligro para personas o bienes.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-022",
+      "pregunta": "Los derechos fundamentales de la sección 1.ª se desarrollan por:",
+      "respuestas": [
+        "Decreto-ley",
+        "Ley ordinaria",
+        "Ley orgánica",
+        "Real decreto"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 81.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-023",
+      "pregunta": "La objeción de conciencia se reconoce en el artículo:",
+      "respuestas": [
+        "16.1",
+        "29",
+        "24",
+        "30.2"
+      ],
+      "correcta": 4,
+      "explicacion": "Con garantía de amparo.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 23",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-024",
+      "pregunta": "En la sucesión a la Corona, en el mismo grado se prefiere:",
+      "respuestas": [
+        "El varón a la mujer",
+        "La persona de más edad siempre",
+        "La mujer al varón",
+        "Quien designen las Cortes"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 57.1.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-025",
+      "pregunta": "La forma política del Estado español es:",
+      "respuestas": [
+        "Monarquía constitucional",
+        "Monarquía parlamentaria",
+        "Estado de las autonomías",
+        "Estado federal"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 1.3.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 1, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-026",
+      "pregunta": "¿Qué artículo de la Constitución se reformó en mayo de 2026?",
+      "respuestas": [
+        "13.2",
+        "135",
+        "49",
+        "69.3"
+      ],
+      "correcta": 4,
+      "explicacion": "Circunscripción propia para Formentera.",
+      "fuente": "Apuntes TAI 2026, simulacro del bloque I, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t01-027",
+      "pregunta": "En la Constitución Española de 1978, en relación con la sucesión al trono se prefiere siempre:",
+      "respuestas": [
+        "En la misma línea, el grado más lejano al más próximo.",
+        "En el mismo grado, la línea anterior a las posteriores.",
+        "En el mismo grado, la línea posterior a las anteriores.",
+        "En la misma línea, el grado más próximo al más remoto."
+      ],
+      "correcta": 4,
+      "explicacion": "El orden es: primogenitura y representación; la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de más edad.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 1. Art. 57.1 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t01-028",
+      "pregunta": "Indique cuál de los siguientes principios se garantiza en el artículo 9 de la Constitución Española de 1978:",
+      "respuestas": [
+        "La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+        "La retroactividad de disposiciones sancionadoras favorables.",
+        "La interdicción de la arbitrariedad de los poderes públicos.",
+        "La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos."
+      ],
+      "correcta": 3,
+      "explicacion": "El artículo 9.3 garantiza la interdicción de la arbitrariedad y la irretroactividad de las disposiciones sancionadoras NO favorables o restrictivas de derechos individuales.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 2. Art. 9.3 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

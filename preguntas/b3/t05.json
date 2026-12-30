@@ -1,0 +1,456 @@
+{
+  "bloque": 3,
+  "tema": 5,
+  "titulo": "Arquitectura Java EE/Jakarta EE y plataforma .NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b3-t05-001",
+      "pregunta": "¿Qué organización gestiona Jakarta EE?",
+      "respuestas": [
+        "Fundación Eclipse",
+        "Oracle",
+        "W3C",
+        "Fundación Apache"
+      ],
+      "correcta": 1,
+      "explicacion": "Oracle le cedió Java EE en 2017.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-002",
+      "pregunta": "¿Qué fichero empaqueta una aplicación web Java?",
+      "respuestas": [
+        "DLL",
+        "EAR",
+        "RAR",
+        "WAR"
+      ],
+      "correcta": 4,
+      "explicacion": "EAR agrupa varios módulos; RAR es un adaptador de recursos.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-003",
+      "pregunta": "¿Qué método de un servlet se ejecuta una única vez al iniciarse?",
+      "respuestas": [
+        "init()",
+        "destroy()",
+        "doGet()",
+        "service()"
+      ],
+      "correcta": 1,
+      "explicacion": "service se ejecuta en cada petición.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-004",
+      "pregunta": "¿Qué EJB procesa mensajes asíncronos?",
+      "respuestas": [
+        "Stateful",
+        "Stateless",
+        "Singleton",
+        "Message-driven"
+      ],
+      "correcta": 4,
+      "explicacion": "Escucha una cola o un tema JMS.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-005",
+      "pregunta": "Hibernate es:",
+      "respuestas": [
+        "Un driver JDBC",
+        "Una implementación de JPA",
+        "Un servidor de aplicaciones",
+        "Una especificación de Jakarta EE"
+      ],
+      "correcta": 2,
+      "explicacion": "La especificación es JPA (Jakarta Persistence).",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-006",
+      "pregunta": "¿Qué componente de .NET equivale a la JVM?",
+      "respuestas": [
+        "CLS",
+        "BCL",
+        "CLR",
+        "CTS"
+      ],
+      "correcta": 3,
+      "explicacion": "CTS define los tipos y CLS, las reglas comunes.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-007",
+      "pregunta": "¿Qué clase de JDBC ejecuta procedimientos almacenados?",
+      "respuestas": [
+        "Statement",
+        "PreparedStatement",
+        "CallableStatement",
+        "ResultSet"
+      ],
+      "correcta": 3,
+      "explicacion": "PreparedStatement es para sentencias con parámetros.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 7",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-008",
+      "pregunta": "¿Qué duración de soporte tiene una versión LTS de .NET?",
+      "respuestas": [
+        "8 años",
+        "5 años",
+        "3 años",
+        "18 meses"
+      ],
+      "correcta": 3,
+      "explicacion": "Las STS tienen 2 años.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-009",
+      "pregunta": "¿Qué lenguaje define la interfaz en WPF?",
+      "respuestas": [
+        "Razor",
+        "FXML",
+        "XAML",
+        "XHTML"
+      ],
+      "correcta": 3,
+      "explicacion": "FXML es de JavaFX; Razor, de ASP.NET.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 9",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-010",
+      "pregunta": "¿Cuál es solo un contenedor de servlets?",
+      "respuestas": [
+        "WildFly",
+        "GlassFish",
+        "WebLogic",
+        "Tomcat"
+      ],
+      "correcta": 4,
+      "explicacion": "Los demás son servidores de aplicaciones completos.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 10",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-011",
+      "pregunta": "¿Qué atributo de transacción crea siempre una nueva?",
+      "respuestas": [
+        "MANDATORY",
+        "SUPPORTS",
+        "REQUIRED",
+        "REQUIRES_NEW"
+      ],
+      "correcta": 4,
+      "explicacion": "REQUIRED aprovecha la que haya.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-012",
+      "pregunta": "¿Qué clase de ADO.NET mantiene los datos en memoria sin conexión?",
+      "respuestas": [
+        "SqlConnection",
+        "SqlCommand",
+        "DataReader",
+        "DataSet"
+      ],
+      "correcta": 4,
+      "explicacion": "DataReader necesita la conexión abierta.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-013",
+      "pregunta": "¿Qué vida de servicio en ASP.NET Core crea una instancia por petición HTTP?",
+      "respuestas": [
+        "Scoped",
+        "Transient",
+        "Static",
+        "Singleton"
+      ],
+      "correcta": 1,
+      "explicacion": "Transient crea uno en cada solicitud del servicio.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 13",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-014",
+      "pregunta": "¿Desde qué versión usan las API el espacio de nombres jakarta.*?",
+      "respuestas": [
+        "Jakarta EE 9",
+        "Java EE 7",
+        "Jakarta EE 8",
+        "Jakarta EE 11"
+      ],
+      "correcta": 1,
+      "explicacion": "Jakarta EE 8 aún usaba javax.*.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-015",
+      "pregunta": "La integración de consultas en el lenguaje C# se llama:",
+      "respuestas": [
+        "LINQ",
+        "NuGet",
+        "JPQL",
+        "Dapper"
+      ],
+      "correcta": 1,
+      "explicacion": "Language Integrated Query.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-016",
+      "pregunta": "¿Qué fase de Maven copia el artefacto en el repositorio local?",
+      "respuestas": [
+        "verify",
+        "install",
+        "package",
+        "deploy"
+      ],
+      "correcta": 2,
+      "explicacion": "deploy lo sube al remoto.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 16",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-017",
+      "pregunta": "La API de servlets se declara en Maven con ámbito:",
+      "respuestas": [
+        "system",
+        "runtime",
+        "provided",
+        "test"
+      ],
+      "correcta": 3,
+      "explicacion": "En ejecución la aporta el servidor.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 17",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-018",
+      "pregunta": "¿Qué valor de transport-guarantee obliga a usar HTTPS?",
+      "respuestas": [
+        "CONFIDENTIAL",
+        "BASIC",
+        "SECURE",
+        "NONE"
+      ],
+      "correcta": 1,
+      "explicacion": "NONE no impone nada.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-019",
+      "pregunta": "¿Qué interfaz de .NET avisa a la vista de los cambios de una propiedad?",
+      "respuestas": [
+        "IEnumerable",
+        "IDisposable",
+        "INotifyPropertyChanged",
+        "ICommand"
+      ],
+      "correcta": 3,
+      "explicacion": "Es la base del enlace de datos en WPF.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 19",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-020",
+      "pregunta": "¿Qué etiqueta JSTL escapa el HTML al mostrar un valor?",
+      "respuestas": [
+        "c:url",
+        "c:out",
+        "c:set",
+        "c:if"
+      ],
+      "correcta": 2,
+      "explicacion": "Evita ataques XSS.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-021",
+      "pregunta": "¿Qué orden aplica las migraciones de EF Core a la base de datos?",
+      "respuestas": [
+        "dotnet restore",
+        "dotnet ef database update",
+        "dotnet ef migrations add",
+        "dotnet build"
+      ],
+      "correcta": 2,
+      "explicacion": "migrations add solo genera el código del cambio.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 21",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-022",
+      "pregunta": "Un JAR ejecutable con servidor incorporado es característico de:",
+      "respuestas": [
+        "JSP",
+        "Spring Boot",
+        "COM+",
+        "EJB 2"
+      ],
+      "correcta": 2,
+      "explicacion": "No necesita un servidor de aplicaciones aparte.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-023",
+      "pregunta": "En JMS, un mensaje enviado a un tema (topic) lo reciben:",
+      "respuestas": [
+        "El primero que se conecte",
+        "Un solo consumidor",
+        "Todos los suscriptores",
+        "Solo el emisor"
+      ],
+      "correcta": 3,
+      "explicacion": "En una cola lo recibe uno solo.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 23",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-024",
+      "pregunta": "¿Qué servidor web incluye ASP.NET Core?",
+      "respuestas": [
+        "Tomcat",
+        "Kestrel",
+        "Jetty",
+        "WildFly"
+      ],
+      "correcta": 2,
+      "explicacion": "Suele ponerse detrás de un proxy inverso.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 24",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-025",
+      "pregunta": "¿En qué unidad se expresa session-timeout en web.xml?",
+      "respuestas": [
+        "Milisegundos",
+        "Segundos",
+        "Horas",
+        "Minutos"
+      ],
+      "correcta": 4,
+      "explicacion": "setMaxInactiveInterval usa segundos.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 5, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t05-026",
+      "pregunta": "¿Cuál es el componente encargado de compilar el código intermedio a código máquina en tiempo de ejecución en la arquitectura Java EE/Jakarta EE?",
+      "respuestas": [
+        "El SDK (Software Development Kit).",
+        "El JIT (Just-In-Time Compiler).",
+        "El Garbage Collector.",
+        "El bytecode."
+      ],
+      "correcta": 2,
+      "explicacion": "El JIT compila a código nativo el bytecode que más se ejecuta.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 47. Documentación de la JVM",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t05-027",
+      "pregunta": "Dentro de la plataforma .NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura?",
+      "respuestas": [
+        "CLR (Common Language Runtime).",
+        "Kestrel.",
+        "MSBuild.",
+        "NuGet."
+      ],
+      "correcta": 1,
+      "explicacion": "El CLR es el motor de ejecución de .NET. MSBuild compila, Kestrel es el servidor web y NuGet gestiona paquetes.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 48. Documentación de .NET",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t05-028",
+      "pregunta": "Los ensamblados son, entre otras cosas, las unidades fundamentales de implementación para aplicaciones basadas en la plataforma .NET. Señale cuál es una de sus características:",
+      "respuestas": [
+        "En el caso de las bibliotecas que tienen como destino .NET Framework, pueden compartir ensamblados entre aplicaciones si los coloca en la caché global de aplicaciones (GAP).",
+        "Se implementan como archivos que tienen \".jpx\" o \".dtl\" como extensión.",
+        "Proporcionan a Internet Information Services la información necesaria para conocer las versiones de los archivos.",
+        "Solo se cargan en memoria si son necesarios. Si no se usan, no se cargan."
+      ],
+      "correcta": 4,
+      "explicacion": "Un ensamblado solo se carga si se necesita. Tiene extensión .exe o .dll, y la caché global se abrevia GAC.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 49. Documentación de .NET: ensamblados",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "bloque": 1,
+  "tema": 6,
+  "titulo": "La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b1-t06-001",
+      "pregunta": "¿Qué firma tiene el mismo efecto jurídico que la manuscrita?",
+      "respuestas": [
+        "Digital",
+        "Avanzada",
+        "Cualificada",
+        "Simple"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 25.2 del Reglamento eIDAS.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-002",
+      "pregunta": "¿Qué reglamento europeo regula la identificación electrónica y los servicios de confianza?",
+      "respuestas": [
+        "2024/1689",
+        "910/2014",
+        "2016/679",
+        "2022/2065"
+      ],
+      "correcta": 2,
+      "explicacion": "Modificado por el 2024/1183.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 2",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-003",
+      "pregunta": "El sello electrónico lo utilizan:",
+      "respuestas": [
+        "Las personas físicas",
+        "Los menores",
+        "Solo los notarios",
+        "Las personas jurídicas"
+      ],
+      "correcta": 4,
+      "explicacion": "Garantiza origen e integridad.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 3",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-004",
+      "pregunta": "¿Cuál NO es un trámite para el que se exige firma según el artículo 11 de la Ley 39/2015?",
+      "respuestas": [
+        "Consultar un expediente",
+        "Formular solicitudes",
+        "Interponer recursos",
+        "Renunciar a derechos"
+      ],
+      "correcta": 1,
+      "explicacion": "Basta con identificarse.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 4",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-005",
+      "pregunta": "¿Qué norma regula actualmente el DNI?",
+      "respuestas": [
+        "RD 255/2025",
+        "RD 1553/2005",
+        "RD 203/2021",
+        "Ley 59/2003"
+      ],
+      "correcta": 1,
+      "explicacion": "Derogó el RD 1553/2005.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 5",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-006",
+      "pregunta": "La vigencia máxima de los certificados cualificados según la Ley 6/2020 es de:",
+      "respuestas": [
+        "2 años",
+        "10 años",
+        "5 años",
+        "3 años"
+      ],
+      "correcta": 3,
+      "explicacion": "Los del DNI duran menos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 6",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-007",
+      "pregunta": "¿Qué formato de firma se emplea sobre documentos PDF?",
+      "respuestas": [
+        "JAdES",
+        "PAdES",
+        "XAdES",
+        "CAdES"
+      ],
+      "correcta": 2,
+      "explicacion": "XAdES es para XML.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 7",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-008",
+      "pregunta": "El nivel de seguridad del DNI electrónico según eIDAS es:",
+      "respuestas": [
+        "Alto",
+        "Medio",
+        "Bajo",
+        "Sustancial"
+      ],
+      "correcta": 1,
+      "explicacion": "Es el sistema notificado por España.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 8",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-009",
+      "pregunta": "Las comunicaciones comerciales por correo electrónico requieren con carácter general:",
+      "respuestas": [
+        "Solicitud o autorización previa del destinatario",
+        "Firma electrónica",
+        "Autorización de la AEPD",
+        "Nada"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 21 de la LSSI.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-010",
+      "pregunta": "¿Qué extensión de firma añade un sello de tiempo a la firma básica?",
+      "respuestas": [
+        "LTA",
+        "EPES",
+        "B",
+        "T"
+      ],
+      "correcta": 4,
+      "explicacion": "LTA añade sellos de archivo.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 10",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-011",
+      "pregunta": "MiDNI permite:",
+      "respuestas": [
+        "Viajar por la Unión Europea",
+        "Firmar documentos",
+        "Acreditar la identidad presencialmente",
+        "Presentar recursos"
+      ],
+      "correcta": 3,
+      "explicacion": "No firma ni sirve como documento de viaje.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 11",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-012",
+      "pregunta": "Los servicios de la sociedad de la información se prestan:",
+      "respuestas": [
+        "Siempre gratis",
+        "A distancia, por vía electrónica y a petición individual",
+        "Con autorización previa",
+        "Solo por empresas públicas"
+      ],
+      "correcta": 2,
+      "explicacion": "Y normalmente a título oneroso.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-013",
+      "pregunta": "¿Hasta cuándo tenían plazo los Estados para ofrecer la cartera europea de identidad digital?",
+      "respuestas": [
+        "Diciembre de 2026",
+        "Julio de 2025",
+        "2030",
+        "Diciembre de 2027"
+      ],
+      "correcta": 1,
+      "explicacion": "El 24 de diciembre.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-014",
+      "pregunta": "Una actuación administrativa automatizada puede firmarse con:",
+      "respuestas": [
+        "Sello electrónico o CSV",
+        "Contraseña",
+        "DNIe del ciudadano",
+        "Firma manuscrita escaneada"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 42 de la Ley 40/2015.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 14",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-015",
+      "pregunta": "¿Cuántas dimensiones tiene España Digital 2026?",
+      "respuestas": [
+        "Cinco",
+        "Diez",
+        "Doce",
+        "Tres"
+      ],
+      "correcta": 4,
+      "explicacion": "Con doce ejes.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 15",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-016",
+      "pregunta": "¿Qué ley derogó la Ley 59/2003 de firma electrónica?",
+      "respuestas": [
+        "Ley 6/2020",
+        "Ley 34/2002",
+        "Ley 39/2015",
+        "Ley 40/2015"
+      ],
+      "correcta": 1,
+      "explicacion": "Complementa el Reglamento eIDAS.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 16",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-017",
+      "pregunta": "Los prestadores cualificados se auditan al menos cada:",
+      "respuestas": [
+        "12 meses",
+        "24 meses",
+        "36 meses",
+        "5 años"
+      ],
+      "correcta": 2,
+      "explicacion": "Por un organismo de evaluación de la conformidad.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 17",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-018",
+      "pregunta": "El DNI es obligatorio para los españoles residentes desde los:",
+      "respuestas": [
+        "12 años",
+        "18 años",
+        "14 años",
+        "16 años"
+      ],
+      "correcta": 3,
+      "explicacion": "Antes es voluntario.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-019",
+      "pregunta": "Cuando se firma sobre una firma anterior se habla de:",
+      "respuestas": [
+        "Firma enveloping",
+        "Sello",
+        "Contrafirma",
+        "Cofirma"
+      ],
+      "correcta": 3,
+      "explicacion": "La cofirma está al mismo nivel.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 19",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-020",
+      "pregunta": "Una firma avanzada NO exige:",
+      "respuestas": [
+        "Permitir identificar al firmante",
+        "Detectar modificaciones",
+        "Un dispositivo cualificado de creación",
+        "Vinculación única al firmante"
+      ],
+      "correcta": 3,
+      "explicacion": "Ese es requisito de la cualificada.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-021",
+      "pregunta": "¿Qué servicio valida certificados y firmas en línea para los ciudadanos?",
+      "respuestas": [
+        "DEHú",
+        "VALIDe",
+        "FACe",
+        "ORVE"
+      ],
+      "correcta": 2,
+      "explicacion": "Usa la plataforma @firma.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-022",
+      "pregunta": "El certificado del DNIe tiene una validez de:",
+      "respuestas": [
+        "10 años",
+        "2 años",
+        "5 años",
+        "La misma que la tarjeta"
+      ],
+      "correcta": 2,
+      "explicacion": "Se renuevan sin cambiar la tarjeta.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 22",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-023",
+      "pregunta": "La meta de la Década Digital sobre servicios públicos clave para 2030 es:",
+      "respuestas": [
+        "75 % en la nube",
+        "80 % en línea",
+        "50 % en aplicación móvil",
+        "100 % en línea"
+      ],
+      "correcta": 4,
+      "explicacion": "El 50 % en aplicación móvil era meta española.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 23",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-024",
+      "pregunta": "Las cookies técnicas estrictamente necesarias:",
+      "respuestas": [
+        "Exigen doble consentimiento",
+        "Están prohibidas",
+        "Solo valen en sedes",
+        "No requieren consentimiento"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 22.2 de la LSSI.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-025",
+      "pregunta": "La divulgación selectiva de la cartera europea consiste en:",
+      "respuestas": [
+        "Mostrar solo los datos necesarios",
+        "Cifrar el móvil",
+        "Publicar todos los datos",
+        "Compartir con la Policía"
+      ],
+      "correcta": 1,
+      "explicacion": "Por ejemplo, ser mayor de edad.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 6, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-026",
+      "pregunta": "¿Cuál de estas firmas equivale a la manuscrita?",
+      "respuestas": [
+        "El sello de tiempo",
+        "La avanzada",
+        "La simple",
+        "La cualificada"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 25.2 del Reglamento eIDAS.",
+      "fuente": "Apuntes TAI 2026, simulacro del bloque I, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t06-027",
+      "pregunta": "¿Qué información está almacenada en la zona de seguridad del DNI electrónico, accesible en lectura por el ciudadano en los Puntos de Actualización del DNIe?",
+      "respuestas": [
+        "El certificado de Firma (No Repudio).",
+        "La imagen de la fotografía.",
+        "El certificado de Autenticación (Digital Signature).",
+        "El certificado CA intermedia emisora."
+      ],
+      "correcta": 2,
+      "explicacion": "La zona de seguridad guarda los datos de filiación, la imagen de la fotografía y la de la firma manuscrita. Los certificados de firma y autenticación están en la zona privada y el de la CA intermedia, en la pública.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 12. Portal del DNI electrónico (Policía Nacional)",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t06-028",
+      "pregunta": "De conformidad con el Anexo III del Reglamento 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, los certificados cualificados de sello electrónico contendrán:",
+      "respuestas": [
+        "Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente.",
+        "Los elementos de la dirección, incluyendo al menos la ciudad y el Estado de la persona física o jurídica a quien se expida el certificado, y, cuando proceda, según figure en los registros oficiales.",
+        "El nombre o los nombres de dominio explotados por la persona física o jurídica a la que se expida el certificado.",
+        "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales."
+      ],
+      "correcta": 4,
+      "explicacion": "El anexo III trata del sello, cuyo titular es una persona jurídica: exige el nombre del creador y, cuando proceda, su número de registro. Los dominios son propios de los certificados de autenticación web (anexo IV).",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 13. Anexo III del Reglamento (UE) 910/2014",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t06-029",
+      "pregunta": "En relación con el uso de pseudónimos en los certificados cualificados, la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, establece que:",
+      "respuestas": [
+        "Está prohibido el uso de pseudónimos para garantizar la transparencia y la gestión del proceso administrativo.",
+        "Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo.",
+        "El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.",
+        "El prestador debe revelar la identidad real del titular únicamente si este lo autoriza expresamente."
+      ],
+      "correcta": 3,
+      "explicacion": "Si el certificado lleva pseudónimo, el prestador debe constatar la identidad real y revelarla a los órganos judiciales y otras autoridades públicas que la soliciten en el ejercicio de sus funciones.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 14. Ley 6/2020, reguladora de los servicios electrónicos de confianza",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

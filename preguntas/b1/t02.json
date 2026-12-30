@@ -1,0 +1,456 @@
+{
+  "bloque": 1,
+  "tema": 2,
+  "titulo": "Las Cortes Generales: atribuciones del Congreso de los Diputados y del Senado. El Tribunal Constitucional: composición y atribuciones. El Defensor del Pueblo",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b1-t02-001",
+      "pregunta": "¿Cuántos diputados fija la LOREG?",
+      "respuestas": [
+        "400",
+        "350",
+        "375",
+        "300"
+      ],
+      "correcta": 2,
+      "explicacion": "La Constitución permite entre 300 y 400.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-002",
+      "pregunta": "¿Cuántos magistrados componen el Tribunal Constitucional?",
+      "respuestas": [
+        "12",
+        "15",
+        "20",
+        "9"
+      ],
+      "correcta": 1,
+      "explicacion": "4 + 4 + 2 + 2.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-003",
+      "pregunta": "¿Cuántas firmas exige como mínimo la iniciativa legislativa popular?",
+      "respuestas": [
+        "250 000",
+        "100 000",
+        "1 000 000",
+        "500 000"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 87.3 y LO 3/1984.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 3",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-004",
+      "pregunta": "El Senado es la Cámara de representación:",
+      "respuestas": [
+        "Profesional",
+        "Popular",
+        "Territorial",
+        "Proporcional"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 69.1.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-005",
+      "pregunta": "¿Qué mayoría requiere en el Congreso una ley orgánica?",
+      "respuestas": [
+        "Simple",
+        "2/3",
+        "Absoluta",
+        "3/5"
+      ],
+      "correcta": 3,
+      "explicacion": "En votación final sobre el conjunto.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-006",
+      "pregunta": "El mandato de los magistrados del Tribunal Constitucional es de:",
+      "respuestas": [
+        "6 años",
+        "9 años",
+        "Vitalicio",
+        "5 años"
+      ],
+      "correcta": 2,
+      "explicacion": "Renovándose por tercios cada tres años.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 6",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-007",
+      "pregunta": "¿Quién puede plantear la cuestión de inconstitucionalidad?",
+      "respuestas": [
+        "Cualquier ciudadano",
+        "50 diputados",
+        "El Defensor del Pueblo",
+        "Jueces y tribunales"
+      ],
+      "correcta": 4,
+      "explicacion": "Los demás legitimados presentan recurso.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 7",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-008",
+      "pregunta": "El Defensor del Pueblo se elige por:",
+      "respuestas": [
+        "4 años",
+        "3 años",
+        "5 años",
+        "9 años"
+      ],
+      "correcta": 3,
+      "explicacion": "Más que una legislatura, para reforzar su independencia.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 8",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-009",
+      "pregunta": "¿Cuántos senadores elige cada provincia peninsular?",
+      "respuestas": [
+        "3",
+        "4",
+        "Depende de su población",
+        "2"
+      ],
+      "correcta": 2,
+      "explicacion": "Con independencia de su población.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 9",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-010",
+      "pregunta": "La Diputación Permanente tiene como mínimo:",
+      "respuestas": [
+        "15 miembros",
+        "25 miembros",
+        "50 miembros",
+        "21 miembros"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 78.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 10",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-011",
+      "pregunta": "¿Qué Cámara convalida los decretos-leyes?",
+      "respuestas": [
+        "El Congreso",
+        "Ambas",
+        "El Senado",
+        "La de primera lectura"
+      ],
+      "correcta": 1,
+      "explicacion": "O su Diputación Permanente, si está disuelto.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 11",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-012",
+      "pregunta": "Los períodos ordinarios de sesiones son:",
+      "respuestas": [
+        "Octubre a mayo",
+        "Enero a junio y septiembre a diciembre",
+        "Todo el año salvo agosto",
+        "Septiembre a diciembre y febrero a junio"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 73.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-013",
+      "pregunta": "¿Qué hecho introdujo la reforma constitucional de 2026?",
+      "respuestas": [
+        "Un senador propio para Formentera",
+        "La supresión del Senado",
+        "El voto a los 16 años",
+        "Más diputados por Madrid"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 69.3.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-014",
+      "pregunta": "El recurso de inconstitucionalidad se interpone, con carácter general, en:",
+      "respuestas": [
+        "1 mes",
+        "6 meses",
+        "3 meses",
+        "2 meses"
+      ],
+      "correcta": 3,
+      "explicacion": "Desde la publicación oficial de la norma.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-015",
+      "pregunta": "¿Quién preside las sesiones conjuntas de las Cámaras?",
+      "respuestas": [
+        "El Rey",
+        "El Presidente del Gobierno",
+        "El Presidente del Congreso",
+        "El Presidente del Senado"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 72.2.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-016",
+      "pregunta": "El Defensor del Pueblo NO puede:",
+      "respuestas": [
+        "Anular un acto administrativo",
+        "Actuar de oficio",
+        "Interponer recurso de amparo",
+        "Presentar informes"
+      ],
+      "correcta": 1,
+      "explicacion": "Puede recomendar que se revise.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 16",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-017",
+      "pregunta": "La autorización de las medidas del artículo 155 corresponde a:",
+      "respuestas": [
+        "El Congreso",
+        "El Tribunal Constitucional",
+        "El Consejo de Estado",
+        "El Senado por mayoría absoluta"
+      ],
+      "correcta": 4,
+      "explicacion": "Previo requerimiento del Gobierno a la comunidad.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 17",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-018",
+      "pregunta": "Un tratado que cede competencias a una organización internacional se autoriza mediante:",
+      "respuestas": [
+        "Acuerdo del Senado",
+        "Ley orgánica",
+        "Referéndum",
+        "Decreto-ley"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 93.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 18",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-019",
+      "pregunta": "El veto del Senado exige mayoría:",
+      "respuestas": [
+        "Absoluta",
+        "Simple",
+        "3/5",
+        "2/3"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 90.2.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 19",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-020",
+      "pregunta": "El Presidente del Tribunal Constitucional es nombrado por:",
+      "respuestas": [
+        "El CGPJ por 3 años",
+        "El Rey, a propuesta del Pleno, por 3 años",
+        "El Congreso por 9 años",
+        "El Gobierno por 5 años"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 160.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-021",
+      "pregunta": "La inviolabilidad parlamentaria protege:",
+      "respuestas": [
+        "El domicilio",
+        "Las opiniones expresadas en el ejercicio del cargo",
+        "Frente a cualquier detención",
+        "El patrimonio"
+      ],
+      "correcta": 2,
+      "explicacion": "La inmunidad es la que se refiere a la detención.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-022",
+      "pregunta": "La cuestión de confianza y la moción de censura se tramitan ante:",
+      "respuestas": [
+        "La Diputación Permanente",
+        "El Congreso",
+        "Ambas Cámaras",
+        "El Senado"
+      ],
+      "correcta": 2,
+      "explicacion": "El Gobierno responde solo ante él.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-023",
+      "pregunta": "El plazo para presentar una queja al Defensor del Pueblo es de:",
+      "respuestas": [
+        "1 mes",
+        "3 meses",
+        "No hay plazo",
+        "1 año desde que se conocen los hechos"
+      ],
+      "correcta": 4,
+      "explicacion": "La queja es gratuita.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-024",
+      "pregunta": "¿Cuántos magistrados del Tribunal Constitucional propone el Gobierno?",
+      "respuestas": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "correcta": 3,
+      "explicacion": "Otros dos los propone el CGPJ.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-025",
+      "pregunta": "La iniciativa legislativa del Gobierno se denomina:",
+      "respuestas": [
+        "Moción",
+        "Proposición de ley",
+        "Decreto",
+        "Proyecto de ley"
+      ],
+      "correcta": 4,
+      "explicacion": "La proposición es de las Cámaras, comunidades o iniciativa popular.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 2, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-026",
+      "pregunta": "¿Quién NO puede interponer recurso de inconstitucionalidad?",
+      "respuestas": [
+        "El CGPJ",
+        "El Presidente del Gobierno",
+        "50 senadores",
+        "El Defensor del Pueblo"
+      ],
+      "correcta": 1,
+      "explicacion": "Sí propone dos magistrados.",
+      "fuente": "Apuntes TAI 2026, simulacro del bloque I, pregunta 9",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t02-027",
+      "pregunta": "¿Cuál de las siguientes afirmaciones sobre la Diputación Permanente es correcta, según el artículo 78 de la Constitución Española de 1978?",
+      "respuestas": [
+        "La Diputación Permanente del Congreso será presidida por el Presidente del Senado, y la del Senado por el Presidente del Congreso.",
+        "La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras.",
+        "En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+        "Cada Cámara contará con una Diputación Permanente de al menos quince miembros, elegidos por sufragio directo de entre los parlamentarios de cada grupo."
+      ],
+      "correcta": 3,
+      "explicacion": "Mínimo de 21 miembros, en proporción a la importancia numérica de los grupos. La preside el Presidente de la Cámara respectiva y sigue actuando si las Cámaras están disueltas.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 3. Art. 78 CE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t02-028",
+      "pregunta": "¿Cuáles son las funciones que el artículo 66 de la Constitución Española de 1978 atribuye directamente a las Cortes Generales?",
+      "respuestas": [
+        "Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.",
+        "Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.",
+        "Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.",
+        "Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo."
+      ],
+      "correcta": 1,
+      "explicacion": "Las Cortes ejercen la potestad legislativa, aprueban los Presupuestos y controlan la acción del Gobierno. Los decretos-leyes los dicta el Gobierno.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 4. Art. 66.2 CE",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

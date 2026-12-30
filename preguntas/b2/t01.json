@@ -1,0 +1,440 @@
+{
+  "bloque": 2,
+  "tema": 1,
+  "titulo": "Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b2-t01-001",
+      "pregunta": "¿Qué registro contiene la dirección de la próxima instrucción que se va a ejecutar?",
+      "respuestas": [
+        "MAR",
+        "IR",
+        "PSW",
+        "PC"
+      ],
+      "correcta": 4,
+      "explicacion": "El PC apunta a la siguiente instrucción; el IR contiene la que se está ejecutando.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-002",
+      "pregunta": "¿Cuál es el rango de un entero de 8 bits en complemento a 2?",
+      "respuestas": [
+        "0 a 255",
+        "−128 a 127",
+        "−128 a 128",
+        "−127 a 127"
+      ],
+      "correcta": 2,
+      "explicacion": "El rango es de − 2^7 a 2^7 − 1. De − 127 a 127 sería el de signo y magnitud o complemento a 1.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 2",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-003",
+      "pregunta": "El número hexadecimal 3F equivale en decimal a:",
+      "respuestas": [
+        "64",
+        "63",
+        "315",
+        "53"
+      ],
+      "correcta": 2,
+      "explicacion": "3 · 16 + 15 = 63.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-004",
+      "pregunta": "En IEEE 754 de doble precisión, ¿cuántos bits ocupa el exponente?",
+      "respuestas": [
+        "8",
+        "10",
+        "15",
+        "11"
+      ],
+      "correcta": 4,
+      "explicacion": "Doble precisión: 1 de signo, 11 de exponente y 52 de mantisa. La simple usa 8.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 4",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-005",
+      "pregunta": "¿Cuántos bytes ocupa el símbolo del euro en UTF-8?",
+      "respuestas": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "correcta": 4,
+      "explicacion": "U+20AC está entre U+0800 y U+FFFF, que son 3 bytes.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 5",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-006",
+      "pregunta": "Según la taxonomía de Flynn, un procesador multinúcleo es:",
+      "respuestas": [
+        "MIMD",
+        "SIMD",
+        "SISD",
+        "MISD"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada núcleo ejecuta su flujo de instrucciones sobre sus datos.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-007",
+      "pregunta": "Un código con distancia mínima de Hamming 5 puede:",
+      "respuestas": [
+        "Detectar 4 errores y corregir 2",
+        "Detectar 4 errores y corregir 3",
+        "Detectar 5 errores y corregir 2",
+        "Detectar 2 errores y corregir 4"
+      ],
+      "correcta": 1,
+      "explicacion": "Detecta 5 − 1 = 4 y corrige ⌊4/2⌋ = 2.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 7",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-008",
+      "pregunta": "¿Qué característica es propia de la arquitectura Harvard?",
+      "respuestas": [
+        "Ausencia de unidad de control",
+        "Memoria única para datos e instrucciones",
+        "Memorias y buses separados para datos e instrucciones",
+        "Uso exclusivo de memoria virtual"
+      ],
+      "correcta": 3,
+      "explicacion": "La separación permite leer a la vez una instrucción y un dato.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-009",
+      "pregunta": "¿Qué política de escritura actualiza la memoria principal solo cuando se reemplaza la línea de caché?",
+      "respuestas": [
+        "Write-around",
+        "Write-back",
+        "Write-through",
+        "LRU"
+      ],
+      "correcta": 2,
+      "explicacion": "Write-through escribe siempre en ambas. LRU es una política de reemplazo, no de escritura.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-010",
+      "pregunta": "¿Cuántos contactos tiene un módulo DIMM DDR5?",
+      "respuestas": [
+        "288",
+        "262",
+        "240",
+        "260"
+      ],
+      "correcta": 1,
+      "explicacion": "Igual que DDR4, aunque son incompatibles. 262 son los contactos del SO-DIMM DDR5.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 10",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-011",
+      "pregunta": "¿Cuál es el tamaño máximo de disco direccionable con MBR y sectores de 512 bytes?",
+      "respuestas": [
+        "2 TiB",
+        "128 GiB",
+        "4 TiB",
+        "8 ZiB"
+      ],
+      "correcta": 1,
+      "explicacion": "MBR usa direcciones de sector de 32 bits: 2^32 × 512 B = 2 TiB.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 11",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-012",
+      "pregunta": "Un módulo DDR4-3200 tiene un ancho de banda máximo por canal de:",
+      "respuestas": [
+        "51,2 GB/s",
+        "3,2 GB/s",
+        "25,6 GB/s",
+        "12,8 GB/s"
+      ],
+      "correcta": 3,
+      "explicacion": "3 200 MT/s × 8 bytes = 25 600 MB/s. En doble canal serían 51,2 GB/s.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 12",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-013",
+      "pregunta": "¿Qué sistema de información está orientado a decisiones poco estructuradas mediante análisis interactivo?",
+      "respuestas": [
+        "TPS",
+        "OAS",
+        "MIS",
+        "DSS"
+      ],
+      "correcta": 4,
+      "explicacion": "El MIS da informes estructurados y periódicos; el DSS permite simular escenarios.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-014",
+      "pregunta": "¿Qué valor representa en IEEE 754 un exponente todo a unos con mantisa distinta de cero?",
+      "respuestas": [
+        "Infinito",
+        "NaN",
+        "Un número desnormalizado",
+        "Cero"
+      ],
+      "correcta": 2,
+      "explicacion": "Con mantisa cero sería infinito. Los desnormalizados tienen el exponente a ceros.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-015",
+      "pregunta": "¿Qué técnica de E/S permite transferir bloques entre un dispositivo y la memoria sin que la CPU mueva cada dato?",
+      "respuestas": [
+        "Segmentación",
+        "Interrupciones",
+        "Polling",
+        "DMA"
+      ],
+      "correcta": 4,
+      "explicacion": "El controlador de DMA hace la transferencia y avisa con una interrupción al terminar.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-016",
+      "pregunta": "¿Qué puerta lógica da 1 solo cuando sus dos entradas son distintas?",
+      "respuestas": [
+        "NOR",
+        "XOR",
+        "AND",
+        "XNOR"
+      ],
+      "correcta": 2,
+      "explicacion": "O exclusivo.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-017",
+      "pregunta": "Según De Morgan, el complemento de A + B es:",
+      "respuestas": [
+        "NOT A + NOT B",
+        "NOT (A · B)",
+        "NOT A · NOT B",
+        "A · B"
+      ],
+      "correcta": 3,
+      "explicacion": "La suma negada es el producto de los negados.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 17",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-018",
+      "pregunta": "Un cauce de 5 etapas sin esperas ejecuta 20 instrucciones en:",
+      "respuestas": [
+        "24 ciclos",
+        "25 ciclos",
+        "100 ciclos",
+        "20 ciclos"
+      ],
+      "correcta": 1,
+      "explicacion": "5 + 20 − 1 = 24.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-019",
+      "pregunta": "¿En qué correspondencia cada bloque de memoria solo puede ir a una línea de caché?",
+      "respuestas": [
+        "Directa",
+        "Virtual",
+        "Asociativa",
+        "Por conjuntos"
+      ],
+      "correcta": 1,
+      "explicacion": "La línea es el bloque módulo el número de líneas.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-020",
+      "pregunta": "¿Qué circuito es secuencial?",
+      "respuestas": [
+        "Multiplexor",
+        "Sumador",
+        "Biestable D",
+        "Decodificador"
+      ],
+      "correcta": 3,
+      "explicacion": "Guarda un bit; los demás son combinacionales.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 20",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-021",
+      "pregunta": "Una caché de 16 KiB con líneas de 64 bytes y 4 vías tiene:",
+      "respuestas": [
+        "32 conjuntos",
+        "128 conjuntos",
+        "64 conjuntos",
+        "256 conjuntos"
+      ],
+      "correcta": 3,
+      "explicacion": "16 384/64 = 256 líneas; 256/4 = 64.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 21",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-022",
+      "pregunta": "Un equipo pierde la fecha y la hora al desenchufarlo. ¿Qué se cambia?",
+      "respuestas": [
+        "La memoria RAM",
+        "La pila de la placa",
+        "La fuente",
+        "El disco"
+      ],
+      "correcta": 2,
+      "explicacion": "Alimenta el reloj de tiempo real.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 22",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-023",
+      "pregunta": "Un salto mal predicho en un procesador segmentado es un riesgo:",
+      "respuestas": [
+        "De datos",
+        "De control",
+        "Estructural",
+        "De memoria"
+      ],
+      "correcta": 2,
+      "explicacion": "Se vacía el cauce y se pierden ciclos.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 23",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-024",
+      "pregunta": "Un programa ejecuta 4 · 10^9 instrucciones con CPI 1,5 a 2 GHz. Tarda:",
+      "respuestas": [
+        "3 s",
+        "12 s",
+        "6 s",
+        "1,5 s"
+      ],
+      "correcta": 1,
+      "explicacion": "4 · 10^9 · 1,5 / (2 · 10^9) = 3 s.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-025",
+      "pregunta": "El protocolo MESI se ocupa de:",
+      "respuestas": [
+        "La paginación",
+        "La corrección de errores",
+        "La coherencia de cachés",
+        "El arranque"
+      ],
+      "correcta": 3,
+      "explicacion": "Entre los distintos núcleos.",
+      "fuente": "Apuntes TAI 2026, bloque II, tema 1, test, pregunta 25",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b2-t01-026",
+      "pregunta": "¿Qué nivel de caché está integrado físicamente dentro del núcleo del procesador, es el más rápido y tiene la menor capacidad de almacenamiento?",
+      "respuestas": [
+        "Caché L3.",
+        "Caché L4.",
+        "Caché L1.",
+        "Caché L2."
+      ],
+      "correcta": 3,
+      "explicacion": "La L1 está dentro del núcleo y es la más rápida y pequeña. La L3 suele ser compartida entre núcleos.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 23. Concepto de jerarquía de memoria",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b2-t01-027",
+      "pregunta": "En relación con los componentes de un ordenador, ¿cuál es la función principal del bus del sistema?",
+      "respuestas": [
+        "Ejecutar las instrucciones del sistema almacenadas en memoria.",
+        "Suministrar energía eléctrica del sistema a todos los componentes del ordenador.",
+        "Almacenar de forma permanente el sistema operativo y los datos del usuario.",
+        "Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos."
+      ],
+      "correcta": 4,
+      "explicacion": "El bus del sistema se compone de buses de datos, de direcciones y de control.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 24. Concepto de arquitectura de computadores",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

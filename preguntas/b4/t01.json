@@ -1,0 +1,456 @@
+{
+  "bloque": 4,
+  "tema": 1,
+  "titulo": "Administración del sistema operativo y software de base. Actualización, mantenimiento y reparación del sistema operativo",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b4-t01-001",
+      "pregunta": "¿Qué herramienta prepara una instalación de Windows para clonarla?",
+      "respuestas": [
+        "DISM",
+        "Sysprep",
+        "Robocopy",
+        "Bcdedit"
+      ],
+      "correcta": 2,
+      "explicacion": "Elimina los identificadores propios del equipo.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-002",
+      "pregunta": "¿En qué orden se crean los elementos de LVM?",
+      "respuestas": [
+        "VG, PV, LV",
+        "LV, VG, PV",
+        "PV, LV, VG",
+        "PV, VG, LV"
+      ],
+      "correcta": 4,
+      "explicacion": "Discos, grupo y volúmenes.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-003",
+      "pregunta": "¿Qué orden de Debian actualiza solo la lista de paquetes disponibles?",
+      "respuestas": [
+        "dpkg -i",
+        "apt upgrade",
+        "apt install",
+        "apt update"
+      ],
+      "correcta": 4,
+      "explicacion": "upgrade instala las versiones nuevas.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-004",
+      "pregunta": "¿Qué gravedad de syslog es la más alta?",
+      "respuestas": [
+        "0",
+        "1",
+        "4",
+        "7"
+      ],
+      "correcta": 1,
+      "explicacion": "0 es emergencia; 7, depuración.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-005",
+      "pregunta": "Si sfc /scannow no puede reparar ficheros, el paso siguiente es:",
+      "respuestas": [
+        "DISM /Online /Cleanup-Image /RestoreHealth",
+        "bootrec /fixmbr",
+        "Formatear",
+        "chkdsk /f"
+      ],
+      "correcta": 1,
+      "explicacion": "Repara el almacén del que se surte sfc.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 5",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-006",
+      "pregunta": "¿Qué identificador de evento indica un inicio de sesión fallido?",
+      "respuestas": [
+        "4720",
+        "4624",
+        "4625",
+        "1102"
+      ],
+      "correcta": 3,
+      "explicacion": "4624 es correcto y 4720, cuenta creada.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-007",
+      "pregunta": "¿Qué fichero define los montajes permanentes en Linux?",
+      "respuestas": [
+        "/etc/mtab",
+        "/etc/fstab",
+        "/proc/mounts",
+        "/etc/passwd"
+      ],
+      "correcta": 2,
+      "explicacion": "/proc/mounts muestra los actuales.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 7",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-008",
+      "pregunta": "Tras modificar una unidad de systemd hay que ejecutar:",
+      "respuestas": [
+        "journalctl -b",
+        "systemctl enable",
+        "systemctl daemon-reload",
+        "systemctl reboot"
+      ],
+      "correcta": 3,
+      "explicacion": "Para que systemd relea los ficheros.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-009",
+      "pregunta": "¿Qué herramienta de configuración funciona sin agente, por SSH?",
+      "respuestas": [
+        "Puppet",
+        "Chef",
+        "Ansible",
+        "Configuration Manager"
+      ],
+      "correcta": 3,
+      "explicacion": "Solo necesita SSH y Python en el destino.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-010",
+      "pregunta": "¿Qué sistema de ficheros NO se puede reducir?",
+      "respuestas": [
+        "ext3",
+        "XFS",
+        "Btrfs",
+        "ext4"
+      ],
+      "correcta": 2,
+      "explicacion": "Solo admite ampliación.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 10",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-011",
+      "pregunta": "¿Qué protocolo permite arrancar un equipo desde la red para instalarlo?",
+      "respuestas": [
+        "NTP",
+        "SNMP",
+        "LDAP",
+        "PXE"
+      ],
+      "correcta": 4,
+      "explicacion": "Con DHCP y TFTP o HTTP.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 11",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-012",
+      "pregunta": "En top, un valor alto de wa indica:",
+      "respuestas": [
+        "Muchos usuarios",
+        "Falta de memoria caché",
+        "Espera de entrada y salida",
+        "Exceso de cálculo"
+      ],
+      "correcta": 3,
+      "explicacion": "I/O wait.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 12",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-013",
+      "pregunta": "¿Qué modo de SELinux registra las infracciones sin bloquearlas?",
+      "respuestas": [
+        "Disabled",
+        "Targeted",
+        "Permissive",
+        "Enforcing"
+      ],
+      "correcta": 3,
+      "explicacion": "Enforcing bloquea.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-014",
+      "pregunta": "Con 8 núcleos, ¿qué carga media indica que toda la CPU está ocupada sin cola?",
+      "respuestas": [
+        "1",
+        "80",
+        "8",
+        "4"
+      ],
+      "correcta": 3,
+      "explicacion": "Un proceso por núcleo.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 14",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-015",
+      "pregunta": "¿Qué orden indica a qué paquete pertenece un fichero en Red Hat?",
+      "respuestas": [
+        "rpm -qf",
+        "dnf search",
+        "rpm -ql",
+        "rpm -qa"
+      ],
+      "correcta": 1,
+      "explicacion": "-ql lista los ficheros del paquete.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-016",
+      "pregunta": "¿Qué día publica Microsoft sus actualizaciones de seguridad mensuales?",
+      "respuestas": [
+        "El día 15",
+        "El primer lunes",
+        "El último viernes",
+        "El segundo martes"
+      ],
+      "correcta": 4,
+      "explicacion": "El llamado Patch Tuesday.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 16",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-017",
+      "pregunta": "¿Qué orden de PowerShell o consola recrea los ficheros de arranque de la ESP?",
+      "respuestas": [
+        "diskpart clean",
+        "sfc",
+        "gpupdate",
+        "bcdboot"
+      ],
+      "correcta": 4,
+      "explicacion": "Copia los ficheros y crea la BCD.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 17",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-018",
+      "pregunta": "En una dependencia de systemd, After= establece:",
+      "respuestas": [
+        "Solo el orden de inicio",
+        "Que ambas fallen juntas",
+        "Que una sustituya a otra",
+        "Permisos de ejecución"
+      ],
+      "correcta": 1,
+      "explicacion": "La dependencia la crean Requires o Wants.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-019",
+      "pregunta": "¿Qué hace set -e al principio de un script de Bash?",
+      "respuestas": [
+        "Lo ejecuta como root",
+        "Termina el script si una orden falla",
+        "Exporta las variables",
+        "Muestra cada orden"
+      ],
+      "correcta": 2,
+      "explicacion": "Mostrar cada orden es set -x.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-020",
+      "pregunta": "fsck debe ejecutarse sobre un sistema de ficheros:",
+      "respuestas": [
+        "Cifrado",
+        "Desmontado",
+        "Compartido por red",
+        "Montado con escritura"
+      ],
+      "correcta": 2,
+      "explicacion": "Repararlo montado puede dañarlo más.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-021",
+      "pregunta": "¿Qué orden muestra el diario del arranque anterior?",
+      "respuestas": [
+        "journalctl -b -1",
+        "last -x",
+        "dmesg -w",
+        "journalctl -f"
+      ],
+      "correcta": 1,
+      "explicacion": "-b sin número es el actual.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 21",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-022",
+      "pregunta": "Una actualización que incluye todas las anteriores se denomina:",
+      "respuestas": [
+        "Opcional",
+        "De características",
+        "Hotfix",
+        "Acumulativa"
+      ],
+      "correcta": 4,
+      "explicacion": "Basta instalar la última.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-023",
+      "pregunta": "¿Qué puerto usa WSUS por defecto con HTTP?",
+      "respuestas": [
+        "445",
+        "8530",
+        "8080",
+        "3389"
+      ],
+      "correcta": 2,
+      "explicacion": "8531 con HTTPS.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 23",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-024",
+      "pregunta": "¿Qué límite de cuota puede superarse durante un periodo de gracia?",
+      "respuestas": [
+        "El duro",
+        "Ninguno",
+        "El blando",
+        "Ambos"
+      ],
+      "correcta": 3,
+      "explicacion": "El duro no se puede superar nunca.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-025",
+      "pregunta": "Las tareas de Ansible son idempotentes. Esto significa que:",
+      "respuestas": [
+        "Repetirlas no cambia un sistema que ya cumple el estado",
+        "Se ejecutan en paralelo",
+        "No necesitan contraseña",
+        "Se deshacen solas"
+      ],
+      "correcta": 1,
+      "explicacion": "Describen un estado, no una acción.",
+      "fuente": "Apuntes TAI 2026, bloque IV, tema 1, test, pregunta 25",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b4-t01-026",
+      "pregunta": "En Linux, para ver en tiempo real el contenido de un fichero de registro a medida que crece, se puede usar el comando:",
+      "respuestas": [
+        "tail -r",
+        "tail -w",
+        "tail -u",
+        "tail -f"
+      ],
+      "correcta": 4,
+      "explicacion": "La f es de follow: sigue mostrando lo que se añade al fichero.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 60. Manual de tail",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t01-027",
+      "pregunta": "Una tarea en el Crontab de Linux con la especificación de tiempo 0 5 8 11 * se ejecutará:",
+      "respuestas": [
+        "A las 00:05 del día 8 de noviembre.",
+        "A las 05:00 del día 8 de noviembre.",
+        "A las 05:00 del día 11 de agosto.",
+        "A las 00:05 del día 11 de agosto."
+      ],
+      "correcta": 2,
+      "explicacion": "El orden es minuto, hora, día del mes, mes y día de la semana: minuto 0, hora 5, día 8, mes 11.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 61. Manual de crontab",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b4-t01-028",
+      "pregunta": "Al administrar la seguridad de usuarios en Windows Server, ¿qué objeto de Directorio Activo (AD) permite aplicar políticas de contraseña diferentes a usuarios o grupos específicos dentro de un mismo dominio?",
+      "respuestas": [
+        "Password Settings Object (PSO).",
+        "Group Policy Container (GPC).",
+        "Account Lockout Controller (ALC).",
+        "Fine-Grained Schema Object (FGSO)."
+      ],
+      "correcta": 1,
+      "explicacion": "Las directivas de contraseña específicas se definen con objetos PSO, que se aplican a usuarios o grupos globales.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 66. Documentación de Active Directory",
+      "dificultad": "difícil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

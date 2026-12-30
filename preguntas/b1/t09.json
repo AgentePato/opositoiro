@@ -1,0 +1,440 @@
+{
+  "bloque": 1,
+  "tema": 9,
+  "titulo": "Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas, canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b1-t09-001",
+      "pregunta": "¿Quién responde de la integridad, veracidad y actualización de una sede electrónica?",
+      "respuestas": [
+        "El proveedor de alojamiento",
+        "El ciudadano",
+        "Su titular",
+        "El CCN"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 38.2 de la Ley 40/2015.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 1",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-002",
+      "pregunta": "¿Qué red interconecta las Administraciones públicas españolas?",
+      "respuestas": [
+        "Red SARA",
+        "Internet 2",
+        "ESPANIX",
+        "RedIRIS"
+      ],
+      "correcta": 1,
+      "explicacion": "RedIRIS es la red académica.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 2",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-003",
+      "pregunta": "¿Qué sistema intercambia asientos registrales entre Administraciones?",
+      "respuestas": [
+        "TS@",
+        "SIR",
+        "PID",
+        "SIA"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la norma SICRES.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 3",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-004",
+      "pregunta": "¿Qué servicio usan los empleados públicos para autenticarse con un único inicio de sesión?",
+      "respuestas": [
+        "Cl@ve Firma",
+        "Apoder@",
+        "VALIDe",
+        "Autentica"
+      ],
+      "correcta": 4,
+      "explicacion": "Apoder@ es de apoderamientos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 4",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-005",
+      "pregunta": "La DEHú es:",
+      "respuestas": [
+        "El lugar donde el destinatario accede a sus notificaciones",
+        "Una red de comunicaciones",
+        "Un archivo definitivo",
+        "Un registro de facturas"
+      ],
+      "correcta": 1,
+      "explicacion": "Notific@ es la plataforma que las distribuye.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-006",
+      "pregunta": "¿Qué directorio asigna un código a cada unidad orgánica?",
+      "respuestas": [
+        "CISE",
+        "CTT",
+        "DIR3",
+        "SIA"
+      ],
+      "correcta": 3,
+      "explicacion": "El SIA es de procedimientos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-007",
+      "pregunta": "FACe es el punto general de entrada de:",
+      "respuestas": [
+        "Quejas",
+        "Facturas electrónicas",
+        "Apoderamientos",
+        "Recursos"
+      ],
+      "correcta": 2,
+      "explicacion": "Formato Facturae.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 7",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-008",
+      "pregunta": "¿Qué dirección tiene el Punto de Acceso General de la AGE?",
+      "respuestas": [
+        "administracion.gob.es",
+        "sede.gob.es",
+        "red.es",
+        "ciudadano.es"
+      ],
+      "correcta": 1,
+      "explicacion": "Gestionado por el ministerio competente en función pública y digital.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-009",
+      "pregunta": "El protocolo usado en la Plataforma de Intermediación de Datos es:",
+      "respuestas": [
+        "Facturae",
+        "SCSP",
+        "LDAP",
+        "SICRES"
+      ],
+      "correcta": 2,
+      "explicacion": "SICRES es de registros.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-010",
+      "pregunta": "La sede electrónica de la AGE se identifica mediante:",
+      "respuestas": [
+        "Un certificado cualificado de autenticación de sitio web",
+        "Una contraseña",
+        "Un sello de tiempo",
+        "El logotipo"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 38.6 de la Ley 40/2015.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 10",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-011",
+      "pregunta": "¿Qué herramienta gestiona los expedientes electrónicos vivos conforme al ENI?",
+      "respuestas": [
+        "FACe",
+        "InSide",
+        "ORVE",
+        "Archive"
+      ],
+      "correcta": 2,
+      "explicacion": "Archive guarda los cerrados.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-012",
+      "pregunta": "¿Qué real decreto aprueba el Estatuto de la Agencia Estatal de Administración Digital?",
+      "respuestas": [
+        "1118/2024",
+        "806/2014",
+        "311/2022",
+        "203/2021"
+      ],
+      "correcta": 1,
+      "explicacion": "De 5 de noviembre de 2024.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-013",
+      "pregunta": "El teléfono de información de la Administración General del Estado es el:",
+      "respuestas": [
+        "017",
+        "016",
+        "112",
+        "060"
+      ],
+      "correcta": 4,
+      "explicacion": "017 es el de ciberseguridad de INCIBE.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-014",
+      "pregunta": "Notific@ es:",
+      "respuestas": [
+        "Una sede",
+        "El buzón del ciudadano",
+        "Un servicio postal",
+        "La plataforma que distribuye las notificaciones de los organismos"
+      ],
+      "correcta": 4,
+      "explicacion": "Decide DEHú, sede, Carpeta o papel.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 14",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-015",
+      "pregunta": "¿Qué sistema recoge el inventario de procedimientos administrativos?",
+      "respuestas": [
+        "SARA",
+        "SIR",
+        "SIA",
+        "SIM"
+      ],
+      "correcta": 3,
+      "explicacion": "Cada uno tiene un código.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 15",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-016",
+      "pregunta": "¿Qué órgano ministerial impulsa la administración digital en cada departamento?",
+      "respuestas": [
+        "CMAD",
+        "CETIC",
+        "AESIA",
+        "CDTIC"
+      ],
+      "correcta": 1,
+      "explicacion": "La preside la Subsecretaría.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 16",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-017",
+      "pregunta": "El Centro de Transferencia de Tecnología sirve para:",
+      "respuestas": [
+        "Comprar equipos",
+        "Formar opositores",
+        "Validar firmas",
+        "Reutilizar aplicaciones entre Administraciones"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículos 157 y 158 de la Ley 40/2015.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 17",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-018",
+      "pregunta": "El registro de Cl@ve hecho presencialmente en una oficina es de nivel:",
+      "respuestas": [
+        "Bajo",
+        "Básico",
+        "Avanzado",
+        "Provisional"
+      ],
+      "correcta": 3,
+      "explicacion": "Da acceso a todos los servicios y a Cl@ve Firma.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-019",
+      "pregunta": "¿Qué sistema permite inscribir la representación otorgada a otra persona?",
+      "respuestas": [
+        "Autentica",
+        "TS@",
+        "GEISER",
+        "Apoder@"
+      ],
+      "correcta": 4,
+      "explicacion": "Registro Electrónico de Apoderamientos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-020",
+      "pregunta": "La Red SARA se conecta con las instituciones europeas mediante:",
+      "respuestas": [
+        "Géant",
+        "SWIFT",
+        "Eduroam",
+        "TESTA"
+      ],
+      "correcta": 4,
+      "explicacion": "Red transeuropea entre Administraciones.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 20",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-021",
+      "pregunta": "ORVE lo utilizan principalmente:",
+      "respuestas": [
+        "Los ciudadanos",
+        "Las empresas",
+        "Las entidades locales",
+        "Los tribunales"
+      ],
+      "correcta": 3,
+      "explicacion": "Los organismos de la AGE usan GEISER.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 21",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-022",
+      "pregunta": "¿Qué servicio común ofrece sellado de tiempo?",
+      "respuestas": [
+        "VALIDe",
+        "SIM",
+        "TS@",
+        "@firma"
+      ],
+      "correcta": 3,
+      "explicacion": "Prueba la existencia de datos en un momento.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 22",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-023",
+      "pregunta": "El registro electrónico debe estar accesible desde:",
+      "respuestas": [
+        "Un correo electrónico",
+        "La sede electrónica",
+        "Las redes sociales",
+        "La intranet"
+      ],
+      "correcta": 2,
+      "explicacion": "Es uno de sus servicios mínimos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-024",
+      "pregunta": "El sistema que permite al ciudadano ver en un solo sitio expedientes, citas y notificaciones es:",
+      "respuestas": [
+        "InSide",
+        "SIA",
+        "Mi Carpeta Ciudadana",
+        "Port@firmas"
+      ],
+      "correcta": 3,
+      "explicacion": "Web y aplicación móvil.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-025",
+      "pregunta": "Antes de desarrollar una aplicación, una Administración debe:",
+      "respuestas": [
+        "Consultar el directorio de aplicaciones reutilizables",
+        "Pedir permiso al Congreso",
+        "Convocar un referéndum",
+        "Contratar una auditoría"
+      ],
+      "correcta": 1,
+      "explicacion": "Para reutilizar si existe una solución adecuada.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 9, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-026",
+      "pregunta": "La Agencia Estatal de Administración Digital está adscrita al ministerio competente en:",
+      "respuestas": [
+        "Interior",
+        "Transformación Digital y Función Pública",
+        "Hacienda",
+        "Presidencia"
+      ],
+      "correcta": 2,
+      "explicacion": "RD 1118/2024.",
+      "fuente": "Apuntes TAI 2026, simulacro del bloque I, pregunta 24",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t09-027",
+      "pregunta": "¿Cuál de los siguientes NO es uno de los servicios de la Plataforma de Intermediación de Datos?",
+      "respuestas": [
+        "Consulta de datos de identidad.",
+        "Consulta de datos de patrimonio.",
+        "Consulta de situación actual de prestaciones por desempleo.",
+        "Consulta de títulos no universitarios por documentación."
+      ],
+      "correcta": 2,
+      "explicacion": "La Plataforma de Intermediación ofrece, entre otros, identidad, desempleo y títulos. No tiene un servicio de consulta de patrimonio.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 21. Catálogo de servicios de la Plataforma de Intermediación de Datos",
+      "dificultad": "media",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

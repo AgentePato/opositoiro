@@ -1,0 +1,440 @@
+{
+  "bloque": 1,
+  "tema": 7,
+  "titulo": "La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b1-t07-001",
+      "pregunta": "¿Desde qué fecha se aplica el RGPD?",
+      "respuestas": [
+        "1 de enero de 2020",
+        "25 de mayo de 2018",
+        "5 de diciembre de 2018",
+        "25 de mayo de 2016"
+      ],
+      "correcta": 2,
+      "explicacion": "Entró en vigor en 2016 y se aplica desde 2018.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-002",
+      "pregunta": "La edad para consentir el tratamiento de datos en España es de:",
+      "respuestas": [
+        "16 años",
+        "14 años",
+        "13 años",
+        "18 años"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 7. El proyecto que la subía a 16 decayó.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-003",
+      "pregunta": "El plazo máximo para notificar una brecha a la autoridad de control es de:",
+      "respuestas": [
+        "96 horas",
+        "24 horas",
+        "1 mes",
+        "72 horas"
+      ],
+      "correcta": 4,
+      "explicacion": "Las 96 horas son una propuesta.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-004",
+      "pregunta": "Quien determina los fines y medios del tratamiento es:",
+      "respuestas": [
+        "El responsable",
+        "El destinatario",
+        "El delegado",
+        "El encargado"
+      ],
+      "correcta": 1,
+      "explicacion": "El encargado actúa por su cuenta.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-005",
+      "pregunta": "¿Qué base NO pueden invocar las autoridades públicas en el ejercicio de sus funciones?",
+      "respuestas": [
+        "Interés público",
+        "Interés vital",
+        "Interés legítimo",
+        "Obligación legal"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 6.1, último párrafo.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 5",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-006",
+      "pregunta": "El plazo general para atender un derecho es de:",
+      "respuestas": [
+        "15 días",
+        "1 mes",
+        "3 meses",
+        "10 días"
+      ],
+      "correcta": 2,
+      "explicacion": "Ampliable otros dos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-007",
+      "pregunta": "Los datos seudonimizados:",
+      "respuestas": [
+        "Están prohibidos",
+        "Son datos personales",
+        "Quedan fuera del RGPD",
+        "Son siempre de categoría especial"
+      ],
+      "correcta": 2,
+      "explicacion": "Pueden atribuirse con información adicional.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 7",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-008",
+      "pregunta": "La multa máxima por vulnerar los principios del tratamiento es de:",
+      "respuestas": [
+        "600 000 euros",
+        "10 millones o 2 %",
+        "35 millones o 7 %",
+        "20 millones o 4 %"
+      ],
+      "correcta": 4,
+      "explicacion": "10 millones o 2 % es para otras obligaciones.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-009",
+      "pregunta": "¿Es obligatorio el Delegado de Protección de Datos en un ayuntamiento?",
+      "respuestas": [
+        "Solo con más de 50 000 habitantes",
+        "Solo si trata datos de salud",
+        "Sí",
+        "No"
+      ],
+      "correcta": 3,
+      "explicacion": "En todas las autoridades y organismos públicos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 9",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-010",
+      "pregunta": "La desconexión digital se reconoce en el artículo de la LO 3/2018:",
+      "respuestas": [
+        "88",
+        "96",
+        "79",
+        "93"
+      ],
+      "correcta": 1,
+      "explicacion": "El 96 es el testamento digital.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 10",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-011",
+      "pregunta": "¿Cuál es una práctica de IA prohibida?",
+      "respuestas": [
+        "Un asistente conversacional",
+        "La clasificación de documentos",
+        "Un filtro de spam",
+        "La puntuación social"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 5.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-012",
+      "pregunta": "La AESIA tiene su sede en:",
+      "respuestas": [
+        "León",
+        "Madrid",
+        "A Coruña",
+        "Málaga"
+      ],
+      "correcta": 3,
+      "explicacion": "RD 729/2023.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 12",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-013",
+      "pregunta": "Los requisitos para los sistemas de alto riesgo del anexo III se aplican desde el:",
+      "respuestas": [
+        "2 de agosto de 2026",
+        "2 de febrero de 2025",
+        "2 de diciembre de 2027",
+        "2 de agosto de 2028"
+      ],
+      "correcta": 3,
+      "explicacion": "Fecha aplazada por el Reglamento 2026/1744.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 13",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-014",
+      "pregunta": "El derecho a la portabilidad se aplica cuando la base es:",
+      "respuestas": [
+        "El consentimiento o un contrato",
+        "El interés público",
+        "Cualquiera",
+        "Una obligación legal"
+      ],
+      "correcta": 1,
+      "explicacion": "Y el tratamiento es automatizado.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-015",
+      "pregunta": "La evaluación de impacto debe realizarse:",
+      "respuestas": [
+        "Después de una brecha",
+        "Cada mes",
+        "Solo en empresas privadas",
+        "Antes de un tratamiento de alto riesgo"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 35.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-016",
+      "pregunta": "¿Qué consentimiento es válido?",
+      "respuestas": [
+        "Silencio",
+        "Casilla premarcada",
+        "Marcar una casilla vacía",
+        "Seguir navegando"
+      ],
+      "correcta": 3,
+      "explicacion": "Exige una clara acción afirmativa.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-017",
+      "pregunta": "Un sistema de IA que ordena candidatos a un empleo es de riesgo:",
+      "respuestas": [
+        "Alto",
+        "Limitado",
+        "Mínimo",
+        "Inaceptable"
+      ],
+      "correcta": 1,
+      "explicacion": "Empleo figura en el anexo III.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 17",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-018",
+      "pregunta": "Si una Administración infringe el RGPD, la AEPD:",
+      "respuestas": [
+        "Declara la infracción y ordena medidas",
+        "Cierra el servicio",
+        "Le impone una multa de 20 millones",
+        "No puede actuar"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 77 de la LOPDGDD.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-019",
+      "pregunta": "¿Qué dato pertenece a las categorías especiales?",
+      "respuestas": [
+        "El número de teléfono",
+        "La afiliación sindical",
+        "El domicilio",
+        "El sueldo"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 9.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-020",
+      "pregunta": "La organización que usa bajo su autoridad un sistema de IA de otro es:",
+      "respuestas": [
+        "Proveedor",
+        "Responsable del despliegue",
+        "Distribuidor",
+        "Importador"
+      ],
+      "correcta": 2,
+      "explicacion": "Papel habitual de una Administración.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-021",
+      "pregunta": "El derecho al olvido en buscadores supone:",
+      "respuestas": [
+        "Multar al buscador",
+        "Borrar la página original",
+        "Cerrar la web",
+        "Retirar el enlace en búsquedas por el nombre"
+      ],
+      "correcta": 4,
+      "explicacion": "La página de origen sigue existiendo.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 21",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-022",
+      "pregunta": "El contrato con quien trata datos por cuenta de otro se regula en el artículo del RGPD:",
+      "respuestas": [
+        "17",
+        "35",
+        "6",
+        "28"
+      ],
+      "correcta": 4,
+      "explicacion": "Encargado del tratamiento.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-023",
+      "pregunta": "La obligación de avisar de que se habla con una IA corresponde al riesgo:",
+      "respuestas": [
+        "Limitado",
+        "Mínimo",
+        "Inaceptable",
+        "Alto"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 50.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-024",
+      "pregunta": "Tras suprimir un dato, la LO 3/2018 obliga a:",
+      "respuestas": [
+        "Cifrarlo para siempre",
+        "Enviarlo a la AEPD",
+        "Bloquearlo durante el plazo de prescripción",
+        "Publicarlo"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 32.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-025",
+      "pregunta": "¿Qué principio obliga a recoger solo los datos necesarios?",
+      "respuestas": [
+        "Minimización",
+        "Portabilidad",
+        "Exactitud",
+        "Licitud"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 5.1.c).",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 7, test, pregunta 25",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t07-026",
+      "pregunta": "De conformidad con el artículo 96 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿a qué hace referencia el derecho al testamento digital?",
+      "respuestas": [
+        "A la supresión automática y obligatoria de los datos personales del fallecido.",
+        "A la transmisión automática de activos financieros digitales de personas fallecidas.",
+        "Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.",
+        "A la herencia de dispositivos digitales físicos del fallecido."
+      ],
+      "correcta": 3,
+      "explicacion": "Regula el acceso a los contenidos de las personas fallecidas gestionados por prestadores de servicios de la sociedad de la información.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 15. Art. 96 de la LO 3/2018",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t07-027",
+      "pregunta": "Según el artículo 79 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuándo son aplicables los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales:",
+      "respuestas": [
+        "Son aplicables en Internet únicamente cuando exista tratamiento de datos personales.",
+        "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.",
+        "Se aplican en Internet solo si así lo establece un desarrollo reglamentario posterior.",
+        "Solo son aplicables fuera de Internet."
+      ],
+      "correcta": 2,
+      "explicacion": "Los derechos son plenamente aplicables en Internet y los prestadores deben contribuir a garantizarlos.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 16. Art. 79 de la LO 3/2018",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

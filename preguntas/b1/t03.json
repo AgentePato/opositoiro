@@ -1,0 +1,472 @@
+{
+  "bloque": 1,
+  "tema": 3,
+  "titulo": "El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b1-t03-001",
+      "pregunta": "¿Qué mayoría se exige en la primera votación de investidura?",
+      "respuestas": [
+        "3/5",
+        "Absoluta",
+        "2/3",
+        "Simple"
+      ],
+      "correcta": 2,
+      "explicacion": "176 de 350.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 1",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-002",
+      "pregunta": "¿Cuánto tiempo pasa entre la primera y la segunda votación de investidura?",
+      "respuestas": [
+        "5 días",
+        "72 horas",
+        "48 horas",
+        "24 horas"
+      ],
+      "correcta": 3,
+      "explicacion": "En ella basta la mayoría simple.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 2",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-003",
+      "pregunta": "¿Quién NO es miembro del Gobierno?",
+      "respuestas": [
+        "Un Secretario de Estado",
+        "Un Vicepresidente",
+        "El Presidente",
+        "Un Ministro"
+      ],
+      "correcta": 1,
+      "explicacion": "Es órgano superior de la Administración, no miembro del Gobierno.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 3",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-004",
+      "pregunta": "La moción de censura debe proponerla al menos:",
+      "respuestas": [
+        "50 diputados",
+        "La mayoría absoluta",
+        "Una quinta parte de los diputados",
+        "La décima parte de los diputados"
+      ],
+      "correcta": 4,
+      "explicacion": "35 diputados.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 4",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-005",
+      "pregunta": "La cuestión de confianza se entiende otorgada con:",
+      "respuestas": [
+        "Mayoría simple",
+        "2/3",
+        "Mayoría absoluta",
+        "3/5"
+      ],
+      "correcta": 1,
+      "explicacion": "La censura exige la absoluta.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-006",
+      "pregunta": "El Gobierno responde solidariamente de su gestión política ante:",
+      "respuestas": [
+        "El Rey",
+        "El Congreso",
+        "El Senado",
+        "Las Cortes Generales"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 108.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 6",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-007",
+      "pregunta": "¿Qué ocurre si en dos meses desde la primera votación nadie es investido?",
+      "respuestas": [
+        "Se nombra al más votado",
+        "El Rey disuelve ambas Cámaras",
+        "Gobierna el Senado",
+        "Se prorroga el plazo"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 99.5.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 7",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-008",
+      "pregunta": "¿Quién crea y suprime los ministerios?",
+      "respuestas": [
+        "El Consejo de Ministros por orden",
+        "Las Cortes por ley",
+        "El Presidente del Gobierno por real decreto",
+        "El Consejo de Estado"
+      ],
+      "correcta": 3,
+      "explicacion": "Ley 50/1997, artículo 2.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 8",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-009",
+      "pregunta": "El Gobierno en funciones NO puede:",
+      "respuestas": [
+        "Reunirse",
+        "Atender asuntos urgentes",
+        "Facilitar el traspaso",
+        "Presentar proyectos de ley"
+      ],
+      "correcta": 4,
+      "explicacion": "Ni el de Presupuestos.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 9",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-010",
+      "pregunta": "Las deliberaciones del Consejo de Ministros son:",
+      "respuestas": [
+        "Públicas",
+        "Públicas salvo acuerdo",
+        "Reservadas durante un año",
+        "Secretas"
+      ],
+      "correcta": 4,
+      "explicacion": "Los acuerdos sí se difunden.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 10",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-011",
+      "pregunta": "El supremo órgano consultivo del Gobierno es:",
+      "respuestas": [
+        "La Abogacía del Estado",
+        "El Tribunal de Cuentas",
+        "El Consejo Económico y Social",
+        "El Consejo de Estado"
+      ],
+      "correcta": 4,
+      "explicacion": "Artículo 107.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-012",
+      "pregunta": "Transferir titularidad y ejercicio a un órgano inferior de la misma Administración es:",
+      "respuestas": [
+        "Descentralización",
+        "Desconcentración",
+        "Avocación",
+        "Delegación"
+      ],
+      "correcta": 2,
+      "explicacion": "La descentralización es a otra persona jurídica.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 12",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-013",
+      "pregunta": "La moción de censura no puede votarse hasta que transcurran:",
+      "respuestas": [
+        "7 días",
+        "5 días",
+        "15 días",
+        "2 días"
+      ],
+      "correcta": 2,
+      "explicacion": "En los dos primeros días caben alternativas.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 13",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-014",
+      "pregunta": "¿Cuál es un órgano superior de la Administración General del Estado?",
+      "respuestas": [
+        "Secretario de Estado",
+        "Director General",
+        "Subsecretario",
+        "Subdirector General"
+      ],
+      "correcta": 1,
+      "explicacion": "Junto con los Ministros.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-015",
+      "pregunta": "La disolución anticipada NO puede proponerse:",
+      "respuestas": [
+        "Sin acuerdo del Senado",
+        "Cuando esté en trámite una moción de censura",
+        "En período extraordinario",
+        "En el segundo año"
+      ],
+      "correcta": 2,
+      "explicacion": "Artículo 115.2.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 15",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-016",
+      "pregunta": "La potestad reglamentaria corresponde a:",
+      "respuestas": [
+        "El Gobierno",
+        "El Rey",
+        "El Congreso",
+        "Las Cortes"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 97.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-017",
+      "pregunta": "¿Quién refrenda la disolución del artículo 99.5?",
+      "respuestas": [
+        "El Presidente del Senado",
+        "El Presidente del Gobierno",
+        "El Ministro de Justicia",
+        "El Presidente del Congreso"
+      ],
+      "correcta": 4,
+      "explicacion": "Igual que el nombramiento del Presidente.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 17",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-018",
+      "pregunta": "La acusación por traición a un miembro del Gobierno requiere la iniciativa de:",
+      "respuestas": [
+        "Una cuarta parte del Congreso",
+        "Una décima parte del Congreso",
+        "El Fiscal General",
+        "El Senado"
+      ],
+      "correcta": 1,
+      "explicacion": "Y aprobación por mayoría absoluta.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 18",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-019",
+      "pregunta": "Los Delegados del Gobierno tienen rango de:",
+      "respuestas": [
+        "Subsecretario",
+        "Secretario de Estado",
+        "Director General",
+        "Ministro"
+      ],
+      "correcta": 1,
+      "explicacion": "Los Subdelegados, nivel de Subdirector General.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 19",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-020",
+      "pregunta": "La moción de censura española es constructiva porque:",
+      "respuestas": [
+        "Exige un debate previo",
+        "La propone el Gobierno",
+        "Debe incluir un candidato a la Presidencia",
+        "Se vota dos veces"
+      ],
+      "correcta": 3,
+      "explicacion": "Si prospera, queda investido.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-021",
+      "pregunta": "Los ministros son nombrados por:",
+      "respuestas": [
+        "El Rey a propuesta del Presidente",
+        "El Congreso",
+        "El Consejo de Ministros",
+        "El Presidente directamente"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 100.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 21",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-022",
+      "pregunta": "¿Qué órgano prepara las sesiones del Consejo de Ministros?",
+      "respuestas": [
+        "La Mesa del Congreso",
+        "Las Comisiones Delegadas",
+        "La Comisión General de Secretarios de Estado y Subsecretarios",
+        "El Consejo de Estado"
+      ],
+      "correcta": 3,
+      "explicacion": "Es un órgano de apoyo.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 22",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-023",
+      "pregunta": "¿Cuál NO es alto cargo?",
+      "respuestas": [
+        "Subsecretario",
+        "Director General",
+        "Subdirector General",
+        "Secretario General Técnico"
+      ],
+      "correcta": 3,
+      "explicacion": "Se nombra entre funcionarios A1.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-024",
+      "pregunta": "La Administración Pública sirve con objetividad:",
+      "respuestas": [
+        "Al Gobierno",
+        "A los ciudadanos inscritos",
+        "Los intereses generales",
+        "Los intereses del Estado"
+      ],
+      "correcta": 3,
+      "explicacion": "Artículo 103.1.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 24",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-025",
+      "pregunta": "Si fracasa una moción de censura, sus firmantes no pueden presentar otra durante:",
+      "respuestas": [
+        "El mismo período de sesiones",
+        "Toda la legislatura",
+        "Seis meses",
+        "Un año"
+      ],
+      "correcta": 1,
+      "explicacion": "Artículo 113.4.",
+      "fuente": "Apuntes TAI 2026, bloque I, tema 3, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-026",
+      "pregunta": "¿Qué mayoría necesita la segunda votación de investidura?",
+      "respuestas": [
+        "Absoluta",
+        "2/3",
+        "3/5",
+        "Simple"
+      ],
+      "correcta": 4,
+      "explicacion": "48 horas después de la primera.",
+      "fuente": "Apuntes TAI 2026, simulacro del bloque I, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-027",
+      "pregunta": "La cuestión de confianza la plantea:",
+      "respuestas": [
+        "El Senado",
+        "El Presidente del Gobierno",
+        "Una décima parte del Congreso",
+        "El Rey"
+      ],
+      "correcta": 2,
+      "explicacion": "Previa deliberación del Consejo de Ministros.",
+      "fuente": "Apuntes TAI 2026, simulacro del bloque I, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b1-t03-028",
+      "pregunta": "Conforme al artículo 21 de la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuál de las siguientes opciones es una función del Gobierno en funciones?",
+      "respuestas": [
+        "Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.",
+        "Proponer al Rey la disolución del Congreso de los Diputados.",
+        "Limitar su gestión al despacho ordinario de los asuntos públicos.",
+        "Presentar Proyectos de Ley al Congreso de los Diputados."
+      ],
+      "correcta": 3,
+      "explicacion": "El Gobierno en funciones se limita al despacho ordinario de los asuntos públicos. No puede aprobar el proyecto de Presupuestos ni presentar proyectos de ley, y su Presidente no puede proponer la disolución.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 5. Art. 21 de la Ley 50/1997",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b1-t03-029",
+      "pregunta": "Según establece el artículo 99 de la Constitución Española de 1978 que regula el proceso de investidura del Presidente del Gobierno, ¿qué mayoría se exige en la primera votación?",
+      "respuestas": [
+        "Mayoría absoluta del Senado.",
+        "Mayoría simple del Congreso de los Diputados.",
+        "Mayoría de dos tercios del Congreso de los Diputados.",
+        "Mayoría absoluta del Congreso de los Diputados."
+      ],
+      "correcta": 4,
+      "explicacion": "Mayoría absoluta en la primera votación; si no la logra, basta la simple 48 horas después.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 6. Art. 99.3 CE",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "bloque": 3,
+  "tema": 4,
+  "titulo": "Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML)",
+  "terminado": false,
+  "preguntas": [
+    {
+      "id": "b3-t04-001",
+      "pregunta": "Definir en una clase dos métodos con el mismo nombre y distintos parámetros es:",
+      "respuestas": [
+        "Sobrecarga",
+        "Encapsulación",
+        "Herencia múltiple",
+        "Sobrescritura"
+      ],
+      "correcta": 1,
+      "explicacion": "La sobrescritura exige la misma firma en una subclase.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 1",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-002",
+      "pregunta": "¿Cuántos patrones recoge el catálogo GoF?",
+      "respuestas": [
+        "25",
+        "21",
+        "23",
+        "14"
+      ],
+      "correcta": 3,
+      "explicacion": "5 creacionales, 7 estructurales y 11 de comportamiento.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 2",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-003",
+      "pregunta": "¿Qué patrón notifica automáticamente a los objetos suscritos?",
+      "respuestas": [
+        "Observer",
+        "Visitor",
+        "Command",
+        "Mediator"
+      ],
+      "correcta": 1,
+      "explicacion": "Mediator centraliza la comunicación, pero no es un sistema de suscripción.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 3",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-004",
+      "pregunta": "En UML, un rombo relleno indica:",
+      "respuestas": [
+        "Realización",
+        "Dependencia",
+        "Composición",
+        "Agregación"
+      ],
+      "correcta": 3,
+      "explicacion": "Vacío sería agregación.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 4",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-005",
+      "pregunta": "¿Cuál es un diagrama estructural de UML?",
+      "respuestas": [
+        "Secuencia",
+        "Actividades",
+        "Casos de uso",
+        "Despliegue"
+      ],
+      "correcta": 4,
+      "explicacion": "Los otros tres son de comportamiento.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 5",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-006",
+      "pregunta": "¿Qué patrón es creacional?",
+      "respuestas": [
+        "Builder",
+        "Adapter",
+        "Facade",
+        "Strategy"
+      ],
+      "correcta": 1,
+      "explicacion": "Adapter y Facade son estructurales; Strategy, de comportamiento.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 6",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-007",
+      "pregunta": "El principio de sustitución de Liskov afirma que:",
+      "respuestas": [
+        "Las interfaces deben ser pequeñas",
+        "Una subclase debe poder usarse donde se espera la superclase",
+        "Una clase debe tener una sola responsabilidad",
+        "Se debe depender de abstracciones"
+      ],
+      "correcta": 2,
+      "explicacion": "Las otras tres enuncian la responsabilidad única, la inversión de dependencias y la segregación de interfaces.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 7",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-008",
+      "pregunta": "En Java, un miembro sin modificador de acceso es visible:",
+      "respuestas": [
+        "En todo el programa",
+        "En sus subclases de cualquier paquete",
+        "Solo en su clase",
+        "En su paquete"
+      ],
+      "correcta": 4,
+      "explicacion": "Visibilidad de paquete. protected añade las subclases de otros paquetes.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 8",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-009",
+      "pregunta": "¿Quién mantiene el estándar UML?",
+      "respuestas": [
+        "IEEE",
+        "IETF",
+        "OMG",
+        "W3C"
+      ],
+      "correcta": 3,
+      "explicacion": "Object Management Group.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 9",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-010",
+      "pregunta": "¿Qué patrón añade responsabilidades a un objeto envolviéndolo y manteniendo su interfaz?",
+      "respuestas": [
+        "Singleton",
+        "Decorator",
+        "Adapter",
+        "Bridge"
+      ],
+      "correcta": 2,
+      "explicacion": "Adapter cambia la interfaz.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 10",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-011",
+      "pregunta": "En una relación «extend», la flecha va:",
+      "respuestas": [
+        "Del actor al sistema",
+        "En ambos sentidos",
+        "Del caso base al que extiende",
+        "Del caso que extiende al base"
+      ],
+      "correcta": 4,
+      "explicacion": "En include va del base al incluido.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 11",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-012",
+      "pregunta": "¿Qué afirmación sobre una clase abstracta en Java es cierta?",
+      "respuestas": [
+        "Puede tener métodos implementados",
+        "No puede tener constructor",
+        "Se puede instanciar",
+        "Todos sus métodos son abstractos"
+      ],
+      "correcta": 1,
+      "explicacion": "Puede tener constructor, estado y métodos con código.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 12",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-013",
+      "pregunta": "¿Qué diagrama describe los estados por los que pasa un objeto?",
+      "respuestas": [
+        "Comunicación",
+        "Objetos",
+        "Máquina de estados",
+        "Componentes"
+      ],
+      "correcta": 3,
+      "explicacion": "El de objetos muestra instancias en un instante.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 13",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-014",
+      "pregunta": "En MVC, ¿qué elemento recibe la petición del usuario y coordina la respuesta?",
+      "respuestas": [
+        "Vista",
+        "DAO",
+        "Modelo",
+        "Controlador"
+      ],
+      "correcta": 4,
+      "explicacion": "El modelo contiene datos y reglas; la vista los presenta.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 14",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-015",
+      "pregunta": "El problema del diamante aparece con:",
+      "respuestas": [
+        "La composición",
+        "Los métodos estáticos",
+        "La herencia múltiple",
+        "La sobrecarga"
+      ],
+      "correcta": 3,
+      "explicacion": "Una clase hereda por dos caminos de la misma clase base.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 15",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-016",
+      "pregunta": "Si se redefine equals en Java, también debe redefinirse:",
+      "respuestas": [
+        "finalize",
+        "toString",
+        "clone",
+        "hashCode"
+      ],
+      "correcta": 4,
+      "explicacion": "Dos objetos iguales deben tener el mismo código hash.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 16",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-017",
+      "pregunta": "¿Qué patrón fija el esqueleto de un algoritmo en la clase base y deja pasos a las subclases?",
+      "respuestas": [
+        "State",
+        "Template Method",
+        "Strategy",
+        "Builder"
+      ],
+      "correcta": 2,
+      "explicacion": "Strategy usa composición en lugar de herencia.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 17",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-018",
+      "pregunta": "¿Cuál es el orden de las fases del Proceso Unificado?",
+      "respuestas": [
+        "Inicio, construcción, elaboración, transición",
+        "Análisis, diseño, código, pruebas",
+        "Inicio, elaboración, construcción, transición",
+        "Elaboración, inicio, transición, construcción"
+      ],
+      "correcta": 3,
+      "explicacion": "La elaboración fija la arquitectura antes de construir.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 18",
+      "dificultad": "difícil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-019",
+      "pregunta": "En un diagrama de actividades, una barra de la que salen varias flechas es:",
+      "respuestas": [
+        "Una decisión",
+        "Un fork",
+        "Una fusión",
+        "Un nodo final"
+      ],
+      "correcta": 2,
+      "explicacion": "Todas las ramas se ejecutan en paralelo.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 19",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-020",
+      "pregunta": "En un diagrama de estados, la condición entre corchetes se llama:",
+      "respuestas": [
+        "Señal",
+        "Guarda",
+        "Acción",
+        "Evento"
+      ],
+      "correcta": 2,
+      "explicacion": "La forma completa es evento [guarda] / acción.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 20",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-021",
+      "pregunta": "¿Qué patrón permite tratar igual ficheros y carpetas?",
+      "respuestas": [
+        "Bridge",
+        "Flyweight",
+        "Composite",
+        "Decorator"
+      ],
+      "correcta": 3,
+      "explicacion": "Hojas y compuestos comparten interfaz.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 21",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-022",
+      "pregunta": "Una composición UML se lleva a tablas normalmente con:",
+      "respuestas": [
+        "Una tabla intermedia",
+        "Una vista",
+        "Un índice",
+        "Clave ajena con borrado en cascada"
+      ],
+      "correcta": 4,
+      "explicacion": "La parte no sobrevive al todo.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 22",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-023",
+      "pregunta": "En DDD, un importe con moneda que se compara por su contenido es:",
+      "respuestas": [
+        "Una entidad",
+        "Un objeto de valor",
+        "Un repositorio",
+        "Un agregado"
+      ],
+      "correcta": 2,
+      "explicacion": "La entidad se distingue por su identidad.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 23",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-024",
+      "pregunta": "La métrica DIT mide:",
+      "respuestas": [
+        "La profundidad en el árbol de herencia",
+        "Las líneas de código",
+        "El acoplamiento",
+        "El número de hijos"
+      ],
+      "correcta": 1,
+      "explicacion": "NOC cuenta los hijos y CBO, el acoplamiento.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 24",
+      "dificultad": "fácil",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-025",
+      "pregunta": "Una clase de análisis que coordina un caso de uso es de tipo:",
+      "respuestas": [
+        "Interfaz",
+        "Control",
+        "Utilidad",
+        "Entidad"
+      ],
+      "correcta": 2,
+      "explicacion": "Interfaz son pantallas; entidad, datos persistentes.",
+      "fuente": "Apuntes TAI 2026, bloque III, tema 4, test, pregunta 25",
+      "dificultad": "media",
+      "verificada": false,
+      "origen": "apuntes"
+    },
+    {
+      "id": "b3-t04-026",
+      "pregunta": "¿Qué patrón de diseño de comportamiento se utiliza para notificar automáticamente a múltiples objetos sobre los cambios de estado de un sujeto, manteniendo un acoplamiento débil?",
+      "respuestas": [
+        "Observer.",
+        "Singleton.",
+        "Factory Method.",
+        "Adapter."
+      ],
+      "correcta": 1,
+      "explicacion": "Observer define una dependencia de uno a muchos: cuando cambia el sujeto, avisa a sus observadores.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 45. Patrones de diseño (GoF)",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    },
+    {
+      "id": "b3-t04-027",
+      "pregunta": "En una arquitectura de herencia simple, si una subclase define un método con la misma lista de parámetros que un método de su superclase para especializar su comportamiento, ¿qué concepto se está aplicando?",
+      "respuestas": [
+        "Sobrescritura (Overriding).",
+        "Sobrecarga (Overloading).",
+        "Ocultación de atributos (Field Hiding).",
+        "Agregación (Aggregating)."
+      ],
+      "correcta": 1,
+      "explicacion": "Sobrescribir es redefinir con la misma firma. Sobrecargar es usar el mismo nombre con distintos parámetros.",
+      "fuente": "Examen oficial TAI-L 2025, modelo A, pregunta 46. Concepto de orientación a objetos",
+      "dificultad": "fácil",
+      "verificada": true,
+      "origen": "oficial-2025"
+    }
+  ]
+}
