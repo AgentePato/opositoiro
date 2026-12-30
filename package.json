@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "validar": "node validar.js",
+    "test": "node --test pruebas/*.test.js"
+  }
+}
