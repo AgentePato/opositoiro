@@ -42,7 +42,7 @@ Rama: `bloque-3`
 - [x] Tema 5. Jakarta EE y .NET
 - [x] Tema 6. Cliente/servidor y servicios web
 - [x] Tema 7. Desarrollo web
-- [ ] Tema 8. Accesibilidad y seguridad en el desarrollo
+- [x] Tema 8. Accesibilidad y seguridad en el desarrollo
 - [ ] Tema 9. Metodologías, CI y control de versiones
 
 ## Bloque 4. Sistemas y comunicaciones
