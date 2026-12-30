@@ -1,3 +1,5 @@
+import { hayCuentas, nube } from "../nube.js";
+import { leer } from "../datos.js";
 import * as J from "../juego.js";
 import { tocaRepasar } from "../motor.js";
 import { datos, e, escenaActual, hoy, revisar, salvar } from "../estado.js";
@@ -59,7 +61,8 @@ export function verInicio() {
           }, "principal pequeno")
             : el("span", { class: "suave cuenta" }, `${m.hecho}/${d.meta}`));
     })),
-    el("p", { class: "suave" }, `Con ${J.META_DIARIA} preguntas al día mantienes la racha. Los protectores salvan un día sin estudiar.`));
+    el("p", { class: "suave" }, `Con ${J.META_DIARIA} preguntas al día mantienes la racha. Los protectores salvan un día sin estudiar.`),
+    hayCuentas && !nube.usuario && !leer("conectada", false) && el("p", { class: "suave" }, "¿Estudias también en el móvil? ", el("a", { href: "#progreso/copia" }, "Guarda tu progreso en tu cuenta"), "."));
 }
 
 export function verMascota(pestana = "comer") {

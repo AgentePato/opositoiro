@@ -1,9 +1,10 @@
 import * as J from "../juego.js";
 import { claveTema, estrellas, masFalladas } from "../motor.js";
-import { datos, e, hoy, quitar, salvar, temas, infoTema } from "../estado.js";
+import { datos, e, empezarVida, hoy, quitar, salvar, temas, infoTema } from "../estado.js";
+import { borrarCuenta, entrar, hayCuentas, nube, preparar, salir, sincronizar } from "../nube.js";
 import { avisar, barra, boton, confirmar, el, enlace, estrellasNodo, icono, numero, pintar, plural, textoRico, enLinea } from "../ui.js";
 
-const PESTANAS = [["resumen", "Resumen"], ["falladas", "Más falladas"], ["logros", "Logros"], ["copia", "Copia"]];
+const PESTANAS = [["resumen", "Resumen"], ["falladas", "Más falladas"], ["logros", "Logros"], ["copia", hayCuentas ? "Cuenta" : "Copia"]];
 
 export function verProgreso(pestana = "resumen") {
   const cuerpo = { resumen, falladas, logros, copia }[pestana] ?? resumen;
@@ -59,6 +60,48 @@ function logros() {
     }))];
 }
 
+/* ---------- cuenta de Google ---------- */
+const ESTADOS = { sincronizando: "Guardando en tu cuenta…", "al-dia": "Tu progreso está guardado en tu cuenta.", error: "Ahora mismo no se puede guardar en tu cuenta. Tu progreso sigue en este navegador y se volverá a intentar." };
+
+function cuenta() {
+  const caja = el("section", { id: "cuenta", "aria-live": "polite" });
+  preparar().catch(() => {}); // así la ventana de Google se abre en el mismo clic
+  rellenarCuenta(caja);
+  return caja;
+}
+export function pintarCuenta() {
+  const caja = document.getElementById("cuenta");
+  if (caja) rellenarCuenta(caja);
+}
+async function intentar(accion) {
+  try {
+    await accion();
+  } catch (error) {
+    if (["auth/popup-closed-by-user", "auth/cancelled-popup-request", "auth/user-cancelled"].includes(error.code)) return;
+    console.warn(error);
+    avisar("No ha funcionado", error.code === "auth/popup-blocked" ? "El navegador ha bloqueado la ventana de Google. Permite las ventanas emergentes y vuelve a probar." : "Comprueba la conexión y vuelve a probar.");
+  }
+}
+function rellenarCuenta(caja) {
+  const u = nube.usuario;
+  const privacidad = el("details", {}, el("summary", {}, "Qué se guarda"),
+    el("p", {}, "Tu nombre, tu correo y tu foto de Google para reconocer la cuenta, y tu progreso en el juego. Está en Firebase, un servicio de Google. Solo tú y quien administra esta web podéis verlo. No se usa para publicidad ni se comparte."),
+    el("p", {}, "Puedes borrarlo todo cuando quieras con «Borrar mi cuenta»."));
+  caja.replaceChildren(...(u
+    ? [el("p", {}, el("strong", {}, u.nombre ?? u.correo), u.nombre && u.correo ? ` · ${u.correo}` : ""), el("p", { class: "suave" }, ESTADOS[nube.estado] ?? ""),
+      el("div", { class: "acciones" }, nube.estado === "error" && boton("Reintentar", () => sincronizar(), "principal"),
+        boton("Cerrar sesión", () => intentar(async () => {
+          if (!(await salir())) avisar("No se ha cerrado la sesión", "Hay progreso sin guardar en tu cuenta. Comprueba la conexión.");
+        })),
+        boton("Borrar mi cuenta", () => intentar(async () => {
+          if (!(await confirmar("¿Borrar tu cuenta?", "Se borra lo que hay guardado en Internet. El progreso de este navegador se queda. Google te pedirá que confirmes quién eres.", "Borrar mi cuenta"))) return;
+          await borrarCuenta();
+          avisar("Cuenta borrada", "Tu progreso sigue en este navegador.");
+        }), "peligro")), privacidad]
+    : [el("p", {}, "Inicia sesión para seguir por donde ibas en el móvil, la tableta y el ordenador."),
+      el("div", { class: "acciones" }, boton("Entrar con Google", () => intentar(entrar), "principal")), privacidad]));
+}
+
 function copia() {
   const entrada = el("input", { type: "file", accept: "application/json,.json", id: "fichero", class: "oculto", onchange: async () => {
     const f = entrada.files[0];
@@ -71,15 +114,16 @@ function copia() {
       d = null;
     }
     if (d?.app !== "tai-test" || typeof d.historial !== "object" || typeof d.partida !== "object") return avisar("Ese fichero no vale", "Tiene que ser una copia guardada desde esta página.");
-    if (!(await confirmar("¿Cargar la copia?", `Es del ${d.fecha.split("-").reverse().join("/")}. Sustituye el progreso que hay en este navegador.`, "Cargar", "Cancelar"))) return;
+    if (!(await confirmar("¿Cargar la copia?", `Es del ${d.fecha.split("-").reverse().join("/")}. Sustituye el progreso que hay en este navegador${nube.usuario ? " y en tu cuenta" : ""}.`, "Cargar", "Cancelar"))) return;
     e.partida = J.normalizarPartida(d.partida);
     e.historial = Object.fromEntries(Object.entries(d.historial).filter(([, h]) => [h?.a, h?.f, h?.caja, h?.prox].every(Number.isFinite)));
+    empezarVida();
     salvar("partida", "historial");
     avisar("Copia cargada", "Ya puedes seguir donde lo dejaste.");
     location.hash = "#inicio";
   } });
-  return [el("p", {}, "Tu progreso se guarda solo en este navegador. Si lo borras, cambias de ordenador o usas también el móvil, no pasa de uno a otro."),
-    el("p", {}, "Safari puede borrar los datos de una web si pasas siete días sin entrar. Para evitarlo, guarda una copia de vez en cuando o añade la página al Dock o a la pantalla de inicio."),
+  return [hayCuentas ? [cuenta(), el("h2", {}, "Copia en un fichero")] : el("p", {}, "Tu progreso se guarda solo en este navegador. Si lo borras, cambias de ordenador o usas también el móvil, no pasa de uno a otro."),
+    hayCuentas ? el("p", {}, "Sin cuenta, el progreso se queda en este navegador, y Safari puede borrarlo si pasas siete días sin entrar.") : el("p", {}, "Safari puede borrar los datos de una web si pasas siete días sin entrar. Para evitarlo, guarda una copia de vez en cuando o añade la página al Dock o a la pantalla de inicio."),
     el("div", { class: "acciones" }, boton("Guardar una copia", () => {
       const fecha = J.fechaDe(hoy());
       const url = URL.createObjectURL(new Blob([JSON.stringify({ app: "tai-test", fecha, partida: e.partida, historial: e.historial })], { type: "application/json" }));
@@ -89,10 +133,11 @@ function copia() {
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 5000);
     }, "principal"), el("label", { class: "boton", for: "fichero" }, "Cargar una copia"), entrada),
-    el("h2", {}, "Empezar de cero"), el("p", {}, "Borra la racha, las monedas, la mascota y las respuestas."),
+    el("h2", {}, "Empezar de cero"), el("p", {}, `Borra la racha, las monedas, la mascota y las respuestas${hayCuentas ? ", también en tu cuenta si has iniciado sesión" : ""}.`),
     boton("Borrar todo", async () => {
       if (!(await confirmar("¿Borrar todo tu progreso?", "No se puede deshacer. Si dudas, guarda antes una copia.", "Borrar todo", "Cancelar"))) return;
       for (const k of ["partida", "historial", "sesion", "examen", "resultado"]) quitar(k);
+      empezarVida();
       location.hash = "#inicio";
       location.reload();
     }, "peligro")];

@@ -5,7 +5,8 @@ import { verInicio, verMascota } from "./vistas/inicio.js";
 import { lanzar, teclaTest, verMedida, verSesion, verTema, verTest } from "./vistas/test.js";
 import { pararReloj, verExamen, verResultado, verSimulacro, verSupuestos } from "./vistas/examen.js";
 import { pararReto, verReto, verRetos } from "./vistas/retos.js";
-import { verProgreso } from "./vistas/progreso.js";
+import { pintarCuenta, verProgreso } from "./vistas/progreso.js";
+import { iniciarNube } from "./nube.js";
 
 // ruta: [función, sección del menú, título]
 const RUTAS = {
@@ -57,6 +58,11 @@ try {
     }
   });
   navegar();
+  iniciarNube((hayProgresoNuevo) => {
+    // No se repinta a mitad de una pregunta, un examen o un reto.
+    if (hayProgresoNuevo && ["inicio", "mascota", "test", "retos", "progreso"].includes(document.body.dataset.vista)) navegar();
+    else pintarCuenta();
+  });
 } catch (error) {
   console.error(error);
   pintar(el("h1", {}, "No se han podido cargar las preguntas"),
